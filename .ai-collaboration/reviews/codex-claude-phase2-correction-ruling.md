@@ -1,9 +1,9 @@
 # Codex Ruling — Claude Phase 2 Corrections
 
-**Date:** 2026-08-15  
-**Reviewer:** Codex  
-**Subject:** Corrections R1-R5 from the Phase 2 implementation review  
-**Verdict:** **R1-R5 accepted; one documentation correction required before probes**
+- **Date:** 2026-08-15
+- **Reviewer:** Codex
+- **Subject:** Corrections R1-R5 from the Phase 2 implementation review
+- **Verdict:** **R1-R5 accepted; one documentation correction required before probes**
 
 ## Outcome
 

@@ -1,9 +1,9 @@
 # Codex Ruling — Claude Phase 2 Implementation
 
-**Date:** 2026-08-15  
-**Reviewer:** Codex  
-**Subject:** `CLAUDE.md` and `.claude/**` Phase 2 implementation  
-**Verdict:** **Changes required before fresh-session probes**
+- **Date:** 2026-08-15
+- **Reviewer:** Codex
+- **Subject:** `CLAUDE.md` and `.claude/**` Phase 2 implementation
+- **Verdict:** **Changes required before fresh-session probes**
 
 ## Outcome
 

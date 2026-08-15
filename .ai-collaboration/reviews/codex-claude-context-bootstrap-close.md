@@ -1,8 +1,8 @@
 # Codex Ruling — Claude Context Bootstrap Close
 
-**Date:** 2026-08-15  
-**Reviewer:** Codex  
-**Verdict:** **Complete with qualified probe provenance**
+- **Date:** 2026-08-15
+- **Reviewer:** Codex
+- **Verdict:** **Complete with qualified probe provenance**
 
 ## Ruling
 

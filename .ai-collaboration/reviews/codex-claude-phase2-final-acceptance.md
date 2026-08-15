@@ -1,9 +1,9 @@
 # Codex Ruling — Claude Phase 2 Final Acceptance
 
-**Date:** 2026-08-15  
-**Reviewer:** Codex  
-**Subject:** F1 verification-evidence correction and Phase 2 close  
-**Verdict:** **Phase 2 accepted; fresh-session probes authorised**
+- **Date:** 2026-08-15
+- **Reviewer:** Codex
+- **Subject:** F1 verification-evidence correction and Phase 2 close
+- **Verdict:** **Phase 2 accepted; fresh-session probes authorised**
 
 ## Outcome
 

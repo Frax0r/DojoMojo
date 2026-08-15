@@ -22,7 +22,7 @@ if ($records.Count -ne 14) {
     $errors.Add("Expected 14 decision records; found $($records.Count).")
 }
 
-$register = Get-Content -LiteralPath $registerPath -Raw -Encoding utf8
+$register = (Get-Content -LiteralPath $registerPath -Raw -Encoding utf8).Replace("`r`n", "`n").Replace("`r", "`n")
 $exploringCount = 0
 
 foreach ($record in $records) {
@@ -31,7 +31,7 @@ foreach ($record in $records) {
         continue
     }
 
-    $text = Get-Content -LiteralPath $record.FullName -Raw -Encoding utf8
+    $text = (Get-Content -LiteralPath $record.FullName -Raw -Encoding utf8).Replace("`r`n", "`n").Replace("`r", "`n")
     $statusMatch = [regex]::Match($text, '(?m)^- \*\*Status:\*\* (\w+)$')
     if (-not $statusMatch.Success) {
         $errors.Add("Missing status in $($record.Name).")

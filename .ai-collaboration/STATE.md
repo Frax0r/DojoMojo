@@ -1,13 +1,13 @@
 # Collaboration State
 
-**Updated:** 2026-08-15 18:01 Europe/London  
-**Collaboration:** Active  
-**Lead:** Codex  
-**Implementation write owner:** Codex  
-**Agent-specific configuration:** Claude and Codex bootstraps and canonical
-engineering-standard routes are operational. No Claude assignment is active.  
-**Git publication owner:** User; no agent staging, commits, pushes, merges, or
-remote mutations currently authorised.
+- **Updated:** 2026-08-15 18:01 Europe/London
+- **Collaboration:** Active
+- **Lead:** Codex
+- **Implementation write owner:** Codex
+- **Agent-specific configuration:** Claude and Codex bootstraps and canonical
+  engineering-standard routes are operational. No Claude assignment is active.
+- **Git publication owner:** User; no agent staging, commits, pushes, merges, or
+  remote mutations currently authorised.
 
 ## Current work
 
