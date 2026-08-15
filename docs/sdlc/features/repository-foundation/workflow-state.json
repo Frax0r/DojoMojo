@@ -2,7 +2,7 @@
   "slug": "repository-foundation",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "Phase 1 validation passes. The user chooses the offered checkpoint commit or explicitly skips it; do not begin engine-generated Phase 2 until that choice is recorded.",
+  "next_action": "Phase 2 compatibility validation passes. The user chooses the offered Phase 2 checkpoint commit or explicitly skips it; do not begin Phase 3 contracts until that choice is recorded.",
   "base_branch": "main",
   "base_sha": "045421f0e1c3bb1daeb543e69d35968601c1bcda",
   "working_branch": "feature/repository-foundation",
@@ -12,6 +12,7 @@
     "synthesis": "docs/sdlc/features/repository-foundation/synthesis.md",
     "plan": "docs/sdlc/features/repository-foundation/plan.md",
     "validation": "docs/sdlc/features/repository-foundation/validation.md",
-    "phase1_validation": "docs/sdlc/features/repository-foundation/phase1-validation.md"
+    "phase1_validation": "docs/sdlc/features/repository-foundation/phase1-validation.md",
+    "phase2_validation": "docs/sdlc/features/repository-foundation/phase2-validation.md"
   }
 }

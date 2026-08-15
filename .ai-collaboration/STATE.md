@@ -1,6 +1,6 @@
 # Collaboration State
 
-- **Updated:** 2026-08-15 18:42 Europe/London
+- **Updated:** 2026-08-15 19:05 Europe/London
 - **Collaboration:** Active
 - **Lead:** Codex
 - **Implementation write owner:** Codex
@@ -34,9 +34,9 @@
 
 The documentation-foundation checkpoint is **PASS** and integrated locally.
 The user explicitly approved the revised repository-foundation plan. Phase 1
-implementation is complete and its validation passes. The approved optional
-user-owned checkpoint is now offered before Phase 2; gameplay and Git
-publication remain unauthorised.
+implementation passes and the user committed its checkpoint as `d279df3`.
+Phase 2 compatibility validation passes and its optional user-owned checkpoint
+is offered before Phase 3; gameplay and Git publication remain unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -67,7 +67,6 @@ agents remain unauthorised.
 
 ## Pending actions
 
-1. User chooses the Phase 1 checkpoint commit or explicitly skips it.
-2. After that choice, Phase 2 creates engine-owned metadata and runs the
-   compatibility smoke gate.
+1. User chooses the Phase 2 checkpoint commit or explicitly skips it.
+2. After that choice, Phase 3 adds only the four approved foundation contracts.
 3. Remote publication remains a separate user choice; nothing is pushed.

@@ -33,7 +33,7 @@ Codex does not stage, commit, push, merge, or mutate refs under this plan.
 ## Phase 1 — Pin and bootstrap tools
 
 **Implementation status:** Complete; validation PASS on 2026-08-15. Evidence:
-`phase1-validation.md`. Awaiting the optional user-owned checkpoint choice.
+`phase1-validation.md`. User-owned checkpoint committed as `d279df3`.
 
 1. Add `global.json` for SDK `10.0.400`, `rollForward: latestFeature`, and no
    prerelease SDK.
@@ -61,6 +61,10 @@ Pause and offer the user exact commands for an optional checkpoint commit of
 the pinned configuration/bootstrap surface. Codex does not perform the commit.
 
 ## Phase 2 — Initialize the Godot and .NET topology
+
+**Implementation status:** Complete; compatibility gate PASS on 2026-08-15.
+Evidence: `phase2-validation.md`. Awaiting the optional user-owned checkpoint
+choice before Phase 3.
 
 1. Create `game/DojoMojo.Game/project.godot` and initialize the C# project using
    the official Godot .NET editor rather than inventing engine-owned metadata.

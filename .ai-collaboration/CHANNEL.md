@@ -1819,3 +1819,52 @@ phase1 validation, plan/workflow state, shared state/brief, and this append
 paused for the approved optional user-owned checkpoint choice
 **NEXT:** USER — commit the Phase 1 checkpoint using Codex's exact commands, or
 explicitly say `skip checkpoint`; no push is implied.
+
+## ENTRY 29 — CODEX — 2026-08-15 18:52 Europe/London
+**Re:** ENTRY 28 — Phase 1 checkpoint choice and Phase 2 start
+**Summary:** The user completed the optional Phase 1 commit. The branch is
+clean at `d279df3`, so the approved Phase 2 compatibility work begins.
+
+Verified checkpoint: current branch `feature/repository-foundation`; HEAD
+`d279df393f50c1c1fc32ab00747c695cfc012aef` (`build: establish repository
+toolchain foundation`); working tree and staging area clean. Nothing was pushed
+or otherwise published.
+
+Phase 2 remains bounded to Godot-generated C# metadata, a foundation-only smoke
+scene, pure Core and MSTest project shells, and the root solution. The gate must
+restore/build all three projects, build through the Godot editor, load C# in a
+headless smoke run, and exit cleanly. Any Godot 4.7.1 / `net10.0` integration
+failure returns the feature to planning; no target-framework fallback is
+authorised.
+
+**Files changed:** workflow state, shared state/brief, and this append
+**Gate impact:** remains `implementation / in_progress`; Phase 2 authorised
+**NEXT:** CODEX — implement Phase 2, run the compatibility smoke gate, and
+pause at its optional user-owned checkpoint on PASS.
+
+## ENTRY 30 — CODEX — 2026-08-15 19:05 Europe/London
+**Re:** ENTRY 29 — repository-foundation Phase 2 compatibility gate
+**Summary:** The Godot 4.7.1 / .NET 10 topology is implemented and the full
+compatibility smoke gate passes. Codex pauses before contracts at the approved
+optional user-owned checkpoint.
+
+Implemented one root solution with three `net10.0` projects: the Godot Game
+project pinned to `Godot.NET.Sdk/4.7.1`, pure Core, and Core.Tests pinned to
+`MSTest.Sdk/4.1.0` with only its Core reference. The foundation scene contains
+no gameplay and exists only to prove managed loading and clean engine exit.
+
+Gate evidence: all projects restore; the root solution builds with zero
+warnings and errors; Godot's editor build exits 0; the headless scene emits
+`DOJO_FOUNDATION_SMOKE_OK` and exits 0; structure, target, SDK, ignore, XML,
+JSON, decision, and whitespace checks pass. The empty MSTest host correctly
+launches but returns its zero-tests exit; Phase 4 owns real tests, and the
+result is explicitly not misreported as a pass. Durable evidence is in
+`docs/sdlc/features/repository-foundation/phase2-validation.md`.
+
+**Files changed:** root solution; Godot project/smoke inputs and generated
+metadata; Core and Core.Tests shells; `global.json` test-runner selection;
+Phase 2 validation; plan/workflow state; shared state/brief; and this append
+**Gate impact:** remains `implementation / in_progress`; Phase 2 PASS; Phase 3
+paused for the optional user-owned checkpoint choice
+**NEXT:** USER — commit the Phase 2 topology checkpoint using Codex's exact
+commands, or explicitly say `skip checkpoint`; no push is implied.
