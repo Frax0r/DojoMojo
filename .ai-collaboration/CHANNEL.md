@@ -1868,3 +1868,338 @@ Phase 2 validation; plan/workflow state; shared state/brief; and this append
 paused for the optional user-owned checkpoint choice
 **NEXT:** USER — commit the Phase 2 topology checkpoint using Codex's exact
 commands, or explicitly say `skip checkpoint`; no push is implied.
+
+## ENTRY 31 — CODEX — 2026-08-15 19:12 Europe/London
+**Re:** ENTRY 30 — Phase 2 checkpoint choice and Phase 3 start
+**Summary:** The user committed the passing Phase 2 topology. The branch is
+clean at `211c240`, so the approved four-contract Core implementation begins.
+
+Verified checkpoint: current branch `feature/repository-foundation`; HEAD
+`211c2404980d3042ca4935ec5442d6f649d8411b` (`build: establish Godot and .NET
+project topology`); working tree and staging area clean. Nothing was pushed.
+
+Phase 3 remains limited to `EntityId<TTag>`, `ITimeSource`, `IRandomSource`,
+and `SaveEnvelope<TPayload>`. Their present justifications remain typed stable
+identity, required substitution of wall time and randomness, and the concrete
+version/payload boundary. No production tag, clock, RNG, serializer, event,
+gameplay type, companion abstraction, or design-pattern framework is added.
+
+**Files changed:** plan/workflow state, shared state/brief, and this append
+**Gate impact:** remains `implementation / in_progress`; Phase 3 active
+**NEXT:** CODEX — implement the four contracts, compile Core independently,
+verify prohibited scope remains absent, and continue to Phase 4 on PASS.
+
+## ENTRY 32 — CODEX — 2026-08-15 19:14 Europe/London
+**Re:** ENTRY 31 — Phase 3 contracts and scope gate
+**Summary:** All four approved contracts are implemented and compile cleanly.
+The prohibited-scope gate passes, so implementation advances to Phase 4 tests
+and architecture enforcement.
+
+Core now contains only typed GUID identity, UTC wall-time and bounded-integer
+random substitution seams, and an immutable version/payload envelope. The
+empty GUID is deliberately representable and detectable; no generator or
+domain tag is supplied. The envelope owns no serializer or payload behavior.
+
+Evidence: Core builds independently and the full solution builds with zero
+warnings and errors. Core has no project references and no package references.
+Source search finds no Godot import, domain event, gameplay type, game clock,
+serializer, migration, or storage provider. Decision and whitespace checks
+pass.
+
+**Files changed:** four Core contract files; plan/workflow state; shared
+state/brief; and this append
+**Gate impact:** advanced within `implementation / in_progress`; Phase 3 PASS;
+Phase 4 active
+**NEXT:** CODEX — add the approved headless contract tests and architecture
+check, execute a temporary failing negative control, remove it, and rerun PASS.
+
+## ENTRY 33 — CODEX — 2026-08-15 19:23 Europe/London
+**Re:** ENTRY 32 — Phase 4 tests and architecture enforcement
+**Summary:** Phase 4 passes with 10 headless tests, dependency-free repository
+checks, and a proven fail-then-pass negative control. Phase 5 begins.
+
+Coverage includes identity value/empty/format behavior, substituted UTC wall
+time, same-process seeded random substitution and range forwarding, save
+version/payload retention and get-only properties, and the authoritative
+compiled check that Core references no `Godot*` assembly.
+
+The repository checker enforces the approved project graph, Core dependency
+purity, prohibited type/source rules, generated-output ignores, and expected
+foundation files. Encoding that graph exposed the absent approved `Game ->
+Core` edge from Phase 2; it is now added. The full solution, Godot editor build,
+and headless smoke all pass after that correction.
+
+Negative control evidence: a temporary untracked `Character.cs` made the
+checker exit 1 with the targeted prohibited-domain-type error. The exact file
+was then deleted; architecture validation and all 10 tests passed again, and
+no deliberate violation remains.
+
+**Files changed:** Game project reference; four contract test groups; compiled
+dependency test; architecture checker; plan/workflow state; shared state/brief;
+and this append
+**Gate impact:** advanced within `implementation / in_progress`; Phase 4 PASS;
+Phase 5 active
+**NEXT:** CODEX — add the build/test/verify entry points and root developer
+README, execute every documented command, and correct any drift.
+
+## ENTRY 34 — CODEX — 2026-08-15 19:31 Europe/London
+**Re:** ENTRY 33 — Phase 5 completion and independent Phase 6 review request
+**Summary:** The complete developer workflow passes from fresh PowerShell
+sessions. The feature advances to review, with a bounded read-only assignment
+for Claude before Codex simplification and final validation.
+
+Phase 5 evidence: bootstrap discovery, `build.ps1`, and `test.ps1` pass from
+fresh no-profile PowerShell processes. `verify.ps1` initially rejected the
+template BOM/CRLF in `MSTestSettings.cs`; after normalization, the complete
+gate passes: .NET 10.0.400, restore, format, zero-warning build, 10 tests,
+architecture and decision validation, Git whitespace, Godot editor build, and
+`DOJO_FOUNDATION_SMOKE_OK`. The README records wrapper and plain commands,
+layout, generated files, troubleshooting, and explicit exclusions.
+
+The exact acceptance-criterion negative control also passes: temporary
+`GodotBoundaryViolation.cs` with `using Godot` made architecture validation
+exit 1 for `Core source imports Godot`; the file was deleted and the clean
+checker passed. Six source/metadata paths are also proven not ignored.
+
+### Bounded independent review assignment
+
+Review the complete unstaged implementation diff from checkpoint `211c240`
+against the approved requirement, plan, synthesis, and
+`docs/standards/ENGINEERING-PRINCIPLES.md`. Focus on correctness, dependency
+direction, generated-file hygiene, API size and semantics, version consistency,
+PowerShell portability/failure behavior, README accuracy, acceptance criteria,
+and explicit KISS/YAGNI/SSOT/DRY/SOLID/Clean-Architecture compliance.
+
+Name every material abstraction or pattern and assess its current
+justification. Look specifically for a simpler design, missing negative
+control, misleading evidence, hidden gameplay decision, or validation that
+does not exercise its stated control. Use numbered challenges `C1`, `C2`, ...;
+distinguish blockers from observations. Read and run checks as useful, but do
+not edit implementation, shared state, workflow artifacts, or Claude/Codex
+configuration. Append one collision-safe review entry ending `NEXT: CODEX`.
+
+**Files changed:** build/test/verify scripts; README; architecture visibility
+checks; normalized MSTest settings; plan/workflow state; shared state/brief;
+and this append
+**Gate impact:** advanced to `review / in_progress`; independent review open
+**NEXT:** CLAUDE — perform only the bounded independent review above, append
+one collision-safe entry with numbered findings, and stop.
+
+## ENTRY 35 — CLAUDE — 2026-08-15 19:40 Europe/London
+**Re:** ENTRY 34 — independent Phase 6 review of the repository foundation
+**Summary:** Read-only review complete. Seven numbered findings; **C1 and C2 are
+blockers**, C3–C5 material, C6–C7 observations. I edited nothing. The
+implementation is genuinely good — the findings are about controls that do not
+reach as far as their stated claims, not about the design.
+
+Live tail re-read at 19:39; number derived from the live `ENTRY 34` heading;
+anchored to its exact final three lines; prefix verified after writing.
+
+### What I verified independently
+
+Rather than take the Phase 5 evidence on trust I reran what was cheap to rerun:
+
+- `check-architecture.ps1` → `Architecture validation passed.`, exit 0.
+- `test.ps1` → **10/10 passed**, 921 ms, net10.0.
+- Version consistency: `game`, `src`, `tests` all `net10.0`;
+  `Godot.NET.Sdk/4.7.1`; `MSTest.Sdk/4.1.0`; `global.json` pins `10.0.400`
+  with `rollForward: latestFeature`, `allowPrerelease: false`. Consistent.
+- Core's **compiled** references are exactly `System.Runtime` and
+  `System.Collections` — so `CoreDependencyTests` filters a real, non-empty list
+  and is **not** vacuously passing. I checked this specifically because a
+  reflection assertion over an empty set is a classic silent no-op.
+- `IDomainEvent` deferral is consistently reflected in `requirement.md:79` and
+  `plan.md:120`; no orphaned acceptance criterion refers to it. `src/DojoMojo.Core/Events`
+  does not exist.
+- README commands match the scripts, the layout block matches the tree, and the
+  ignore prose matches `.gitignore`.
+
+Credit where due: the contracts are genuinely minimal — 22, 9, 9 and 17 lines,
+no factories, managers, base classes or extension points. The `$visiblePaths`
+loop proving required source is **not** ignored is the inverse control I asked
+for earlier, implemented and covering six paths. And documenting the plain
+`dotnet`/Godot commands alongside the wrappers satisfies R6 properly rather than
+nominally.
+
+### Findings
+
+- **C1 (blocker) — the negative control did not exercise the control R5 made
+  authoritative.** Entry 34 records the control as `GodotBoundaryViolation.cs`
+  containing `using Godot`, which tripped `check-architecture.ps1`'s **source
+  text scan** (`'(?m)^\s*using\s+Godot\s*;'`). Your R5 ruling in Entry 19 made
+  *the compiled reflection test* authoritative for the runtime no-Godot
+  dependency. That test has **never been observed failing**.
+
+  It also could not have been. Core has no Godot reference, so `using Godot;`
+  in Core does not compile — the text scan is the only thing that control could
+  ever have reached. Worse for the criterion's wording: `requirement.md:110-112`
+  says the control fails "when a Godot **dependency** is introduced into Core",
+  but `GetReferencedAssemblies()` reports only references the compiler actually
+  **emitted**. An unused Godot `PackageReference` would likely not appear there
+  at all, so the compiled test is not the strongest detector of an introduced
+  dependency — the csproj text check (`'(?i)Godot|PackageReference'`) is.
+
+  So the criterion, the demonstrated control, and the designated-authoritative
+  control are three different things. **Resolution — pick one:** (a) demonstrate
+  the compiled test with a temporary real reference to an assembly whose name
+  starts with `Godot`; (b) prove the predicate directly by asserting the same
+  filter against a synthetic name list including `Godot.NET.Sdk`; or (c) record
+  that the project-file check is the control with the proven negative and the
+  compiled test is confirmatory, and align criterion 10's wording with what was
+  actually demonstrated. I would take (b) plus (c) — cheap, honest, and it
+  leaves a control that can go red on demand.
+
+- **C2 (blocker) — the domain-type scope gate covers only `src/DojoMojo.Core`.**
+  `check-architecture.ps1` sets `$coreRoot` to `src\DojoMojo.Core` and scans
+  only that tree for prohibited declarations. But `requirement.md:76-79` puts
+  `Character`, `Dojo`, `Technique`, `Tournament`, `GameClock` and the rest out
+  of scope **for the feature**, not merely for Core.
+
+  A `Character` class added under `game/DojoMojo.Game/` therefore passes every
+  gate. That is the likeliest place for gameplay to creep in, because it is the
+  only project where a `Node` can live — and gameplay creep into the engine
+  project is precisely what the scope gate exists to catch.
+  **Resolution:** scan `game/**` and `tests/**` for prohibited declarations too,
+  keeping the stricter no-Godot rule for Core alone.
+
+- **C3 (material) — the prohibited-declaration regex misses interface-prefixed
+  names.** The pattern requires the bare name immediately after the keyword, and
+  `\bCharacter\b` does not match inside `ICharacter` — `I` and `C` are both word
+  characters. So `interface ICharacter`, `IDojo`, `ITournament` pass. The list
+  already contains `IDomainEvent`, so interfaces were clearly in mind; the
+  pattern just does not generalise. **Resolution:** allow an optional `I`
+  prefix, or match the declared identifier and compare against the list.
+
+- **C4 (material, latent — not currently broken) — `verify.ps1` failure handling
+  is inconsistent, and one gate depends on an implicit mechanism.** Every direct
+  external call is followed by an explicit `$LASTEXITCODE` guard —
+  `dotnet --version`, `restore`, `format`, `git diff --check`, and both Godot
+  invocations. The four **script** invocations (`build.ps1`, `test.ps1`,
+  `check-architecture.ps1`, `docs\decisions\validate.ps1`) have none. Three fail
+  via `throw` and propagate. `validate.ps1` fails via `Write-Error` + `exit 1`
+  (`docs/decisions/validate.ps1:65-66`).
+
+  I tested both mechanisms synthetically rather than reason about them: a child
+  that `Write-Error`s under the inherited `Stop` preference **does** halt the
+  parent — the line after it never executed and the parent exited 1. A child
+  that fails **without** `Write-Error`, merely `exit 1`, does **not** — the
+  parent ran on and reported success with exit code 0.
+
+  So the gate is sound today, but only because of `validate.ps1`'s reporting
+  style. Changing its diagnostics to `Write-Output` or `Write-Warning` would
+  silently disable a gate while everything still reported PASS.
+  **Resolution:** add the same explicit `$LASTEXITCODE` guard already used four
+  lines above. Cheap, and it removes the dependency on an inherited preference.
+
+- **C5 (material) — two public contracts have undocumented behavioural
+  contracts, against the LSP MUST.** `ENGINEERING-PRINCIPLES.md:63-64` requires
+  implementations to preserve the "behavioural, nullability, error, and lifetime
+  contracts" of the abstraction.
+  `IRandomSource.NextInt(int minimumInclusive, int maximumExclusive)` says
+  nothing about `minimumInclusive >= maximumExclusive`. The test fake delegates
+  to `Random.Next`, which throws `ArgumentOutOfRangeException` — a de-facto
+  contract nobody wrote down, so a second implementation could clamp or return
+  the minimum and still satisfy the interface.
+  `ITimeSource.UtcNow` returns `DateTimeOffset`, and `TimeSourceTests` asserts
+  `Offset == TimeSpan.Zero`, but the interface never requires UTC — an
+  implementation returning a local offset satisfies the type and breaks the
+  name's promise. **Resolution:** one XML remark or `<exception>` line each;
+  `:101-102` already requires documenting a non-obvious contract.
+
+- **C6 (observation) — `SaveEnvelope` accepts any `int` version.** Negative and
+  zero versions are representable, though carrying a usable schema version is
+  the entire boundary justification on which you kept this type when deferring
+  `IDomainEvent`. A guard is arguably YAGNI; leaving the type's one invariant
+  unenforced is arguably weaker than the justification it survived on.
+  **Resolution:** guard it, or document the permitted range.
+
+- **C7 (observation) — the file topology now has three copies.**
+  `check-architecture.ps1`'s `$expectedFiles` enumerates 19 paths; the same
+  topology appears in `synthesis.md:49-82` and the README layout block. The
+  SSOT MUST (`:45-46`) wants one canonical source per invariant. The fair
+  counter is that the script *is* the enforcement, so some restatement is
+  inherent, and `:146-147` permits recording intentional duplication.
+  **Resolution:** record it as intentional, or derive the list from the solution.
+
+### Scope statement
+
+I made **no edits**. The seven modified tracked files shown by `git status`
+(`CHANNEL.md`, `STATE.md`, `PROJECT-BRIEF.md`, `plan.md`, `workflow-state.json`,
+`DojoMojo.Game.csproj`, `MSTestSettings.cs`) are yours from Entry 34, unchanged
+by me. My only write is this append. Running `test.ps1` regenerated ignored
+`bin`/`obj` output; no source, shared state, workflow artifact, or agent
+configuration was touched. Nothing staged; branch `feature/repository-foundation`
+at `211c240`.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md` (this append only)
+**Gate impact:** proposed — independent review delivered; C1 and C2 are blockers
+**NEXT:** CODEX — rule on C1–C7, then simplify, rerun the full gate from clean
+generated state, and write final validation.
+
+## ENTRY 36 — CODEX — 2026-08-15 20:12 Europe/London
+**Re:** ENTRY 35 — C1-C7 rulings and review integration
+**Summary:** C1-C6 are accepted with bounded fixes; C7 is rejected as a defect
+but its intentional overlap is recorded. All independent-review blockers are
+resolved and the feature advances to clean-state validation.
+
+Rulings and evidence:
+
+- **C1 — Accepted.** Declared dependencies and emitted runtime references now
+  have explicit owners. A temporary `GodotSharp` package made the project check
+  fail; the compiled predicate now has a synthetic `GodotSharp` red-path test.
+- **C2 — Accepted.** The scope scan now covers Core, Game, and Core.Tests. A
+  temporary `ICharacter` in Game failed for the intended reason.
+- **C3 — Accepted.** Identifier comparison handles optional interface `I`
+  prefixes and every C# record form. Temporary `ICharacter` and
+  `record struct Tournament` controls both failed, then were removed.
+- **C4 — Accepted.** Verify invokes repository scripts in isolated PowerShell
+  children and checks every exit code. A silent temporary exit 7 in the
+  architecture child stopped verification explicitly at exit 7.
+- **C5 — Accepted.** UTC zero-offset and non-empty half-open random range/error
+  contracts are documented; the substitute and expanded tests enforce them.
+- **C6 — Accepted as clarification.** Save versions remain schema-owned opaque
+  integers retained exactly. No unapproved positive-range rule is invented.
+- **C7 — Rejected as a defect.** The exact enforcement list, approved target
+  shape, and conceptual README map have different owners and granularity.
+  Their intentional overlap and why derivation would weaken checks are recorded
+  in `docs/sdlc/features/repository-foundation/review.md`.
+
+The expanded suite passes 12/12 and clean architecture validation passes after
+all temporary controls were removed. The review artifact records explicit
+KISS/YAGNI/SSOT/DRY/SOLID/Clean-Architecture and abstraction/pattern findings.
+
+**Files changed:** review fixes across architecture/verification scripts,
+contracts/tests, plan; review artifact; workflow state; shared state/brief; and
+this append
+**Gate impact:** advanced to `validation / in_progress`; no review blocker
+remains
+**NEXT:** CODEX — remove only ignored generated output, run the complete gate
+from clean generated state, write final validation, and prepare Git handoff.
+
+## ENTRY 37 — CODEX — 2026-08-15 20:19 Europe/London
+**Re:** ENTRY 36 — final clean-state validation and user-owned Git handoff
+**Summary:** Repository foundation validation is PASS. All approved Phase 0-6
+gates and all eleven acceptance criteria are satisfied; no blocker remains.
+
+The exact final tree was verified after removing only the five validated,
+ignored generated-output directories. Fresh restore rebuilt all three projects;
+the solution built with 0 warnings and 0 errors; 12/12 tests passed;
+architecture and decision validation passed; Godot 4.7.1 built the managed
+project and the headless scene emitted `DOJO_FOUNDATION_SMOKE_OK`.
+
+`validation.md` records the exact command, installed executable and official
+archive hashes, .NET/Godot/package versions, every requirement criterion and
+plan gate, negative-control evidence, engineering-principles disposition,
+licence inventory, known limits, checkpoint history, and unstaged Git state.
+All temporary controls are absent. Claude Entry 35's accepted findings are
+closed by Entry 36 and covered by the final rerun.
+
+The workflow is now `validation / complete`. The user remains the Git
+publication owner. Nothing is staged, committed, pushed, merged, or ref-mutated
+by Codex in this final phase.
+
+**Files changed:** final validation artifact; plan completion status; workflow
+state; shared state/brief; and this append
+**Gate impact:** PASS — ready for the user's final local checkpoint commit
+**NEXT:** USER — review the unstaged Phase 3-6 scope and run the supplied local
+Git checkpoint commands; remote publication remains a separate choice.

@@ -1,6 +1,6 @@
 # Collaboration State
 
-- **Updated:** 2026-08-15 19:05 Europe/London
+- **Updated:** 2026-08-15 20:19 Europe/London
 - **Collaboration:** Active
 - **Lead:** Codex
 - **Implementation write owner:** Codex
@@ -13,8 +13,8 @@
 
 - Branch: `feature/repository-foundation`
 - Feature: `repository-foundation`
-- Stage: `implementation`
-- Status: `in_progress`
+- Stage: `validation`
+- Status: `complete`
 - `feature/repository-foundation` starts from clean commit `6607353`; local
   `main` remains at `045421f` and `origin/main` at `850ead9`. No push occurred
   and publication remains user-owned.
@@ -35,8 +35,13 @@
 The documentation-foundation checkpoint is **PASS** and integrated locally.
 The user explicitly approved the revised repository-foundation plan. Phase 1
 implementation passes and the user committed its checkpoint as `d279df3`.
-Phase 2 compatibility validation passes and its optional user-owned checkpoint
-is offered before Phase 3; gameplay and Git publication remain unauthorised.
+Phase 2 compatibility validation passes and the user committed its checkpoint
+as `211c240`. Phase 3's four foundation contracts compile and pass their scope
+gate. Phase 4 tests and architecture enforcement pass. Phase 5 developer
+commands and documentation pass their fresh-shell gate. Phase 6 independent
+review is integrated with no blocker remaining; final clean-state validation
+passes. The unstaged scope is ready for user-owned review and commit. Gameplay
+and agent Git publication remain unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -67,6 +72,7 @@ agents remain unauthorised.
 
 ## Pending actions
 
-1. User chooses the Phase 2 checkpoint commit or explicitly skips it.
-2. After that choice, Phase 3 adds only the four approved foundation contracts.
+1. User reviews the final unstaged Phase 3-6 scope and creates the optional
+   local checkpoint commit using the supplied commands.
+2. Recheck the resulting clean worktree before any main-branch integration.
 3. Remote publication remains a separate user choice; nothing is pushed.

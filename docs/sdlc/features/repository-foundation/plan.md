@@ -63,8 +63,7 @@ the pinned configuration/bootstrap surface. Codex does not perform the commit.
 ## Phase 2 — Initialize the Godot and .NET topology
 
 **Implementation status:** Complete; compatibility gate PASS on 2026-08-15.
-Evidence: `phase2-validation.md`. Awaiting the optional user-owned checkpoint
-choice before Phase 3.
+Evidence: `phase2-validation.md`. User-owned checkpoint committed as `211c240`.
 
 1. Create `game/DojoMojo.Game/project.godot` and initialize the C# project using
    the official Godot .NET editor rather than inventing engine-owned metadata.
@@ -94,6 +93,9 @@ On a passing smoke gate, pause and offer exact user-owned checkpoint commands
 for the engine-generated project topology before adding core contracts.
 
 ## Phase 3 — Add decision-neutral core contracts
+
+**Implementation status:** Complete; compile and prohibited-scope gate PASS on
+2026-08-15. Phase 4 owns behavioral and architectural test evidence.
 
 Before adding a contract, apply
 `docs/standards/ENGINEERING-PRINCIPLES.md`: record the present dependency
@@ -126,6 +128,9 @@ behaviours; core compiles without Godot.
 
 ## Phase 4 — Test and enforce boundaries
 
+**Implementation status:** Complete; 12 tests, architecture checks, and the
+temporary negative-control gate PASS on 2026-08-15.
+
 Add headless tests for:
 
 - identity equality, inequality, empty-value policy, and formatting;
@@ -133,7 +138,10 @@ Add headless tests for:
 - deterministic random substitution and requested range forwarding;
 - save-envelope version/payload retention and immutable surface;
 - compiled Core assembly references containing no `Godot*` assembly. This test
-  is authoritative for the runtime dependency boundary.
+  is authoritative for the emitted runtime dependency boundary. The project
+  file check is authoritative for declared dependency introduction and owns the
+  temporary project-dependency negative control; the compiled predicate also
+  has a synthetic red-path test.
 
 Add a dependency-free PowerShell architecture check for complementary facts
 the compiled reflection test cannot see:
@@ -149,6 +157,10 @@ negative control, then pass after the control is removed without retaining that
 mutation.
 
 ## Phase 5 — Developer workflow and documentation
+
+**Implementation status:** Complete; fresh-shell bootstrap/build/test and full
+verification gate PASS on 2026-08-15. Interactive editor opening was previously
+confirmed by the user; the same editor path passes headless build and smoke.
 
 1. Add root PowerShell commands:
    - `scripts/build.ps1`
@@ -171,6 +183,10 @@ mutation.
 foundation; commands report exact failures and return non-zero on error.
 
 ## Phase 6 — Review, simplification, and validation
+
+**Implementation status:** Complete; independent review, integration, and final
+clean-state validation PASS. Evidence: `review.md`, `validation.md`, and channel
+Entries 35-37.
 
 1. Review scope, correctness, dependency direction, generated-file hygiene,
    public API size, version consistency, command portability, and every

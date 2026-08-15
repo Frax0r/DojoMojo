@@ -1,8 +1,8 @@
 {
   "slug": "repository-foundation",
-  "stage": "implementation",
-  "status": "in_progress",
-  "next_action": "Phase 2 compatibility validation passes. The user chooses the offered Phase 2 checkpoint commit or explicitly skips it; do not begin Phase 3 contracts until that choice is recorded.",
+  "stage": "validation",
+  "status": "complete",
+  "next_action": "Validation PASS. The Phase 3-6 scope is unstaged and ready for the user to review and create the final local checkpoint; no agent Git publication action is authorised.",
   "base_branch": "main",
   "base_sha": "045421f0e1c3bb1daeb543e69d35968601c1bcda",
   "working_branch": "feature/repository-foundation",
@@ -13,6 +13,7 @@
     "plan": "docs/sdlc/features/repository-foundation/plan.md",
     "validation": "docs/sdlc/features/repository-foundation/validation.md",
     "phase1_validation": "docs/sdlc/features/repository-foundation/phase1-validation.md",
-    "phase2_validation": "docs/sdlc/features/repository-foundation/phase2-validation.md"
+    "phase2_validation": "docs/sdlc/features/repository-foundation/phase2-validation.md",
+    "review": "docs/sdlc/features/repository-foundation/review.md"
   }
 }

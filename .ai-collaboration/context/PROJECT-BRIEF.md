@@ -6,8 +6,8 @@
 - **Repository:** `C:\code\DojoMojo`
 - **Current branch:** `feature/repository-foundation`
 - **Stage:** Pre-production design and development-process setup.
-- **Implementation state:** Repository foundation Phase 1 is committed; Phase 2
-  Godot/.NET topology and compatibility validation pass.
+- **Implementation state:** Repository foundation Phases 1 and 2 are committed;
+  Phases 3-5 and independent review pass; final validation is active.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -89,13 +89,13 @@ Exploring, and the dependency-free structural validator passes.
 - **Slug:** `repository-foundation`
 - **Requirement:** Approved 2026-08-15
 - **Complexity:** Complex, 12/18
-- **Workflow stage:** Implementation
-- **Workflow status:** `in_progress`
+- **Workflow stage:** Validation
+- **Workflow status:** `complete`
 - **Requirement artifact:** `docs/sdlc/features/repository-foundation/requirement.md`
 - **Plan:** `docs/sdlc/features/repository-foundation/plan.md`
 - **Base:** local `main` and `feature/repository-foundation` at `045421f`
-- **Next action:** User chooses the optional Phase 2 checkpoint commit or skips
-  it; Phase 3 contracts wait for that recorded choice.
+- **Next action:** Final validation passes. The user reviews and commits the
+  unstaged Phase 3-6 scope; no agent Git publication is authorised.
 
 ## Current technical direction, not yet a frozen toolchain
 
