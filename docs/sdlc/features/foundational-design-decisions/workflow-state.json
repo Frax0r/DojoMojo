@@ -1,0 +1,17 @@
+{
+  "slug": "foundational-design-decisions",
+  "stage": "implementation",
+  "status": "in_progress",
+  "next_action": "Documentation checkpoint validation passes. The user owns the commit and fast-forward into main, then creates feature/repository-foundation. This feature remains in progress; no design topic has been activated and final validation.md is not yet due.",
+  "base_branch": "main",
+  "base_sha": "850ead90c8b22af72de5bfc56dbb0ea37b7b86cc",
+  "working_branch": "feature/foundational-design-decisions",
+  "artifacts": {
+    "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
+    "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",
+    "synthesis": "docs/sdlc/features/foundational-design-decisions/synthesis.md",
+    "plan": "docs/sdlc/features/foundational-design-decisions/plan.md",
+    "validation": "docs/sdlc/features/foundational-design-decisions/validation.md",
+    "checkpoint_validation": "docs/sdlc/features/foundational-design-decisions/checkpoint-validation.md"
+  }
+}
