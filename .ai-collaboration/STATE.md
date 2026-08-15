@@ -1,6 +1,6 @@
 # Collaboration State
 
-- **Updated:** 2026-08-15 18:01 Europe/London
+- **Updated:** 2026-08-15 18:28 Europe/London
 - **Collaboration:** Active
 - **Lead:** Codex
 - **Implementation write owner:** Codex
@@ -11,12 +11,13 @@
 
 ## Current work
 
-- Branch: `feature/foundational-design-decisions`
+- Branch: `feature/repository-foundation`
 - Feature: `repository-foundation`
 - Stage: `orchestration`
 - Status: `awaiting_plan_approval`
-- Branch remains `feature/foundational-design-decisions`; the proposed new
-  feature branch has not been created and Git publication remains user-owned.
+- Local `main`, `feature/foundational-design-decisions`, and
+  `feature/repository-foundation` share verified base `045421f`. `origin/main`
+  remains at `850ead9`; no push occurred and publication remains user-owned.
 
 ## Settled collaboration direction
 
@@ -31,9 +32,9 @@
 
 ## Current gate
 
-The documentation-foundation checkpoint is **PASS**, including the canonical
-engineering-standard amendment and Entry 24 rulings. The user may commit the
-current branch, fast-forward `main`, and create `feature/repository-foundation`.
+The documentation-foundation checkpoint is **PASS** and integrated locally.
+The repository-foundation branch is clean and its workflow now records base
+`045421f`. The current gate is explicit user approval of the revised plan.
 Agents remain unauthorised to mutate Git.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
@@ -64,9 +65,8 @@ code, topic transition, or Git mutation is authorised yet.
 
 ## Pending actions
 
-1. User commits the validated checkpoint on
-   `feature/foundational-design-decisions`.
-2. User fast-forwards `main` and creates `feature/repository-foundation`.
-3. Codex verifies the new base and presents the Entry 24-revised plan for
-   explicit user approval; no implementation precedes approval.
+1. User approves or requests revisions to the repository-foundation plan.
+2. On explicit approval, Codex transitions the feature to implementation and
+   begins Phase 1 on `feature/repository-foundation`.
+3. Remote publication remains a separate user choice; nothing is pushed.
 4. Fresh context probes remain useful future assurance.

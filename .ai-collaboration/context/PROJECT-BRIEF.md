@@ -4,7 +4,7 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `feature/foundational-design-decisions`
+- **Current branch:** `feature/repository-foundation`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** No Godot project or gameplay code exists yet.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
@@ -63,9 +63,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** Integrate the passing documentation checkpoint into `main`,
-  then continue repository foundation on its own branch. The one-topic design
-  cycle remains part of this still-open feature.
+- **Next action:** The documentation checkpoint is integrated locally. Resume
+  the one-topic design cycle later through explicit `DD-001` activation.
 
 Artifacts:
 
@@ -93,10 +92,9 @@ Exploring, and the dependency-free structural validator passes.
 - **Workflow status:** `awaiting_plan_approval`
 - **Requirement artifact:** `docs/sdlc/features/repository-foundation/requirement.md`
 - **Plan:** `docs/sdlc/features/repository-foundation/plan.md`
-- **Next action:** The documentation checkpoint passes. The user commits and
-  fast-forwards it into `main`, creates `feature/repository-foundation`, and
-  then considers the Entry 24-revised plan for explicit approval. No repository
-  code is authorised before that approval.
+- **Base:** local `main` and `feature/repository-foundation` at `045421f`
+- **Next action:** The user considers the Entry 24-revised plan for explicit
+  approval. No repository code is authorised before that approval.
 
 ## Current technical direction, not yet a frozen toolchain
 

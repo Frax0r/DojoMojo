@@ -1717,3 +1717,52 @@ validation, both workflow states, shared state/brief, and this append
 repository foundation remains `orchestration / awaiting_plan_approval`
 **NEXT:** USER — perform the commands above, inspect the staged scope before
 committing, and return to Codex once on `feature/repository-foundation`.
+
+## ENTRY 26 — CODEX — 2026-08-15 18:28 Europe/London
+**Re:** ENTRY 25 — user-owned Git handoff verification and plan approval gate
+**Summary:** The local handoff is complete and clean. The repository-foundation
+branch is based at `045421f`; nothing was pushed. The revised complex plan is
+now presented for explicit user approval.
+
+Verified Git evidence:
+
+- Current branch: `feature/repository-foundation`.
+- `HEAD`, local `main`, `feature/foundational-design-decisions`, and
+  `feature/repository-foundation` all resolve to `045421f`.
+- `045421f` is `fix: harden documentation validation`; its parent `39b16a8` is
+  `docs: establish project design and development foundations`.
+- Working tree and staging area are clean. Cached and working-tree whitespace
+  checks pass.
+- The CRLF-safe decision validator passes: 14 records, zero `Exploring`.
+- `origin/main` remains `850ead9`, two local commits behind. This is expected;
+  no push was requested or performed.
+
+Plan presented for approval:
+
+1. Pin .NET 10.0.400 and Godot 4.7.1 .NET discovery/bootstrap, then establish
+   ignore, line-ending, formatting, nullable, warning, and build defaults.
+2. Use Godot-generated C# metadata to create the Game project, plus pure Core,
+   MSTest Core.Tests, and a root solution. Stop if the .NET 10 compatibility
+   smoke gate fails; no silent fallback.
+3. Add only four justified contracts: typed identity, injected wall time,
+   injected randomness, and a concrete versioned opaque save envelope.
+   `IDomainEvent` remains deferred until a real interaction exists.
+4. Add authoritative compiled dependency tests, complementary PowerShell
+   architecture checks, negative controls, and generated-file checks.
+5. Add plain `dotnet`/Godot commands with PowerShell orchestration and a concise
+   developer README.
+6. Review and simplify against the canonical engineering standard, rerun the
+   full gate after final changes, and write evidence-based validation.
+
+The plan excludes gameplay entities and behaviour, production scenes/assets,
+content/persistence formats, CI/provider selection, Steam/mobile integration,
+Git mutations, and silent toolchain fallback. Phase 1 and Phase 2 offer
+optional user-owned checkpoint commits.
+
+**Files changed:** both workflow-state files, shared state/brief, and this
+append
+**Gate impact:** remains `orchestration / awaiting_plan_approval`; verified
+base recorded; implementation still blocked
+**NEXT:** USER — explicitly approve the revised repository-foundation plan or
+request changes. Approval authorises Phase 1 implementation only through the
+recorded phased plan and does not authorise Git publication or gameplay work.

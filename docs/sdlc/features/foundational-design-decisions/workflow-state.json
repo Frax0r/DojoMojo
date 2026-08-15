@@ -2,7 +2,7 @@
   "slug": "foundational-design-decisions",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "Documentation checkpoint validation passes. The user owns the commit and fast-forward into main, then creates feature/repository-foundation. This feature remains in progress; no design topic has been activated and final validation.md is not yet due.",
+  "next_action": "The documentation checkpoint is integrated locally at 045421f. The separately gated repository-foundation feature is now on its own branch. This feature remains in progress; resume its one-topic cycle only through explicit DD-001 activation.",
   "base_branch": "main",
   "base_sha": "850ead90c8b22af72de5bfc56dbb0ea37b7b86cc",
   "working_branch": "feature/foundational-design-decisions",
