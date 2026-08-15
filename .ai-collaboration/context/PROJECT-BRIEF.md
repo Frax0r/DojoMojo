@@ -4,10 +4,11 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `feature/repository-foundation`
+- **Current branch:** `design/dd-001-tournament-bout-experience`
 - **Stage:** Pre-production design and development-process setup.
-- **Implementation state:** Repository foundation Phases 1 and 2 are committed;
-  Phases 3-5 and independent review pass; final validation is active.
+- **Implementation state:** Repository foundation is validated, committed, and
+  integrated into `main` at `7343f58`; `DD-001` is Provisional pending its
+  specified playable test.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -64,8 +65,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** The documentation checkpoint is integrated locally. Resume
-  the one-topic design cycle later through explicit `DD-001` activation.
+- **Next action:** Validate and checkpoint the Provisional `DD-001` record, then
+  ask the user whether to activate `DD-002`; do not implement gameplay here.
 
 Artifacts:
 
@@ -81,21 +82,20 @@ experience is currently proposed first because it constrains techniques, AI,
 input, animation, UI, pacing, and prototype scope.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
-`docs/decisions/REGISTER.md` links fourteen records, all Open with zero
-Exploring, and the dependency-free structural validator passes.
+`docs/decisions/REGISTER.md` links fourteen records: `DD-001` is Provisional
+pending playtest, the other thirteen are Open, and none is Exploring.
 
 ## Active SDLC gate
 
-- **Slug:** `repository-foundation`
-- **Requirement:** Approved 2026-08-15
-- **Complexity:** Complex, 12/18
-- **Workflow stage:** Validation
-- **Workflow status:** `complete`
-- **Requirement artifact:** `docs/sdlc/features/repository-foundation/requirement.md`
-- **Plan:** `docs/sdlc/features/repository-foundation/plan.md`
-- **Base:** local `main` and `feature/repository-foundation` at `045421f`
-- **Next action:** Final validation passes. The user reviews and commits the
-  unstaged Phase 3-6 scope; no agent Git publication is authorised.
+- **Slug:** `foundational-design-decisions`
+- **Requirement:** Approved
+- **Complexity:** Complex, 15/18
+- **Workflow stage:** Implementation, one-topic design cycle
+- **Workflow status:** `in_progress`
+- **Active topic:** None; `DD-001` concluded Provisional pending playtest
+- **Branch:** `design/dd-001-tournament-bout-experience` from `7343f58`
+- **Next action:** Validate and integrate the `DD-001` checkpoint before the
+  user activates another topic.
 
 ## Current technical direction, not yet a frozen toolchain
 
@@ -137,7 +137,7 @@ separate Codex on-demand router are established; neither agent imports the
 other's instruction file. Shared standards remain targeted for neutral
 `docs/**` locations.
 
-The user approved the foundation-first plan on 2026-08-15. The feature is now in
-implementation for neutral documentation and the decision system. Repository
-code remains subject to the independent `repository-foundation` requirement and
-plan gates; gameplay behaviour remains behind its six-topic decision gate.
+The repository foundation passed and is integrated on `main`. The user made
+`DD-001` Provisional pending its playable test on 2026-08-15. Gameplay behavior
+remains behind the recorded one-topic decision cycle and the later prototype
+feature's independent SDLC gates.
