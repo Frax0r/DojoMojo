@@ -2518,3 +2518,118 @@ pass. No gameplay, engine work, or Git publication was performed.
 checkpoint required before another topic activates
 **NEXT:** USER — review and commit this bounded DD-001 documentation checkpoint;
 after it is integrated, tell Codex whether to activate `DD-002`.
+
+## ENTRY 42 — CODEX — 2026-08-15 22:23 Europe/London
+**Re:** ENTRY 41 — user-approved DD-002 activation
+**Summary:** The DD-001 checkpoint is integrated cleanly and the user
+explicitly approved activating `DD-002` — Prototype Fun Hypothesis and Scope.
+It is now the sole Exploring foundational topic.
+
+The bounded branch `design/dd-002-prototype-fun-hypothesis-scope` was created
+from clean `main` commit `9069478`. The register, record, workflow state, shared
+state, and factual brief now agree on the activation. `DD-001` remains
+Provisional pending its playable test; the other twelve topics remain Open.
+
+The routed source documents expose an important starting distinction. The old
+MVP asks whether a broad loop spanning training, style development, team
+selection, competition, prestige, and improvement is fun, but it bundles five
+students, facilities, schedules, recruitment, events, and a team tournament
+before isolating which player experience carries the game. DD-002 will first
+state one falsifiable central fun hypothesis, then select the smallest cycle
+and comparison cases capable of disproving it. The Provisional DD-001 coaching
+experience is evidence-bearing input, not automatic authorisation to build it.
+
+Decision validation passes with 14 records and exactly 1 Exploring topic.
+Workflow JSON and whitespace checks pass; nothing is staged. No gameplay or
+prototype implementation is authorised by this activation.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-002.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** advanced — DD-002 activated as the sole Exploring topic
+**NEXT:** USER — identify the one player experience that must be enjoyable in
+the smallest prototype even if facilities, recruitment, events, exploration,
+and long-term campaign progression are absent.
+
+## ENTRY 43 — CODEX — 2026-08-16 00:07 Europe/London
+**Re:** ENTRY 42 — DD-002 user-led design synthesis and playtest gate
+**Summary:** DD-002 now has a user-endorsed central fun hypothesis, connected
+micro-campaign, controlled comparison framework, and falsifiable later
+playtest gate. No technical implementation is authorised.
+
+The central hypothesis is that players enjoy shaping distinctive people and an
+emerging dojo through scarce, value-laden choices, then seeing those choices
+expressed readably in autonomous tournament performance and persistent RPG
+consequences. A fun isolated bout is explicitly insufficient evidence.
+
+The bounded prototype now connects:
+
+- a walkable greybox dojo, one established student, and two willing prospects;
+- an observed trial and tutorial spar, one capacity-constrained recruit choice,
+  and a persistent unselected character used as a controlled rival scenario;
+- six preparation periods with routine schedules and one significant master
+  action per period, plus one visible physical-dojo improvement;
+- two primary doctrines, four cross-compatible secondary influences, RPG-led
+  discovery, permissiveness, student alignment, and soft multi-layer culture;
+- competing town-resource and rogue-den leads where only one can be attended;
+- separate intelligence Acquisition, Analysis, Security, and Misdirection,
+  active counter-scouting, sourced Prepared Responses, and the endorsed
+  Observed/Understood/Practised/Mastered learning template;
+- NPC-led plus UI-confirmed explanation of subtle causal mechanics; and
+- a two-bout dojo fixture with scouting, locked assignments, repeat-fighter
+  condition carry, challenge-scaled development, medical substitution with a
+  bounded short-notice preparedness cost, and DD-001 coaching.
+
+The 90–120 minute blind-run and 45–60 minute comparison-replay estimates are
+soft planning guardrails. The prototype is a learning instrument: controlled
+presets compare recruits, doctrines, event leads, scarcity, scouting and
+preparation, counter-scouting, roster strategies, coaching behaviour, and
+walkable presence. A mechanic is retained only when players notice, understand,
+care about, and meaningfully miss its contribution.
+
+The user explicitly directed that Claude review be skipped for this
+product-design checkpoint; independent review remains expected for later
+technical design and implementation. Decision validation passes with 14
+records and exactly 1 Exploring topic. Workflow JSON and whitespace checks
+pass; nothing is staged and no gameplay was implemented.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-002.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** DD-002 direction and later playtest gate integrated; no design
+blocker remains; status choice pending
+**NEXT:** USER — choose whether `DD-002` remains Exploring or becomes
+Provisional pending the later connected playable test.
+
+## ENTRY 44 — CODEX — 2026-08-16 00:09 Europe/London
+**Re:** ENTRY 43 — user-approved DD-002 status transition
+**Summary:** The user explicitly approved the documented prototype fun
+hypothesis and connected scope as Provisional pending its later playable test.
+This is not Accepted and does not authorise prototype implementation.
+
+The canonical register and `DD-002` record now agree on `Provisional`. The
+record preserves the learning-first purpose, controlled comparisons, failure
+conditions, downstream ownership boundaries, and user direction to skip Claude
+review for this product-design checkpoint. A failed or ambiguous playtest can
+return the direction to Exploring or remove mechanics without treating their
+implementation cost as evidence of value.
+
+`DD-001` and `DD-002` are Provisional pending their respective playable tests.
+The other twelve foundational topics remain Open, and none is Exploring.
+Following the approved order, `DD-010` is the next candidate topic but cannot
+activate until this branch is integrated and the user explicitly approves it.
+
+Decision validation passes with 14 records and 0 Exploring topics. Workflow
+JSON, live-status, whitespace, temporary-file, and staging checks pass. No
+gameplay, prototype code, or agent Git publication was performed.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-002.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** DD-002 concluded Provisional pending connected playtest;
+user-owned Git checkpoint required before another topic activates
+**NEXT:** USER — review and commit this bounded DD-002 documentation checkpoint;
+after integration, tell Codex whether to activate `DD-010`.

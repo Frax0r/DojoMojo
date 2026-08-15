@@ -1,8 +1,8 @@
 # Foundational Decision Register
 
 The record linked from each row carries discussion detail. One foundational
-topic may be active at a time. No topic is currently Exploring; `DD-001` is
-Provisional pending its specified playable test.
+topic may be active at a time. No topic is currently Exploring; `DD-001` and
+`DD-002` are Provisional pending their specified playable tests.
 
 ## Status domains
 
@@ -16,7 +16,7 @@ standards.
 | ID | Topic | Status | Affected domains | Evidence state | Record |
 | --- | --- | --- | --- | --- | --- |
 | DD-001 | Tournament bout experience | Provisional | combat, input, presentation | Prototype specified; playtest pending | [DD-001](records/DD-001.md) |
-| DD-002 | Prototype fun hypothesis and scope | Open | prototype, core loop, playtests | Not gathered | [DD-002](records/DD-002.md) |
+| DD-002 | Prototype fun hypothesis and scope | Provisional | prototype, core loop, playtests | Connected playtest specified; pending | [DD-002](records/DD-002.md) |
 | DD-003 | Time, ageing, and campaign pacing | Open | time, progression, lineage | Not gathered | [DD-003](records/DD-003.md) |
 | DD-004 | Player embodiment and management | Open | exploration, scheduling, delegation | Not gathered | [DD-004](records/DD-004.md) |
 | DD-005 | Student and school story model | Open | characters, relationships, history | Not gathered | [DD-005](records/DD-005.md) |

@@ -4,11 +4,11 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `design/dd-001-tournament-bout-experience`
+- **Current branch:** `design/dd-002-prototype-fun-hypothesis-scope`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
-  integrated into `main` at `7343f58`; `DD-001` is Provisional pending its
-  specified playable test.
+  integrated into `main`; `DD-001` and `DD-002` are Provisional pending their
+  specified playable tests, with no foundational topic Exploring.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -65,8 +65,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** Validate and checkpoint the Provisional `DD-001` record, then
-  ask the user whether to activate `DD-002`; do not implement gameplay here.
+- **Next action:** Validate and checkpoint the Provisional `DD-002` direction,
+  then ask the user whether to activate `DD-010`; do not implement gameplay.
 
 Artifacts:
 
@@ -82,8 +82,8 @@ experience is currently proposed first because it constrains techniques, AI,
 input, animation, UI, pacing, and prototype scope.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
-`docs/decisions/REGISTER.md` links fourteen records: `DD-001` is Provisional
-pending playtest, the other thirteen are Open, and none is Exploring.
+`docs/decisions/REGISTER.md` links fourteen records: `DD-001` and `DD-002` are
+Provisional pending playtest, the other twelve are Open, and none is Exploring.
 
 ## Active SDLC gate
 
@@ -92,10 +92,10 @@ pending playtest, the other thirteen are Open, and none is Exploring.
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation, one-topic design cycle
 - **Workflow status:** `in_progress`
-- **Active topic:** None; `DD-001` concluded Provisional pending playtest
-- **Branch:** `design/dd-001-tournament-bout-experience` from `7343f58`
-- **Next action:** Validate and integrate the `DD-001` checkpoint before the
-  user activates another topic.
+- **Active topic:** None; `DD-002` concluded Provisional pending playtest
+- **Branch:** `design/dd-002-prototype-fun-hypothesis-scope` from `9069478`
+- **Next action:** Validate and integrate the `DD-002` checkpoint before the
+  user activates `DD-010`.
 
 ## Current technical direction, not yet a frozen toolchain
 
@@ -138,6 +138,7 @@ other's instruction file. Shared standards remain targeted for neutral
 `docs/**` locations.
 
 The repository foundation passed and is integrated on `main`. The user made
-`DD-001` Provisional pending its playable test on 2026-08-15. Gameplay behavior
-remains behind the recorded one-topic decision cycle and the later prototype
+`DD-001` Provisional pending its playable test on 2026-08-15 and made `DD-002`
+Provisional pending its connected playable test on 2026-08-16. Gameplay
+behavior remains behind the one-topic decision cycle and the later prototype
 feature's independent SDLC gates.

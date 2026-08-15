@@ -2,10 +2,10 @@
   "slug": "foundational-design-decisions",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "DD-001 is Provisional pending its specified playable test by explicit user approval. Validate the per-topic record and complete the user-owned Git checkpoint before asking the user to activate DD-002; do not implement gameplay under this documentation branch.",
+  "next_action": "DD-002 is Provisional pending its connected playable test by explicit user approval. Validate the zero-Exploring register and complete the user-owned Git checkpoint before asking the user to activate DD-010; do not implement gameplay under this documentation branch.",
   "base_branch": "main",
-  "base_sha": "7343f5809f129a5922593651119b2a41fb7f85c4",
-  "working_branch": "design/dd-001-tournament-bout-experience",
+  "base_sha": "9069478d003fc2d86922062572b180b1639ce479",
+  "working_branch": "design/dd-002-prototype-fun-hypothesis-scope",
   "artifacts": {
     "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
     "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",
