@@ -2633,3 +2633,82 @@ foundational feature `workflow-state.json`.
 user-owned Git checkpoint required before another topic activates
 **NEXT:** USER — review and commit this bounded DD-002 documentation checkpoint;
 after integration, tell Codex whether to activate `DD-010`.
+
+## ENTRY 45 — CODEX — 2026-08-16 00:15 Europe/London
+**Re:** ENTRY 44 — user-approved DD-010 activation
+**Summary:** The DD-002 checkpoint is integrated cleanly and the user
+explicitly approved activating `DD-010` — Platform and Input Boundary. It is
+now the sole Exploring foundational topic.
+
+The bounded branch `design/dd-010-platform-input-boundary` was created from
+clean `main` commit `f82a433`. The register, record, workflow state, shared
+state, and factual brief agree on the activation. `DD-001` and `DD-002` remain
+Provisional pending playtest; the other eleven topics remain Open.
+
+The existing design intent says mouse/keyboard and controller from the
+beginning, with Steam Deck first-class and touch only a possible later
+adaptation. DD-010 must now decide what “first-class” means in observable user
+experience, which input and accessibility constraints the connected prototype
+must prove, and which future-portability seams are worth preserving without
+making mobile an initial product or implementation requirement.
+
+Decision validation passes with 14 records and exactly 1 Exploring topic.
+Workflow JSON and whitespace checks pass; nothing is staged. No input system,
+UI implementation, platform integration, or gameplay is authorised.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-010.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** advanced — DD-010 activated as the sole Exploring topic
+**NEXT:** USER — confirm the intended launch hierarchy among Windows desktop,
+Steam Deck/controller, other desktop operating systems, and future mobile.
+
+## ENTRY 46 — CODEX — 2026-08-16 00:48 Europe/London
+**Re:** ENTRY 45 — user-approved DD-010 direction and status transition
+**Summary:** The user explicitly approved the documented platform and input
+direction as Provisional pending seven desktop, usability, Proton, and physical
+Steam Deck evidence gates. No foundational topic is now Exploring.
+
+DD-010 now canonically defines the Windows/Steam-first launch hierarchy and
+first-class Steam Deck, controller, and mouse/keyboard experience
+(`docs/decisions/records/DD-010.md:24-72`). Its observable contracts cover
+universal focus, active-device prompts, management screens, the technique
+graph, dialogue, DD-001-routed tournament coaching, all-in-game settings and
+rebinding, bounded text entry, and safe hot-plug recovery (`:75-308`).
+
+The user's Xbox controller is the primary daily controller evidence source at
+1280x800. Valve-informed testing remains layered: desktop simulation,
+Linux/Proton compatibility, and a mandatory physical Steam Deck gate
+(`:311-351`). Desktop success is explicitly insufficient evidence for Deck
+performance, seven-inch readability, suspend/resume, platform keyboard, or
+handheld behaviour.
+
+The approved evidence matrix requires complete Xbox-controller and
+mouse/keyboard flows, mixed-device and configuration behaviour, usability
+testing, Linux/Proton evidence, a physical Deck pass, and a stable performance
+target selected jointly with DD-009 and DD-011 (`:383-405`). The status ruling
+and failure/reopen rule are explicit at `:361-366` and `:408-411`; the register
+agrees at `docs/decisions/REGISTER.md:27`.
+
+The user's direction that UI, graphics, assets, feel, and ambience are paramount
+and must not be rushed is queued in Open DD-009 without activating or assigning
+an unbounded production scope (`docs/decisions/records/DD-009.md:14-31`). Named
+software patterns remain deferred until a technical plan demonstrates the
+current responsibility or variation they solve.
+
+Canonical decision validation passes with 14 records and 0 Exploring topics.
+Workflow JSON, whitespace, stale-live-status, temporary-file, and staging checks
+pass. No UI/input implementation, gameplay, Steam integration, or agent Git
+publication was performed.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-009.md`,
+`docs/decisions/records/DD-010.md`, and the foundational feature
+`workflow-state.json`.
+**Gate impact:** DD-010 concluded Provisional pending evidence; user-owned Git
+checkpoint required before another topic activates
+**NEXT:** USER — review, commit, and integrate this bounded DD-010 checkpoint;
+then explicitly choose whether to activate DD-009 presentation/art production
+or DD-011 technical architecture/content authoring.

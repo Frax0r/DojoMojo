@@ -2,10 +2,10 @@
   "slug": "foundational-design-decisions",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "DD-002 is Provisional pending its connected playable test by explicit user approval. Validate the zero-Exploring register and complete the user-owned Git checkpoint before asking the user to activate DD-010; do not implement gameplay under this documentation branch.",
+  "next_action": "DD-010 is Provisional by explicit user approval pending its seven desktop, usability, Proton, and physical Steam Deck evidence gates. No foundational topic is Exploring. User-owned Git checkpoint and integration are required before explicitly selecting and activating the next topic; DD-009 is the natural design candidate given the paramount visual-quality direction, while DD-011 owns later technical implementation choices.",
   "base_branch": "main",
-  "base_sha": "9069478d003fc2d86922062572b180b1639ce479",
-  "working_branch": "design/dd-002-prototype-fun-hypothesis-scope",
+  "base_sha": "f82a433a4cbc321a5e216f512292cd233a6b6aa4",
+  "working_branch": "design/dd-010-platform-input-boundary",
   "artifacts": {
     "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
     "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",

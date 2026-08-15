@@ -4,11 +4,11 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `design/dd-002-prototype-fun-hypothesis-scope`
+- **Current branch:** `design/dd-010-platform-input-boundary`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
-  integrated into `main`; `DD-001` and `DD-002` are Provisional pending their
-  specified playable tests, with no foundational topic Exploring.
+  integrated into `main`; `DD-001`, `DD-002`, and `DD-010` are Provisional
+  pending their specified evidence, and no foundational topic is Exploring.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -35,6 +35,12 @@ succession.
   **Octopath Traveler**.
 - The aesthetic target is firm. Exact rendering, camera, shader, pixel scale,
   and asset-production techniques remain undecided.
+- UI/UX, interaction feel, graphical quality, and ambience are paramount product
+  qualities rather than end-stage polish. Each must still be expressed through
+  observable design and validation criteria in its owning decision.
+- Final presentation and assets should not be rushed or weakened merely to
+  increase volume. The aim is an outstanding cohesive authored result; exact
+  sustainable scope and pipeline remain queued for Open `DD-009`.
 - Canonical game documentation should be agent-neutral rather than owned by
   `.chatGPT/` or `.claude/`.
 
@@ -65,8 +71,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** Validate and checkpoint the Provisional `DD-002` direction,
-  then ask the user whether to activate `DD-010`; do not implement gameplay.
+- **Next action:** User-owned commit and integration of the DD-010 checkpoint,
+  followed by explicit selection of the next foundational topic.
 
 Artifacts:
 
@@ -82,8 +88,8 @@ experience is currently proposed first because it constrains techniques, AI,
 input, animation, UI, pacing, and prototype scope.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
-`docs/decisions/REGISTER.md` links fourteen records: `DD-001` and `DD-002` are
-Provisional pending playtest, the other twelve are Open, and none is Exploring.
+`docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`, and
+`DD-010` are Provisional pending evidence, and the other eleven are Open.
 
 ## Active SDLC gate
 
@@ -92,10 +98,11 @@ Provisional pending playtest, the other twelve are Open, and none is Exploring.
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation, one-topic design cycle
 - **Workflow status:** `in_progress`
-- **Active topic:** None; `DD-002` concluded Provisional pending playtest
-- **Branch:** `design/dd-002-prototype-fun-hypothesis-scope` from `9069478`
-- **Next action:** Validate and integrate the `DD-002` checkpoint before the
-  user activates `DD-010`.
+- **Active topic:** None; `DD-010` concluded Provisional pending evidence
+- **Branch:** `design/dd-010-platform-input-boundary` from `f82a433`
+- **Next action:** User-owned commit and integration of the DD-010 checkpoint,
+  followed by explicit selection of the next topic. `DD-009` is the natural
+  design candidate; `DD-011` owns later technical choices.
 
 ## Current technical direction, not yet a frozen toolchain
 
@@ -138,7 +145,8 @@ other's instruction file. Shared standards remain targeted for neutral
 `docs/**` locations.
 
 The repository foundation passed and is integrated on `main`. The user made
-`DD-001` Provisional pending its playable test on 2026-08-15 and made `DD-002`
-Provisional pending its connected playable test on 2026-08-16. Gameplay
-behavior remains behind the one-topic decision cycle and the later prototype
-feature's independent SDLC gates.
+`DD-001` Provisional pending its playable test on 2026-08-15, made `DD-002`
+Provisional pending its connected playable test on 2026-08-16, and made
+`DD-010` Provisional pending desktop, usability, Proton, and physical Steam Deck
+evidence on 2026-08-16. Input and gameplay behavior remain behind the
+one-topic decision cycle and later implementation feature gates.
