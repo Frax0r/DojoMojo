@@ -4,11 +4,12 @@
 
 - **Feature slug:** `repository-foundation`
 - **Classification:** Complex, 12/18
-- **Status:** Awaiting explicit plan approval
+- **Status:** Approved for implementation
+- **Approved:** 2026-08-15 by explicit user approval
 - **Review revision:** Claude R1-R7 and Entry 24 C1-C4 integrated by Codex on
   2026-08-15
-- **Implementation authority:** None until this plan is explicitly approved and
-  the user-owned Git handoff is complete
+- **Implementation authority:** Granted for the phased scope below; Git
+  publication and gameplay work remain unauthorised
 
 ## Approved-scope target
 
@@ -30,6 +31,9 @@ Create no gameplay or substantive domain model.
 Codex does not stage, commit, push, merge, or mutate refs under this plan.
 
 ## Phase 1 — Pin and bootstrap tools
+
+**Implementation status:** Complete; validation PASS on 2026-08-15. Evidence:
+`phase1-validation.md`. Awaiting the optional user-owned checkpoint choice.
 
 1. Add `global.json` for SDK `10.0.400`, `rollForward: latestFeature`, and no
    prerelease SDK.

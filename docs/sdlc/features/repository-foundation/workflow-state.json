@@ -1,8 +1,8 @@
 {
   "slug": "repository-foundation",
-  "stage": "orchestration",
-  "status": "awaiting_plan_approval",
-  "next_action": "The clean repository-foundation branch and base SHA are verified. Present the Entry 24-revised plan for explicit user approval; no implementation is authorised before approval.",
+  "stage": "implementation",
+  "status": "in_progress",
+  "next_action": "Phase 1 validation passes. The user chooses the offered checkpoint commit or explicitly skips it; do not begin engine-generated Phase 2 until that choice is recorded.",
   "base_branch": "main",
   "base_sha": "045421f0e1c3bb1daeb543e69d35968601c1bcda",
   "working_branch": "feature/repository-foundation",
@@ -11,6 +11,7 @@
     "assessment": "docs/sdlc/features/repository-foundation/assessment.md",
     "synthesis": "docs/sdlc/features/repository-foundation/synthesis.md",
     "plan": "docs/sdlc/features/repository-foundation/plan.md",
-    "validation": "docs/sdlc/features/repository-foundation/validation.md"
+    "validation": "docs/sdlc/features/repository-foundation/validation.md",
+    "phase1_validation": "docs/sdlc/features/repository-foundation/phase1-validation.md"
   }
 }

@@ -1,0 +1,35 @@
+# Repository-local and user-local tools
+.tools/
+.local/
+
+# Godot-generated imports and editor state
+.godot/
+**/.godot/
+
+# .NET build and test output
+**/bin/
+**/obj/
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE and editor state
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs, temporary files, and OS noise
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

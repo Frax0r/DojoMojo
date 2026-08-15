@@ -1,6 +1,6 @@
 # Collaboration State
 
-- **Updated:** 2026-08-15 18:28 Europe/London
+- **Updated:** 2026-08-15 18:42 Europe/London
 - **Collaboration:** Active
 - **Lead:** Codex
 - **Implementation write owner:** Codex
@@ -13,11 +13,11 @@
 
 - Branch: `feature/repository-foundation`
 - Feature: `repository-foundation`
-- Stage: `orchestration`
-- Status: `awaiting_plan_approval`
-- Local `main`, `feature/foundational-design-decisions`, and
-  `feature/repository-foundation` share verified base `045421f`. `origin/main`
-  remains at `850ead9`; no push occurred and publication remains user-owned.
+- Stage: `implementation`
+- Status: `in_progress`
+- `feature/repository-foundation` starts from clean commit `6607353`; local
+  `main` remains at `045421f` and `origin/main` at `850ead9`. No push occurred
+  and publication remains user-owned.
 
 ## Settled collaboration direction
 
@@ -33,9 +33,10 @@
 ## Current gate
 
 The documentation-foundation checkpoint is **PASS** and integrated locally.
-The repository-foundation branch is clean and its workflow now records base
-`045421f`. The current gate is explicit user approval of the revised plan.
-Agents remain unauthorised to mutate Git.
+The user explicitly approved the revised repository-foundation plan. Phase 1
+implementation is complete and its validation passes. The approved optional
+user-owned checkpoint is now offered before Phase 2; gameplay and Git
+publication remain unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -60,13 +61,13 @@ Claude's Entry 24 routing changes pass. Codex accepted C2-C4 and partially
 accepted C1: `SaveEnvelope<TPayload>` remains with a current boundary
 justification; `IDomainEvent` is deferred until a real interaction exists.
 
-No Godot/C# project, dependency restore, substantive domain behaviour, gameplay
-code, topic transition, or Git mutation is authorised yet.
+Repository configuration and the approved foundation skeleton are authorised.
+Substantive domain behaviour, gameplay, topic transitions, and Git mutation by
+agents remain unauthorised.
 
 ## Pending actions
 
-1. User approves or requests revisions to the repository-foundation plan.
-2. On explicit approval, Codex transitions the feature to implementation and
-   begins Phase 1 on `feature/repository-foundation`.
+1. User chooses the Phase 1 checkpoint commit or explicitly skips it.
+2. After that choice, Phase 2 creates engine-owned metadata and runs the
+   compatibility smoke gate.
 3. Remote publication remains a separate user choice; nothing is pushed.
-4. Fresh context probes remain useful future assurance.

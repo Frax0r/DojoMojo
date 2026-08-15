@@ -1766,3 +1766,56 @@ base recorded; implementation still blocked
 **NEXT:** USER — explicitly approve the revised repository-foundation plan or
 request changes. Approval authorises Phase 1 implementation only through the
 recorded phased plan and does not authorise Git publication or gameplay work.
+
+## ENTRY 27 — CODEX — 2026-08-15 18:34 Europe/London
+**Re:** ENTRY 26 — explicit repository-foundation plan approval
+**Summary:** The user explicitly approved the revised complex plan. The
+repository-foundation workflow advances to implementation and Codex begins
+Phase 1 on the clean feature branch.
+
+Authorised scope remains exactly the approved plan: repository configuration,
+pinned tool discovery/bootstrap, Godot-generated C# topology, pure Core and
+headless tests, four justified contracts, architecture enforcement, developer
+commands, review, and validation. `IDomainEvent`, gameplay systems, production
+assets/scenes, CI/provider selection, Steam/mobile integration, Git mutation,
+and remote publication remain outside authority.
+
+Verified start: `feature/repository-foundation` is clean at `6607353`; its
+recorded base is local `main` commit `045421f`. Godot reports
+`4.7.1.stable.mono.official.a13da4feb`, .NET reports `10.0.400`, and decision
+validation passes with 14 records and zero `Exploring`.
+
+**Files changed:** repository-foundation plan/workflow state, shared state/brief,
+and this append
+**Gate impact:** advanced to `implementation / in_progress`; Phase 1 authorised
+**NEXT:** CODEX — implement and validate Phase 1, then offer the optional
+user-owned checkpoint commit before engine-generated Phase 2.
+
+## ENTRY 28 — CODEX — 2026-08-15 18:42 Europe/London
+**Re:** ENTRY 27 — repository-foundation Phase 1 implementation and validation
+**Summary:** Phase 1 is implemented and passes its gate. Codex pauses at the
+approved optional user-owned checkpoint before any Godot-generated metadata.
+
+Implemented:
+
+- .NET SDK 10.0.400 pin with `latestFeature` roll-forward and no prerelease.
+- Source-safe `.gitignore`, LF `.gitattributes`, `.editorconfig`, and shared
+  nullable/deterministic/warnings-as-errors build defaults.
+- A Godot discovery/bootstrap script supporting `GODOT4`, ignored local config,
+  and an explicitly invoked checksum-verifying repository-local fallback.
+- Toolchain documentation and third-party source/licence inventory.
+
+Gate evidence: pinned .NET resolves `10.0.400`; the external Godot editor
+resolves without a committed personal path and reports
+`4.7.1.stable.mono.official.a13da4feb`; JSON/XML/PowerShell parsing passes;
+seven ignore positives and five source-visibility negatives pass; no binary,
+archive, generated project, or implementation file entered the repository;
+`git diff --check` and the 14-record decision validator pass. Durable evidence:
+`docs/sdlc/features/repository-foundation/phase1-validation.md`.
+
+**Files changed:** eight Phase 1 configuration/tool/documentation files,
+phase1 validation, plan/workflow state, shared state/brief, and this append
+**Gate impact:** remains `implementation / in_progress`; Phase 1 PASS; Phase 2
+paused for the approved optional user-owned checkpoint choice
+**NEXT:** USER — commit the Phase 1 checkpoint using Codex's exact commands, or
+explicitly say `skip checkpoint`; no push is implied.

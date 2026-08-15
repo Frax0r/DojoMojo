@@ -6,7 +6,8 @@
 - **Repository:** `C:\code\DojoMojo`
 - **Current branch:** `feature/repository-foundation`
 - **Stage:** Pre-production design and development-process setup.
-- **Implementation state:** No Godot project or gameplay code exists yet.
+- **Implementation state:** Repository foundation Phase 1 complete and
+  validated; no Godot project or gameplay code exists yet.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -88,13 +89,13 @@ Exploring, and the dependency-free structural validator passes.
 - **Slug:** `repository-foundation`
 - **Requirement:** Approved 2026-08-15
 - **Complexity:** Complex, 12/18
-- **Workflow stage:** Orchestration
-- **Workflow status:** `awaiting_plan_approval`
+- **Workflow stage:** Implementation
+- **Workflow status:** `in_progress`
 - **Requirement artifact:** `docs/sdlc/features/repository-foundation/requirement.md`
 - **Plan:** `docs/sdlc/features/repository-foundation/plan.md`
 - **Base:** local `main` and `feature/repository-foundation` at `045421f`
-- **Next action:** The user considers the Entry 24-revised plan for explicit
-  approval. No repository code is authorised before that approval.
+- **Next action:** User chooses the offered Phase 1 checkpoint commit or
+  explicitly skips it; Phase 2 engine-generated metadata waits for that choice.
 
 ## Current technical direction, not yet a frozen toolchain
 
