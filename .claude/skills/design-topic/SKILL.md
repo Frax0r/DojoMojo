@@ -21,9 +21,9 @@ structure the thinking and surface what is actually at stake.**
    (protocol at `:126-151`, record fields at `:154-166`).
 3. Check `.ai-collaboration/STATE.md` and the workflow state for a
    Codex-recorded activation. **Only one topic is active at a time.** If a
-   different topic is active, say so and stop. If **no** topic has been
-   activated, you may still explore and draft — but the record's status stays
-   `Open`, and you say plainly that activation is Codex's to record.
+   different topic is active, say so and stop. If no topic is activated, you may
+   still explore and draft, but **retain whatever status the register and linked
+   record show**; only Codex records activation.
 4. Route through `.claude/context/DESIGN-INDEX.md` to the affected documents.
    Read those. Not the whole pack.
 
@@ -36,9 +36,8 @@ Draft the record with **every** field from `requirement.md:154-166`:
 2. **State and date** — **copy the canonical current status; never infer one.**
    Take it from `docs/decisions/REGISTER.md` and the topic's
    `docs/decisions/records/DD-NNN.md`, or from an explicit Codex-recorded
-   activation in workflow state or the channel. **All fourteen topics are
-   currently `Open`; none is `Exploring`.** Discussing a topic does **not** make
-   it `Exploring`: only a Codex-recorded activation does.
+   activation in workflow state or the channel. Discussing a topic does **not**
+   make it `Exploring`: only a Codex-recorded activation does.
 
    You may additionally record a clearly-labelled **`Proposed next status`**
    line, or quote user direction verbatim. You may not infer, enact, or imply a

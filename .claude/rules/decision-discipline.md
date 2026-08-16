@@ -39,11 +39,12 @@ assigns IDs.
 ## The register exists — check it
 
 `docs/decisions/REGISTER.md` holds **`DD-001` through `DD-014`**, each linking a
-record under `docs/decisions/records/`. As at 2026-08-15 **every topic is `Open`
-and none is `Exploring`** — so no product decision is Accepted yet.
+record under `docs/decisions/records/`. **Read it for every status question.**
+No status value is recorded here, and any that appears in `.claude/**` is a
+defect — it goes stale silently at the next transition.
 
-**"Nothing is Accepted" is not "nothing is decided."** These are authoritative
-today and are separate from the product register:
+**A topic being un-Accepted is not "nothing is decided."** These are
+authoritative independently of the product register:
 
 1. **Explicit user direction** — including the firm aesthetic target (Golden Sun
    on GBA + Octopath Traveler) and the Codex-led collaboration model.
@@ -64,11 +65,16 @@ the decision register.
    "current direction", and "Accepted" are different claims.
 
 Worked example — *"we're on Godot 4 with C#, right?"*
-`docs/design/00_PRODUCT_VISION.md:31-32` states it flatly, but
-`.ai-collaboration/context/PROJECT-BRIEF.md` lists it as current technical
-direction rather than a frozen toolchain, and **`DD-011` is `Open`**. The
-correct answer is **"proposed, not Accepted"** — citing the register, not the
-design document.
+`docs/design/00_PRODUCT_VISION.md:31-32` states it flatly, and a validated
+Godot/.NET foundation exists on `main`. **Neither settles the question**: a
+design statement is intent, and a working foundation is not an Accepted
+standard.
+
+The method, not the answer: identify the owning topic (`DD-011`), read its live
+status in `docs/decisions/REGISTER.md` and the linked record, and report exactly
+that authority — distinguishing current direction, `Provisional`, and
+`Accepted`. The correct reply therefore changes as the register changes, which
+is why **no answer to this example is written down here.**
 
 ## Recording a topic
 

@@ -51,31 +51,47 @@ been removed rather than maintained in two places.
 
 ## Dormant routes — not yet written
 
-These are **deliberately absent**, not missing. Each is blocked on an accepted
-decision or on the directory existing. When asked about one, say no standard
-exists yet and name the blocker — do not invent one.
+Deliberately absent, not missing. **Writing one requires BOTH — MUST:**
 
-| Future rule | Blocked on |
-| --- | --- |
-| `dotnet/domain-purity.md`, `dotnet/testing.md` | Topic 11 architecture Accepted; `src/**` exists |
-| `godot/scenes-nodes-resources.md`, `godot/input-and-deck.md` | `project.godot` exists |
-| `persistence/save-compatibility.md` | A persisted save format exists |
-| `content/authoring.md` | Content workflow Accepted (topic 11) |
-| `art/asset-pipeline.md` | Presentation decision Accepted (topic 9) |
-| `shared/git-and-assets.md` | Repository workflow Accepted (topic 13) |
-| `validation/criteria.md` | Validation gate defined (topic 12) |
+1. a present path, workflow, or need it would govern; **and**
+2. an **Accepted** canonical decision or shared standard in `docs/**` whose
+   content the rule merely *routes to*.
 
-A rule is written **only** when its trigger has fired. **`docs/standards/`
-exists and is canonical** — standards content lives there and `.claude/rules/**`
-routes to it rather than restating it. `ENGINEERING-PRINCIPLES.md` is Accepted
-and applies to every technology; the rows above await *technology-specific*
-standards, none of which is accepted yet.
+**Path existence alone is never a trigger** — nor is a Provisional direction or
+a row in this table. Without (2) the file would be an agent-owned standard with
+nothing to route to: the competing copy `ENGINEERING-PRINCIPLES.md` forbids.
+When (1) holds and (2) does not, report *"the paths exist; no Accepted standard
+yet"* and name the owner. **Never invent the rule.**
+
+**(2) is currently missing for every row below.** Owners, per
+`docs/decisions/REGISTER.md` (read it for live status):
+
+| Future rule | (1) | Owner of (2) |
+| --- | --- | --- |
+| `dotnet/domain-purity.md`, `dotnet/testing.md` | met | `DD-011` |
+| `godot/scenes-nodes-resources.md`, `godot/input-and-deck.md` | met | `DD-011`, `DD-010` |
+| `persistence/save-compatibility.md` | met | `DD-011` |
+| `content/authoring.md` | not met | `DD-011` |
+| `art/asset-pipeline.md` | not met | `DD-009` |
+| `shared/git-and-assets.md` | not met | **`DD-013`** owns Git, CI, LFS, release, and asset-version mechanics — do not pre-empt it |
+
+**`validation/criteria.md` is withdrawn, not dormant.** Gate entry, evidence,
+outcome, and exit contracts are owned canonically by
+`docs/standards/sdlc/gates/**`. A Claude rule restating them would be a
+competing copy. Route to the current gate file instead.
+
+A rule is written **only** when **both** conditions above hold. **`docs/standards/`
+is canonical** — standards content lives there and `.claude/rules/**` routes to
+it rather than restating it. `ENGINEERING-PRINCIPLES.md` is Accepted and applies
+to every technology; the rows above await *technology-specific* standards.
 
 ## Authoring rules
 
 - **MUST** give every new rule `paths:` frontmatter.
 - **MUST** point globs at paths that exist. A glob matching nothing is a dead
   route that looks like governance and provides none.
+- **MUST NOT** create a technology or content rule on path existence alone —
+  both dormant-route conditions apply, including an Accepted canonical source.
 - **MUST** link to shared truth rather than copying it. A `.claude/` file that
   restates a shared standard is a defect — it will drift.
 - **SHOULD** keep one topic per file.

@@ -14,6 +14,7 @@ below and load only the smallest focused set needed for the task.
 | Foundational decision process | `docs/sdlc/features/foundational-design-decisions/{requirement,assessment,workflow-state}.md` or `.json` as applicable |
 | Decision status | `docs/decisions/REGISTER.md`, then the linked record |
 | Engineering design, coding, refactoring, or code review | `docs/standards/ENGINEERING-PRINCIPLES.md` |
+| Any game-development work entering or changing a gate | `docs/standards/sdlc/README.md`, then only the current file under `docs/standards/sdlc/gates/**` and the active feature artifacts |
 | Product pillars, fantasy, tone | `docs/design/00_PRODUCT_VISION.md` |
 | Core loop or prototype promise | `01_CORE_GAME_LOOP.md`, `15_MVP_ROADMAP.md` |
 | Tournament bout experience | `07_TOURNAMENTS.md`, `05_MARTIAL_ART_STYLE_TECHNIQUES.md`, `06_TRAINING_PROGRESSION.md`, `17_BALANCING_AND_SIMULATION.md`, `12_DATA_MODEL.md` |
@@ -25,7 +26,8 @@ below and load only the smallest focused set needed for the task.
 | Art target or production scope | `00_PRODUCT_VISION.md`, `11_WORLD_EXPLORATION.md`, `13_UI_UX.md`, decision topic 9 |
 | Platform and input | `13_UI_UX.md`, decision topic 10 |
 | Repository, CI, Git, or LFS | Engineering principles plus decision topic 13; no technology-specific repository/CI standard exists yet |
-| Game-development workflow or playtests | Decision topic 12; current approved feature requirement |
+| SDLC rationale, status, or proposed process change | Decision topic 12; the shared SDLC standard remains the operational source |
+| Playtest or player-experience evaluation | Shared SDLC index, `docs/standards/sdlc/gates/evaluate.md`, then relevant feature and design documents |
 
 For relative design filenames, prepend `docs/design/`. Do not also load
 `Dojo_Legacy_PRD.md` unless the

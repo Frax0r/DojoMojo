@@ -18,6 +18,8 @@
 | Decision register (`DD-001`–`DD-014`) | `docs/decisions/REGISTER.md` |
 | Individual decision records | `docs/decisions/records/DD-NNN.md` |
 | Shared engineering standards | `docs/standards/` |
+| Game-development SDLC (lifecycle, routing, authority) | `docs/standards/sdlc/README.md` |
+| Gate contracts — load **only the current one** | `docs/standards/sdlc/gates/{gate}.md` |
 | Playtest evidence | `docs/playtests/` |
 | SDLC feature artifacts | `docs/sdlc/features/{slug}/` |
 | Workflow state — **Codex-written, read only** | `docs/sdlc/features/{slug}/workflow-state.json` |
@@ -46,7 +48,8 @@ the focused files and do not load both.
 | Scope: what belongs in the prototype | `15`, `01` · `DD-002` |
 | Architecture, persistence, testing seams | `14`, `12` · `DD-011` |
 | Presentation, rendering, art pipeline | `11`, `00` §Visual direction · `DD-009` |
-| Process, validation, Git workflow | `docs/sdlc/**` · `DD-012`, `DD-013` |
+| Process, lifecycle, gates, validation | `docs/standards/sdlc/README.md`, then only the current gate file · rationale in `DD-012` |
+| Detailed Git, CI, LFS, release mechanics | `DD-013` owns these (not yet decided) |
 
 Numbers are the `docs/design/NN_*.md` prefixes; `docs/design/README.md` maps
 each to its full filename.
@@ -54,5 +57,5 @@ each to its full filename.
 ## Reading discipline
 
 Nothing in the design pack is an Accepted decision by virtue of being written
-there. Check `docs/decisions/REGISTER.md` for status — all fourteen topics are
-currently `Open`. See `.claude/rules/decision-discipline.md`.
+there. Check `docs/decisions/REGISTER.md` for status. See
+`.claude/rules/decision-discipline.md`.

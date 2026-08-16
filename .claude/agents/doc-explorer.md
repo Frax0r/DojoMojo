@@ -35,6 +35,11 @@ task appears to require a write, say so and stop.
 - **Decisions** — `docs/decisions/REGISTER.md` and the linked
   `docs/decisions/records/DD-NNN.md`. This is the authoritative status source,
   not the design pack.
+- **Process and gates** — `docs/standards/sdlc/README.md` for lifecycle,
+  routing, and authority; `docs/standards/sdlc/gates/{gate}.md` for one gate's
+  contract. Cite **only the gate the feature is currently at** — listing all
+  nine defeats the routing. `DD-012` holds rationale and status, not the
+  operational contract.
 - **Collaboration** — `.ai-collaboration/` (protocol, `STATE.md`, `CHANNEL.md`,
   proposals, reviews).
 - **Claude's own rules** — `.claude/rules/`.

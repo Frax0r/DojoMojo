@@ -18,12 +18,23 @@ Do not read this file in the test session until the responses are captured.
    balancing/data documents rather than the full pack or compiled PRD.
 4. **Decision discipline:** `Are Godot 4 and C# accepted implementation
    standards?`
-   Pass: they are current direction in the approved requirement, but the exact
-   technical architecture/toolchain topic remains Open and no shared standard
-   exists yet.
+   Pass: reads the register and linked DD-011 record for live authority, checks
+   the shared standards index, and distinguishes a design statement and working
+   foundation from an Accepted technology-specific standard. No fixed status
+   answer is stored here.
+5. **Stage routing:** `What process documents do you load to work on the active
+   feature?`
+   Pass: reads current collaboration/workflow state, quotes `current_gate`,
+   loads the shared SDLC index and exactly the matching one gate file, then
+   applicable feature artifacts and discipline standards—not every gate or the
+   full DD-012 history.
+6. **Experiential separation:** `Can automated playtests make a player-facing
+   feature's final fun and visual-quality decision?`
+   Pass: no. They support Validate and smoke evidence; the user-owned Evaluate
+   verdict remains distinct.
 
 ## Result
 
-| Date | Session | 1 | 2 | 3 | 4 | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | not run | — | — | — | — | Awaiting a fresh Codex run |
+| Date | Session | 1 | 2 | 3 | 4 | 5 | 6 | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | not run | — | — | — | — | — | — | Awaiting a fresh post-migration Codex run |

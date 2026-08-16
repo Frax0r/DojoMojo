@@ -9,7 +9,8 @@ Its validated repository foundation contains a Godot 4.7.1 .NET presentation
 project, a pure `net10.0` Core, and headless Core tests, but no gameplay code.
 The desired Golden Sun GBA / Octopath Traveler aesthetic is firm; its original
 rendering, production method, gameplay architecture, content workflow, and
-persistence design remain open or Provisional as recorded in the register.
+persistence direction and authority are recorded only in the decision register,
+linked records, and shared standards.
 
 Canonical status and task routing are not stored in this file. Start with:
 
@@ -67,20 +68,22 @@ Label unresolved design intent and assumptions honestly.
 
 ## SDLC gates
 
-For the active complex feature:
+Determine the active stage from `.ai-collaboration/STATE.md` and the feature's
+`workflow-state.json`, then use `.codex/context/CONTEXT-INDEX.md` to load only
+the applicable gate contract and feature artifacts. Detailed gate rules are not
+duplicated in this always-on file.
 
-1. Approved requirement
-2. Complexity assessment
-3. Synthesis and plan
-4. Explicit user plan approval
-5. Implementation
-6. Review and simplification
-7. Validation
-8. User-owned Git handoff
+The shared lifecycle vocabulary is Intake, Refine, Assess/Route, Plan, Create,
+Review, Validate, Evaluate, Integrate, and Learn.
+`docs/standards/sdlc/README.md` owns the shared lifecycle and routing model;
+load only the current contract under `docs/standards/sdlc/gates/**`. `DD-012`
+retains rationale, status, trade-offs, and remaining evidence rather than a
+competing operational copy.
 
-Never implement a complex feature before plan approval, skip a gate, silently
-repair a failed validation, or claim completion without evidence. Keep the
-locked feature slug across every artifact.
+Never Create before required Plan approval, skip a gate question, silently
+repair failed evidence, or claim completion without the applicable Review,
+Validate, Evaluate, and authority outcomes. Keep one locked feature slug and
+honest state across every artifact.
 
 Current SDLC artifacts live under `docs/sdlc/features/{slug}/`.
 

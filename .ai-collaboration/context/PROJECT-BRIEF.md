@@ -8,7 +8,8 @@
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
   integrated into `main`; `DD-001`, `DD-002`, `DD-009`, `DD-010`, and `DD-011`
-  are Provisional pending their specified evidence. No topic is Exploring.
+  are Provisional pending their specified evidence. `DD-012` is the sole
+  Exploring topic.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -101,6 +102,78 @@ succession.
   atomically; asynchronous saves use immutable ordered snapshots; candidate
   loads replace state only after success; parallel simulations use independent
   copies and cannot mutate the campaign directly.
+- DD-012 uses one common lifecycle scaled through Explore, Deliver, and Protect
+  lanes. Lane follows uncertainty, reversibility, persisted-data/player impact,
+  coupling, external dependencies, and release proximity rather than code/art/
+  content discipline; evidence remains discipline-appropriate.
+- DD-012 independently scales work as Small, Bounded, or Broad according to
+  investigation, coordination, planning, and evidence needs. A small Protect
+  change retains Protect controls; a complex disposable experiment remains
+  Explore rather than becoming production by technical complexity alone.
+- DD-012 adapts Pulsar's role separation under a shared lifecycle of Intake,
+  Refine, Assess/Route, Plan, Create, Review, Validate, Evaluate, Integrate, and
+  Learn. Validate proves objective correctness; Evaluate addresses player
+  experience; Learn records promote/iterate/narrow/discard/revisit disposition.
+- Codex remains the main-loop gatekeeper, Claude remains an independent
+  collaborator, and the user owns product override and Git publication. New
+  Dojo skills or agents require the corresponding manual workflow to succeed at
+  least twice before being encoded.
+- DD-012 treats Intake and Refine as distinct responsibilities through one
+  lightweight front door. Codex owns canonical identity and duplicate routing;
+  refinement records testable outcome, scope, invariants, concerns, and open
+  questions without selecting implementation.
+- User refinement approval is mandatory for new product/design direction,
+  significant visual direction, material scope/budget, Broad work, and Protect
+  work. Codex may advance visible bounded corrections within existing direction
+  and tightly time-boxed disposable Small experiments for approved objectives.
+- DD-012 Assess/Route assigns Lane first and Scale independently using recorded
+  risk, uncertainty, reversibility, fan-out, and player/persistence/platform
+  evidence rather than a numeric average or file count. One material Protect
+  trigger is sufficient; greater risk discovered later forces reassessment.
+- Claude review is optional. Codex performs the default proportionate final code
+  review before integration; Protect requires an actor-independent challenge and
+  cannot rely only on its implementer. Non-code work uses its relevant review
+  equivalent.
+- DD-012 Plan is an executable evidence contract, scaled by Lane and Scale. It
+  maps outcomes to work and proof, plans rollback/disposal/recovery, and gives
+  player-facing experiments enough fidelity to answer their actual hypothesis.
+  Broad and Protect plans remain user-approved; material deviations pause and
+  return through amendment and reassessment.
+- DD-012 Create executes only approved scope through explicit non-overlapping
+  write ownership, inspectable increments, honest self-checks, and material-stop
+  rules. It cannot self-approve or authorise Git/external publication.
+- The process is collaborative and iterative: failed evidence and material
+  concerns return to the owning gate until resolved, accepted as authorised
+  risk, deferred, rejected, or discarded. This requires neither agent unanimity
+  nor endless polishing; the user retains final product/fun judgement.
+- DD-012 Review is a read-only final inspection before Validate/integration.
+  Codex is default reviewer, Claude optional, and Protect independently reviewed.
+  Findings use Blocker/Material/Minor/Observation, followed by simplification.
+- DD-012 operational rules are extracted without a competing copy into a compact
+  shared index and gate-specific files under `docs/standards/sdlc/**`. Codex
+  routing now targets the current gate; Claude-owned routing and fresh probes
+  remain required.
+- DD-012 Validate executes objective, risk-proportionate evidence after Review.
+  Outcomes are only PASS, FAIL, or BLOCKED; flakiness, skipped required checks,
+  missing environments, and unrelated baseline failures remain visible. Validate
+  cannot prove fun or visual quality and cannot repair its own failures.
+- DD-012 grows unit, real-boundary integration, representative end-to-end, and
+  seeded/scripted automated-playtest coverage from the first vertical slice.
+  Applicable layers are risk-routed and may not be silently skipped; automation
+  detects regressions, exploits, and suspect distributions but cannot prove fun.
+- DD-012 Evaluate is the user-owned experiential gate for fun, clarity,
+  usability, visual/audio coherence, emotion, and hypothesis support. Evidence is
+  scoped and privacy-aware; outcomes are PASS, ITERATE, FAIL, BLOCKED, or
+  justified NOT APPLICABLE, and no outcome grants publication authority.
+- DD-012 Integrate separates a complete evidence-backed READY package from
+  user-authorised INTEGRATED canonical state. Explore integrates learning rather
+  than production, Protect adds recovery/compatibility/independent evidence, and
+  integrated-state checks are rerun proportionately. DD-013 owns exact Git, CI,
+  LFS, release, and asset-version mechanics.
+- DD-012 Learn compares intended and actual evidence, distinguishes fact from
+  inference, and requires PROMOTE, ITERATE, NARROW, DISCARD, or REVISIT. Durable
+  consequences route to their owning decision, standard, test, or separate
+  intake; learning cannot promote an experiment or expand scope by itself.
 - Canonical game documentation should be agent-neutral rather than owned by
   `.chatGPT/` or `.claude/`.
 
@@ -131,9 +204,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** User reviews and integrates the DD-011 checkpoint, then
-  explicitly chooses the next action; the approved sequence names DD-012 and
-  DD-013 before a separately gated prototype feature.
+- **Next action:** User-owned commit, push, and merge of the DD-012 documentation
+  checkpoint; clean probes were explicitly waived with the limitation recorded.
 
 Artifacts:
 
@@ -150,8 +222,8 @@ input, animation, UI, pacing, and prototype scope.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 `docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`,
-`DD-009`, `DD-010`, and `DD-011` are Provisional pending evidence; the other
-nine are Open and none is Exploring.
+`DD-009`, `DD-010`, and `DD-011` are Provisional pending evidence; `DD-012` is
+Exploring and the other eight are Open.
 
 ## Active SDLC gate
 
@@ -160,12 +232,10 @@ nine are Open and none is Exploring.
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation, one-topic design cycle
 - **Workflow status:** `in_progress`
-- **Active topic:** None; DD-011 concluded Provisional pending executable
-  architecture and six mandatory failure-path controls
-- **Branch:** `design/dd-011-technical-architecture-content-authoring` from
-  `c97b95f`
-- **Next action:** User-owned DD-011 Git checkpoint and clean integration, then
-  an explicit next-topic or separately scoped feature choice.
+- **Active topic:** `DD-012` - Game-Development SDLC (`Exploring`)
+- **Branch:** `design/dd-012-game-development-sdlc` from `cb57811`
+- **Next action:** Integrate the READY DD-012 checkpoint, then record Learn;
+  representative real-work validation remains pending.
 
 ## Validated foundation and Provisional technical direction
 
@@ -219,5 +289,7 @@ evidence on 2026-08-16. The user also made `DD-009` Provisional pending its
 controlled visual feasibility spike on 2026-08-16. Published `main` now contains
 that checkpoint at `c97b95f`; the user then explicitly activated DD-011 on a
 bounded branch from that commit and approved it Provisional pending executable
-architecture evidence on 2026-08-16. Visual, architecture, and gameplay
-implementation remain behind their later feature gates.
+architecture evidence on 2026-08-16. The DD-011 checkpoint is published on
+`main` at `cb57811`; the user then explicitly activated DD-012 from that clean
+base. Visual, architecture, and gameplay implementation remain behind their
+later feature gates.
