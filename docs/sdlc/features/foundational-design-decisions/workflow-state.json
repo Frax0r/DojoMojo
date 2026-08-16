@@ -2,10 +2,10 @@
   "slug": "foundational-design-decisions",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "DD-010 is Provisional by explicit user approval pending its seven desktop, usability, Proton, and physical Steam Deck evidence gates. No foundational topic is Exploring. User-owned Git checkpoint and integration are required before explicitly selecting and activating the next topic; DD-009 is the natural design candidate given the paramount visual-quality direction, while DD-011 owns later technical implementation choices.",
+  "next_action": "DD-009 is Provisional by explicit user approval pending a separately scoped visual feasibility spike. The user reviews and commits this bounded documentation checkpoint, integrates it into main through the established user-owned workflow, and then explicitly selects the next foundational topic; DD-011 is the natural release-gate candidate. No art/UI implementation or production-method selection is authorised by this status transition.",
   "base_branch": "main",
-  "base_sha": "f82a433a4cbc321a5e216f512292cd233a6b6aa4",
-  "working_branch": "design/dd-010-platform-input-boundary",
+  "base_sha": "a373c3b7e64423647362be3ad96b22c60cd84f6f",
+  "working_branch": "design/dd-009-presentation-art-production",
   "artifacts": {
     "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
     "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",

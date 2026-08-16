@@ -1,6 +1,6 @@
 # Collaboration State
 
-- **Updated:** 2026-08-16 00:15 Europe/London
+- **Updated:** 2026-08-16 08:49 Europe/London
 - **Collaboration:** Active
 - **Lead:** Codex
 - **Implementation write owner:** Codex
@@ -12,12 +12,12 @@
 
 ## Current work
 
-- Branch: `design/dd-010-platform-input-boundary`
+- Branch: `design/dd-009-presentation-art-production`
 - Feature: `foundational-design-decisions`
 - Stage: `implementation` (one-topic design cycle)
 - Status: `in_progress`
-- The branch starts cleanly from `main` commit `f82a433`, the integrated
-  Provisional DD-002 checkpoint. Publication remains user-owned.
+- The branch starts cleanly from published `main` commit `a373c3b`, the
+  integrated Provisional DD-010 checkpoint. Publication remains user-owned.
 
 ## Settled collaboration direction
 
@@ -34,10 +34,10 @@
 
 The repository-foundation feature is **PASS**, committed as `7343f58`, and
 integrated into `main`. `DD-001`, `DD-002`, and `DD-010` are Provisional pending
-their specified playable or platform evidence. No foundational topic is
-currently Exploring. DD-010 defines first-class desktop, mouse/keyboard,
-controller, and Steam Deck experience plus a future-portability boundary, but
-input implementation and agent Git publication remain unauthorised.
+their specified playable or platform evidence. By explicit user approval,
+`DD-009` is now also Provisional pending its controlled visual feasibility
+spike. No foundational topic is Exploring; art/UI implementation, production-
+method selection, and agent Git publication remain unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -51,9 +51,9 @@ session.
 The foundational-design feature's neutral migration and decision system still
 pass their checks. `docs/standards/ENGINEERING-PRINCIPLES.md` records the
 user-accepted KISS/YAGNI/SSOT/DRY/SOLID/Clean-Architecture standard. The
-broader feature remains `implementation / in_progress`; `DD-001`, `DD-002`, and
-`DD-010` are Provisional pending evidence, and the other eleven topics remain
-Open.
+broader feature remains `implementation / in_progress`; `DD-001`, `DD-002`,
+`DD-009`, and `DD-010` are Provisional pending evidence, and the other ten
+topics remain Open.
 
 The repository-foundation requirement is Approved. Assessment classified it
 Complex at 12/18. Synthesis and plan recommend Godot 4.7.1 stable .NET x86_64,
@@ -65,31 +65,29 @@ accepted C1: `SaveEnvelope<TPayload>` remains with a current boundary
 justification; `IDomainEvent` is deferred until a real interaction exists.
 
 Repository configuration and the approved foundation skeleton are authorised.
-DD-010 documentation exploration is concluded Provisional. Substantive input
-behaviour, gameplay, another topic activation, and agent Git publication remain
-unauthorised until their own gates and explicit user direction.
+DD-010 and DD-009 documentation exploration is concluded Provisional. The
+DD-009 branch awaits the user-owned checkpoint commit and integration.
+Substantive art/UI implementation, gameplay, another topic activation, and
+agent Git publication remain unauthorised until their own gates and explicit
+user direction.
 
 ## Pending actions
 
-1. The user reviews and commits this bounded DD-010 documentation checkpoint,
-   then integrates it into `main` through the established user-owned workflow.
-2. After integration, explicitly select the next foundational topic. `DD-009`
-   is the natural design candidate given the paramount visual-quality direction;
-   `DD-011` separately owns later technical implementation choices.
-3. Use the user's Xbox controller for daily 1280x800 usability evidence, while
-   reserving Proton behaviour and Steam Deck performance, readability,
-   suspend/resume, keyboard, and handheld evidence for their endorsed layers.
-4. Select the physical performance target jointly with `DD-009` and `DD-011`
-   before claiming the Deck gate can pass.
-5. Keep exact random algorithms, seed/save behavior, progression formulas, and
-   production asset scope deferred to their decision topics.
-6. Do not activate another topic or implement input/gameplay until this
-   checkpoint is integrated and the applicable feature gates explicitly permit
-   the next action.
-7. Preserve the user's paramount UI, graphics, asset, feel, and ambience quality
-   direction as queued input in Open `DD-009`; do not activate or prematurely
-   bound its production method during `DD-010`.
+1. The user reviews and commits the bounded DD-009 checkpoint, then integrates
+   it into `main` through the established user-owned workflow.
+2. After integration, explicitly select the next foundational topic. DD-011 is
+   the natural release-gate candidate; this checkpoint does not activate it.
+3. Keep high quality non-negotiable while distinguishing it from unlimited
+   asset volume; test a sustainable authored-plus-modular production strategy.
+4. Preserve DD-010's 1280x800 readability and later physical Deck performance
+   gate; select the concrete performance target jointly with DD-011.
+5. Do not produce broad final assets, select a rendering pipeline, activate
+   another topic, or implement gameplay until the relevant plan is approved.
+6. Keep generated characters persistent and visually stable if they become
+   students; DD-005 owns their story parity and DD-011 owns stable recipes,
+   cross-tier composition, dynamic mutation, and large-sample validation.
 
-Later input architecture must be derived from these accepted player-facing
-constraints and the canonical engineering standard. No Strategy, Factory,
-Command, or other named pattern is selected by DD-010 alone.
+Later visual architecture and tooling must be derived from the chosen evidence
+target and canonical engineering standard. A shader, camera technique, asset
+format, animation system, or named software pattern is not selected merely
+because it appears in a reference game.

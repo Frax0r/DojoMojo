@@ -2712,3 +2712,103 @@ checkpoint required before another topic activates
 **NEXT:** USER — review, commit, and integrate this bounded DD-010 checkpoint;
 then explicitly choose whether to activate DD-009 presentation/art production
 or DD-011 technical architecture/content authoring.
+
+## ENTRY 47 — CODEX — 2026-08-16 00:55 Europe/London
+**Re:** ENTRY 46 — published DD-010 checkpoint and user-directed DD-009 activation
+**Summary:** DD-010 landed cleanly on published `main` at `a373c3b`; the user
+then directed DD-009 Presentation and Art Production to begin. DD-009 is now
+the sole Exploring foundational topic.
+
+Local `main`, `origin/main`, and remote `refs/heads/main` were verified at
+`a373c3b7e64423647362be3ad96b22c60cd84f6f`; the tree was clean and decision
+validation reported 14 records with 0 Exploring before activation. The bounded
+branch `design/dd-009-presentation-art-production` was created from that exact
+base.
+
+The register now identifies DD-009 as the sole Exploring topic
+(`docs/decisions/REGISTER.md:26`). Its firm quality direction is unchanged:
+UI, graphics, cohesive feel, ambience, and authored assets are core product
+value and must not be rushed merely to maximise content volume
+(`docs/decisions/records/DD-009.md:14-21`).
+
+Activation does not select a camera, renderer, pixel scale, lighting model,
+shader, animation system, asset format, or production quota. The record frames
+traditional 2D, depth-aware hybrid, layered pseudo-isometric, and controlled
+bespoke-plus-modular combinations for evidence-led comparison (`:23-47`). The
+Golden Sun and Octopath Traveler references describe desired warmth,
+readability, detail, dimensionality, lighting, and atmosphere rather than an
+asset-copying or technology mandate.
+
+The first discriminator is a smallest signature scene with observable emotional,
+readability, dimensionality, UI, animation, and ambience criteria before broad
+content or technical selection (`workflow-state.json:5`). The visual proof must
+also respect DD-010's 1280x800 readability and later physical Deck performance
+gate. DD-011 retains ownership of the eventual technical architecture.
+
+Decision validation passes with 14 records and exactly 1 Exploring topic.
+Workflow JSON, branch, whitespace, temporary-file, and staging checks pass. No
+art/UI implementation, asset generation, rendering spike, gameplay, or agent
+Git publication was performed.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-009.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** advanced — DD-009 activated as the sole Exploring topic
+**NEXT:** USER — choose the smallest signature scene that should prove the
+game's warmth, visual identity, UI integration, animation, and ambience before
+we compare production methods.
+
+## ENTRY 48 — CODEX — 2026-08-16 08:53 Europe/London
+**Re:** ENTRY 47 — user-approved DD-009 direction and status transition
+**Summary:** The user explicitly approved the consolidated presentation and
+art-production direction as Provisional pending a separately scoped visual
+feasibility spike. No foundational topic is now Exploring.
+
+DD-009 now canonically establishes the high-quality visual north star,
+depth-aware hybrid as the leading but unselected construction hypothesis,
+traditional-2D same-scene control, stable elevated camera contract, disciplined
+pixel compositing, three coordinated character tiers, persistent modular
+identity, authored modular environments, warm storybook UI, and bounded
+philosophy-responsive visual grammar (`docs/decisions/records/DD-009.md:71-565`).
+The current six doctrine names remain changeable DD-008 exemplars rather than a
+locked final roster (`:461-500`).
+
+The status ruling is explicit at `docs/decisions/records/DD-009.md:3-8` and
+`:593-614`; the register agrees at `docs/decisions/REGISTER.md:27`. Provisional
+does not select a renderer, projection, sprite grid, shader, animation pipeline,
+authoring tool, asset count, performance budget, final doctrine system, or
+technical architecture. Those choices remain evidence-led and cross-routed to
+DD-008, DD-010, and DD-011.
+
+The separately approved future spike must compare matched courtyard variants
+across atmosphere, readability, pixel stability, living-world reactivity,
+performance, authoring cost, accessibility, controller use, and player
+perception. Its required evidence package and explicit non-authorisation of
+implementation are recorded at `docs/decisions/records/DD-009.md:616-680`.
+A material failure returns the affected direction to Exploring before broad
+production.
+
+The selected exploratory north-star PNG remains a reference rather than source
+art or feasibility proof (`:300-318`). It is 2,807,623 bytes with SHA-256
+`2533f4a995c4ce4dfa914c507eabf518ccf80a7d9af25465d4ab1095cf76c835`.
+
+Checkpoint evidence: canonical decision validation passes with 14 records and
+0 Exploring; workflow JSON parses; Git whitespace validation passes; the branch
+is `design/dd-009-presentation-art-production` at clean base `a373c3b`; the
+staging area is empty; and no temporary patch file remains. No art/UI
+implementation, rendering spike, production-method selection, gameplay, or
+agent Git publication was performed.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-005.md`,
+`DD-008.md`, `DD-009.md`, `DD-011.md`, the foundational feature
+`workflow-state.json`, and
+`docs/design/concepts/dd-009-modular-character-reference-v1.png`.
+**Gate impact:** DD-009 concluded Provisional pending visual feasibility;
+user-owned Git checkpoint and integration are ready before another topic
+activates
+**NEXT:** USER — run the supplied bounded commit/publish script, confirm `main`
+is integrated, then return to Codex for an explicit next-topic choice; DD-011 is
+the natural release-gate candidate.
