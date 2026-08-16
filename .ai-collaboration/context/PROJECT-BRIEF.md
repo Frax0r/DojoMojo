@@ -4,11 +4,11 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `design/dd-009-presentation-art-production`
+- **Current branch:** `design/dd-011-technical-architecture-content-authoring`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
-  integrated into `main`; `DD-001`, `DD-002`, `DD-009`, and `DD-010` are
-  Provisional pending their specified evidence, and no topic is Exploring.
+  integrated into `main`; `DD-001`, `DD-002`, `DD-009`, `DD-010`, and `DD-011`
+  are Provisional pending their specified evidence. No topic is Exploring.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -49,8 +49,8 @@ succession.
   portrait tiers linked by a modular appearance recipe. Dynamically generated
   persistent students are a candidate, with story parity queued in Open DD-005.
 - Character appearance must scale to thousands of curated combinations and
-  dynamic cross-tier changes. DD-009 owns visual coherence; Open DD-011 is
-  queued to own stable recipe, validation, composition, and persistence design.
+  dynamic cross-tier changes. DD-009 owns visual coherence; Provisional DD-011
+  owns stable recipe, validation, composition, and persistence design.
 - Once a student or recurring townsperson becomes recognisable, body, signature
   hair, core clothing silhouette, and identifying colours are identity-locked;
   ageing, injury, rank, institution, and condition layer readable change onto
@@ -61,6 +61,46 @@ succession.
 - DD-009 builds production capability incrementally: compare hand-pixel and
   rig-assisted baked-to-pixel work, retain editable sources, and promote only
   visually and technically proven components into reusable libraries.
+- DD-011 now endorses pure Core ownership of durable policy and campaign state,
+  Godot ownership of presentation and interaction, logical use-case
+  orchestration without an automatic extra project, and distinct authored,
+  runtime, persisted, presentation, and rebuildable derived state.
+- DD-011's bounded hybrid uses typed C# schemas and validators, strict JSON as
+  the reversible initial gameplay-definition and balance source, Godot
+  Resources or manifests for presentation references, and stable-ID joins.
+  Balance snapshots are immutable per resolution, reload only at safe
+  development boundaries, and support seeded comparisons and explainable traces.
+- DD-011 distinguishes typed GUIDs for runtime entities from durable namespaced
+  string IDs for authored content. It separately versions save schema, content
+  catalog, and application build, and requires explicit deprecation or migration
+  rather than silently dropping missing gameplay definitions.
+- DD-011 persists versioned Core snapshots at safe boundaries with multiple
+  manual slots, rotating autosave/recovery generations, atomic replacement,
+  copy-first sequential migration, and scoped random commitments that prevent
+  immediate reload-to-reroll without imposing default Ironman. A one-timeline
+  Ironman policy with non-selectable recovery copies remains a candidate.
+- DD-011's NPC hybrid combines authored schedules, concrete agendas, small
+  activity lifecycle state machines, bounded contextual utility choice, coarse
+  off-screen cadence, persisted logical activity, and Godot-only performance
+  state. DD-003/DD-004/DD-005 retain ownership of behavioural semantics.
+- DD-011 uses explicit synchronous Core use cases for mandatory deterministic
+  consequences and returns typed domain facts for genuine downstream consumers.
+  Presentation notification occurs after commit; no global event bus is
+  approved, and any bounded dispatcher must be justified by repeated routing.
+- DD-011 retains `DojoMojo.Core`, `DojoMojo.Game`, and
+  `DojoMojo.Core.Tests`. Responsibilities are logical boundaries first; another
+  assembly requires concrete dependency, tooling, testing, deployment, build,
+  or ownership pressure.
+- DD-011 applies pragmatic Clean/Onion inward dependencies: live campaign state
+  and policy are central, persistence is an outer snapshot/storage mechanism,
+  and SOLID/DRY/KISS/YAGNI are evidence-led rather than ceremonial.
+- DD-011 validation layers deterministic Core and seeded batch tests,
+  representative content and save fixtures, Godot integration, controller/UI
+  flows, human visual/playtest gates, and evidence-based performance budgets.
+- DD-011 uses one single-writer live campaign session. Core commands commit
+  atomically; asynchronous saves use immutable ordered snapshots; candidate
+  loads replace state only after success; parallel simulations use independent
+  copies and cannot mutate the campaign directly.
 - Canonical game documentation should be agent-neutral rather than owned by
   `.chatGPT/` or `.claude/`.
 
@@ -91,8 +131,9 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation
 - **Workflow status:** `in_progress`
-- **Next action:** The user-approved DD-009 checkpoint is ready for the
-  user-owned commit and integration; then explicitly select the next topic.
+- **Next action:** User reviews and integrates the DD-011 checkpoint, then
+  explicitly chooses the next action; the approved sequence names DD-012 and
+  DD-013 before a separately gated prototype feature.
 
 Artifacts:
 
@@ -108,9 +149,9 @@ experience is currently proposed first because it constrains techniques, AI,
 input, animation, UI, pacing, and prototype scope.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
-`docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`, and
-`DD-009` and `DD-010` are Provisional pending evidence, and the other ten are
-Open.
+`docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`,
+`DD-009`, `DD-010`, and `DD-011` are Provisional pending evidence; the other
+nine are Open and none is Exploring.
 
 ## Active SDLC gate
 
@@ -119,33 +160,37 @@ Open.
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Implementation, one-topic design cycle
 - **Workflow status:** `in_progress`
-- **Active topic:** None; `DD-009` is Provisional pending its controlled visual
-  feasibility spike.
-- **Branch:** `design/dd-009-presentation-art-production` from `a373c3b`
-- **Next action:** User-owned DD-009 checkpoint commit and integration, then an
-  explicit next-topic choice; DD-011 is the natural release-gate candidate.
+- **Active topic:** None; DD-011 concluded Provisional pending executable
+  architecture and six mandatory failure-path controls
+- **Branch:** `design/dd-011-technical-architecture-content-authoring` from
+  `c97b95f`
+- **Next action:** User-owned DD-011 Git checkpoint and clean integration, then
+  an explicit next-topic or separately scoped feature choice.
 
-## Current technical direction, not yet a frozen toolchain
+## Validated foundation and Provisional technical direction
 
 The cross-technology engineering standard at
 `docs/standards/ENGINEERING-PRINCIPLES.md` is **Accepted**. It makes KISS,
 YAGNI, SSOT, DRY, SOLID, Clean-Architecture dependency direction, justified
 abstractions, and evidence-led design-pattern use canonical across technical
-design, implementation, review, and validation. It does not freeze the
-technology choices below.
+design, implementation, review, and validation. The repository foundation has
+additionally validated the narrow baseline below; Provisional DD-011 now owns
+the wider gameplay and content architecture pending executable evidence.
 
-- Godot 4.x
-- C# and the .NET version supported by the selected Godot release
-- 2D rendering with an elevated/pseudo-isometric or dimensional pixel-art feel
+- Godot 4.7.1 .NET presentation project
+- C# projects targeting `net10.0`
+- Pure Core plus headless MSTest 4.1 tests
+- 2D or depth-aware dimensional pixel-art presentation remains evidence-led
 - PC/Steam and Steam Deck/controller first
 - Pure/testable simulation separated from Godot presentation
 - Injected/seeded randomness and stable persisted IDs
 - Data-driven authored content
 
-Exact engine, .NET, test framework, content format, CI, save versioning, asset
-pipeline, and Git LFS decisions remain open and must be verified before setup.
-The approved foundation-first ordering permits a separate repository feature to
-establish only decision-neutral structure and seams before gameplay behaviour.
+The validated baseline does not choose the final gameplay project layering,
+content format, serialization or storage, save migrations, event model,
+composition/caching approach, rendering pipeline, CI provider, asset pipeline,
+or Git LFS policy. DD-011 must derive current architecture from the prototype
+and presentation requirements rather than treating design sketches as frozen.
 
 ## Root uncertainties
 
@@ -155,7 +200,8 @@ establish only decision-neutral structure and seams before gameplay behaviour.
    generations.
 4. How physical exploration and founder time coexist with management.
 5. A sustainable original rendering and asset pipeline for the firm aesthetic.
-6. Game-specific SDLC, playtest gates, validation, and Git authority.
+6. A minimal scalable gameplay, content-authoring, and persistence architecture.
+7. Game-specific SDLC, playtest gates, validation, and Git authority.
 
 ## Collaboration status
 
@@ -170,7 +216,8 @@ The repository foundation passed and is integrated on `main`. The user made
 Provisional pending its connected playable test on 2026-08-16, and made
 `DD-010` Provisional pending desktop, usability, Proton, and physical Steam Deck
 evidence on 2026-08-16. The user also made `DD-009` Provisional pending its
-controlled visual feasibility spike on 2026-08-16. The published checkpoint is
-still `a373c3b`; the DD-009 documentation branch now awaits the user-owned
-commit and integration. Visual and gameplay implementation remain behind the
-one-topic decision cycle and later implementation feature gates.
+controlled visual feasibility spike on 2026-08-16. Published `main` now contains
+that checkpoint at `c97b95f`; the user then explicitly activated DD-011 on a
+bounded branch from that commit and approved it Provisional pending executable
+architecture evidence on 2026-08-16. Visual, architecture, and gameplay
+implementation remain behind their later feature gates.

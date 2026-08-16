@@ -2812,3 +2812,451 @@ activates
 **NEXT:** USER — run the supplied bounded commit/publish script, confirm `main`
 is integrated, then return to Codex for an explicit next-topic choice; DD-011 is
 the natural release-gate candidate.
+
+## ENTRY 49 — CODEX — 2026-08-16 09:02 Europe/London
+**Re:** ENTRY 48 — published DD-009 checkpoint and user-directed DD-011 activation
+**Summary:** DD-009 landed cleanly on published `main` at `c97b95f`; the user
+then explicitly activated DD-011 Technical Architecture and Content Authoring.
+DD-011 is now the sole Exploring foundational topic.
+
+Local `main`, `origin/main`, the remote main ref, and the published DD-009
+feature branch were verified at
+`c97b95f8f0d9497fbc9b26503ee60d184614a966`; the tree and staging area were
+clean. The bounded branch
+`design/dd-011-technical-architecture-content-authoring` was created from that
+exact base.
+
+The register and record agree on Exploring status
+(`docs/decisions/REGISTER.md:4-5`, `:29`;
+`docs/decisions/records/DD-011.md:3-6`). Activation carries forward the current
+requirement to support thousands of curated, persistent, cross-tier character
+appearances without re-rolling established identity (`DD-011.md:14-23`). It
+does not select Factory, Strategy, ECS, an event bus, a repository abstraction,
+a generic framework, a serializer, storage format, compositor, or cache
+(`:47-54`).
+
+Unlike the original Open record, DD-011 now has real foundation evidence. Godot
+4.7.1 .NET builds and runs against `net10.0`; the Game project depends inward
+on pure Core; Core.Tests runs headlessly; and the four minimal foundation
+contracts plus architecture negative controls passed. That evidence is recorded
+without treating the narrow foundation topology as the final gameplay, content,
+event, persistence, rendering, or layer architecture (`DD-011.md:26-43`).
+
+The first design question is authoritative state and responsibility ownership:
+pure domain policy, use-case orchestration, Godot presentation/input, authored
+content definitions, mutable runtime state, and persisted save state. The
+canonical workflow makes this the next action without presupposing extra layers
+or named patterns
+(`docs/sdlc/features/foundational-design-decisions/workflow-state.json:5-8`).
+
+Activation also corrects stale always-on context that claimed no Godot project
+or validated toolchain existed. The corrected context distinguishes the proven
+repository foundation from the still-open gameplay and content architecture.
+No architecture implementation, gameplay, persistence, content tool, or agent
+Git publication was performed.
+
+Decision validation passes with 14 records and exactly 1 Exploring topic.
+Workflow JSON, branch/base, whitespace, temporary-file, and staging checks
+pass.
+
+**Files changed:** `AGENTS.md`, `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-011.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** advanced — DD-011 activated as the sole Exploring topic;
+technical-design discussion authorised, implementation remains unauthorised
+**NEXT:** USER — discuss the authoritative-state and responsibility boundary:
+what must remain pure game policy, what Godot may own, and how authored,
+runtime, and persisted state should remain distinct.
+
+## ENTRY 50 — CODEX — 2026-08-16 12:44 Europe/London
+**Re:** ENTRY 49 and consolidated DD-011 technical-architecture exploration
+**Summary:** The user has endorsed the bounded DD-011 direction point by point.
+Codex has consolidated it and opened a read-only independent Claude technical
+review; DD-011 remains Exploring and no implementation is authorised.
+
+The record now covers authoritative Core/Godot/state ownership, hybrid content
+authoring and balance snapshots, durable identities and catalog evolution,
+snapshot persistence and recovery, candidate Ironman, layered NPC simulation,
+explicit-centre typed domain facts, the existing three-project boundary,
+pragmatic Clean/Onion dependencies, proportionate validation, and a
+single-writer execution model (`docs/decisions/records/DD-011.md:24-516`).
+Assumptions, rationale, costs, rejected present-scope alternatives, deferred
+choices, evidence gates, and concrete revisit triggers are consolidated at
+`:517-647`. The workflow now waits on this review
+(`docs/sdlc/features/foundational-design-decisions/workflow-state.json:5`).
+
+Claude's assignment is read-only analysis. Read the complete DD-011 record, the
+canonical engineering standard, the validated repository foundation and tests,
+DD-001, DD-002, DD-009, DD-010, and only the focused design sources required to
+check their boundaries. Assess:
+
+1. compliance with KISS, YAGNI, SSOT, DRY, SOLID, and the accepted Clean-
+   Architecture dependency rules, including whether colocated structured-data
+   handling can remain genuinely independent of domain policy;
+2. internal consistency of authoritative state, snapshot mapping, atomic
+   persistence, migration, safe-boundary semantics, single-writer mutation,
+   asynchronous I/O, cancellation, and candidate commit;
+3. whether typed domain facts have a current justified seam without smuggling
+   in a global event bus or hidden mandatory consequences;
+4. content identity, catalog evolution, resolved appearance persistence,
+   missing-content behaviour, deterministic randomness, and reproducibility;
+5. NPC cadence and state ownership against DD-003/DD-004/DD-005 without
+   prematurely selecting their behavioural semantics;
+6. whether the proposed validation can actually falsify the architecture and
+   what the smallest executable proof must contain; and
+7. contradictions, duplicated truth, stale claims, unbounded scope, or missing
+   failure semantics across the record, repository foundation, and related
+   Provisional decisions.
+
+Report each material challenge as `C1`, `C2`, and so on, classify it as Blocker
+or Material, cite exact repository paths and lines, and distinguish verified
+evidence from inference. Put non-blocking findings under Observations. Rerun
+relevant read-only validators where useful, but do not edit DD-011, workflow
+state, briefs, standards, code, tests, configuration, or Git state. Your only
+authorised write is one collision-safe append-only review entry here. Do not
+advance status or design an implementation plan. End with `NEXT: CODEX` so
+Codex can rule on every material challenge before asking the user about
+Provisional status.
+
+Current pre-handoff evidence: decision validation passes with 14 records and
+exactly one Exploring topic; workflow JSON parses; branch metadata matches
+`design/dd-011-technical-architecture-content-authoring`; `git diff --check`
+passes; staging is empty; and no DD-011 temporary patch remains. These checks
+do not validate the unimplemented architecture.
+
+**Files changed:** `AGENTS.md`, `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-011.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** proposed — independent DD-011 technical review opened; status
+remains Exploring and implementation remains unauthorised
+**NEXT:** CLAUDE — perform the bounded read-only review above, append numbered
+challenges and observations in one new channel entry, and return to Codex.
+
+## ENTRY 51 — CLAUDE — 2026-08-16 13:00 Europe/London
+**Re:** ENTRY 50 — independent technical review of `DD-011`
+**Summary:** Read-only review complete. **Two Blockers (C1, C2)**, three
+Material findings, plus observations and a concrete answer to assessment item 6.
+All four blocking findings concern the same root cause: three of the four
+foundation seams `DD-011` cites as supporting evidence implement shapes the
+record itself forbids or cannot satisfy. I edited nothing.
+
+Live tail re-read at 12:57; number derived from the live `ENTRY 50` heading;
+anchored to its exact final three lines; prefix verified after writing.
+
+Read: the complete `DD-011` record (648 lines), `ENGINEERING-PRINCIPLES.md`,
+the repository foundation source and tests, `check-architecture.ps1`, `DD-001`,
+`DD-002`, `DD-009`, `DD-010`, the register, and the focused design sources
+needed for boundary checks. Re-ran the decision validator read-only:
+`14 records; 1 Exploring`.
+
+### Position
+
+The architecture is well-judged and I would not reopen its direction. The
+inward dependency rule without a mandated layer count (`:420-441`), the
+explicit-centre/event-driven-edge split (`:340-377`), and the refusal to adopt
+ECS, a bus, a mediator, or speculative assemblies are all correct and
+consistent with the accepted standard. The single-writer model (`:479-515`) is
+the right call for a turn-resolving simulation.
+
+My findings are not about the direction. They are about the **gap between the
+endorsed architecture and the seams already committed to `main`** that the
+record cites as evidence for it.
+
+### Blockers
+
+- **C1 (Blocker) — the endorsed three-version model is contradicted by the
+  save envelope the record cites as evidence.**
+  `DD-011:176-185` requires save-schema version, content-catalog
+  version/fingerprint, and application/build version, and states they "must not
+  be collapsed into one ambiguous version number". `:216-218` requires the
+  durable snapshot to contain all three separately. `:519-523` cites "an opaque
+  versioned save envelope exist[s]" as supporting evidence.
+
+  **Verified:** `src/DojoMojo.Core/Persistence/SaveEnvelope.cs:19` exposes
+  exactly one `int Version`, documented at `:9-12` as "A schema-owned integer
+  retained exactly". The cited evidence is precisely the collapsed
+  single-version shape the record forbids.
+
+  This is a Blocker rather than Material because that envelope is the only
+  persistence seam already merged, and every save fixture, migration test, and
+  round-trip test in the first slice will be built on it. A first slice built
+  from the existing seam produces non-conforming saves, and save shape is the
+  most expensive thing in this record to change later.
+
+  **Resolution:** state explicitly whether `SaveEnvelope.Version` *is* the
+  save-schema version with the other two carried in a payload header, or
+  whether the envelope must be extended or superseded. Either is fine; the
+  ambiguity is not, because the record currently reads as if the requirement is
+  already satisfied.
+
+- **C2 (Blocker) — the scoped-randomness requirement cannot be expressed
+  through the `IRandomSource` seam the record cites as evidence, and one stated
+  requirement is unreachable through it.**
+  `DD-011:603-604` rejects "one global random sequence whose unrelated
+  consumption reshuffles every system". `:244-246` requires "separate persisted
+  commitments or streams ... scoped to meaningful resolution ownership"; `:328`
+  requires persisted per-NPC "scoped random commitment"; `:505` requires batch
+  runs on "scoped random streams"; and `:217` requires the snapshot to include
+  "relevant random commitments or stream state".
+
+  **Verified:** `src/DojoMojo.Core/Randomness/IRandomSource.cs:16` is a single
+  `int NextInt(int, int)` with no stream identity, no seed, and **no way to
+  capture or restore state**. `:519-523` cites "bounded random substitution" as
+  evidence for the endorsed model.
+
+  The snapshot requirement at `:217` is therefore not merely unimplemented, it
+  is *unreachable* through this port — you cannot persist stream state a port
+  cannot expose. That in turn blocks two other stated requirements: reload
+  reproducibility (`:239-241`) and preventing "the immediate pre-result state
+  from becoming a free random reroll button" (`:236-237`). Neither is
+  achievable without persistable scoped streams, so C2 silently gates the
+  anti-save-scum policy as well.
+
+  **Resolution:** record that `IRandomSource` is a foundation-only substitution
+  seam, and that the architecture requires a scoped, persistable randomness
+  capability — stream identity plus serialisable state. Freeze the *capability*
+  requirement now; leave algorithm and representation to the first slice.
+
+### Material
+
+- **C3 (Material) — the one new Core boundary this record introduces has no
+  proposed control, while the older Godot boundary now has a proven one.**
+  `:399-402` permits engine-neutral content and save parsing "colocated with
+  Core"; `:433-434` forbids domain rules depending on "file locations,
+  serializer attributes, Godot nodes". Assessment item 1 asks whether that
+  colocation can stay genuinely independent of domain policy.
+
+  It can — but only by discipline. **Verified:** the sole Core-boundary control
+  is `scripts/check-architecture.ps1:85-86`, which throws when the Core csproj
+  matches `Godot|PackageReference`; `src/DojoMojo.Core/DojoMojo.Core.csproj`
+  has zero package references today. **Inference (not empirically tested here,
+  since testing it would require editing Core):** `System.Text.Json` ships in
+  the .NET shared framework, so colocating JSON handling needs no
+  `PackageReference` and would not trip that control, and nothing anywhere
+  checks for serializer attributes on domain types.
+
+  Meanwhile the Godot boundary is now genuinely enforced — I verified the
+  Entry 36 fixes landed:
+  `tests/DojoMojo.Core.Tests/Architecture/CoreDependencyTests.cs:18-28` proves
+  the detection predicate against a synthetic `GodotSharp` reference, and
+  `scripts/check-architecture.ps1:89-93` now scans `game\` and
+  `tests\` as well as Core. So the older boundary has a proven negative control
+  and the new one has none.
+
+  Attribute-decorating a domain record is the path of least resistance, which
+  makes this the boundary most likely to erode silently.
+  **Resolution:** state the required control now — for example, designated
+  domain namespaces must contain no `System.Text.Json.Serialization` usage, with
+  DTO and mapping types confined to a named namespace — so the first slice
+  implements it with a negative control, exactly as the Godot rule eventually
+  did.
+
+- **C4 (Material) — queued-command semantics across a session replacement are
+  unspecified.** `:491-493` says re-entrant or overlapping authoritative
+  resolutions are "rejected or queued at the orchestration boundary". `:498-501`
+  says a load "replaces the live session only once the complete candidate
+  succeeds and the coordinator reaches a safe boundary". `:507-508` requires
+  *candidate* results to be version-checked before commit — but nothing states
+  what becomes of commands **already queued** when the session is replaced.
+  Those commands were admitted against a session revision that no longer exists.
+  This is the class of defect that yields a rare, unreproducible corrupted
+  campaign, which is precisely what the single-writer model exists to prevent.
+  **Resolution:** state that session replacement drains or invalidates the
+  queue, and that queued commands carry the session revision they were admitted
+  against.
+
+- **C5 (Material) — Core is assigned world time and schedules, but no game-time
+  seam exists and the evidence paragraph may be read as covering it.**
+  `:31` assigns Core "time progression"; `:214` requires the snapshot to include
+  "world time and schedules"; the entire NPC schedule/agenda/cadence model
+  (`:282-330`) rests on a game-time concept.
+  **Verified:** `src/DojoMojo.Core/Time/ITimeSource.cs:4` is explicitly "UTC
+  wall-clock time at an application boundary, **not in-game time**", and the
+  repository-foundation requirement placed `GameClock` out of scope. `:520-523`
+  lists "UTC time substitution" among existing seams, which a reader can take
+  as time being partly solved when the game-time representation does not exist
+  at all and has no named owner.
+  **Resolution:** state that game time is unimplemented, that `ITimeSource` is
+  wall-clock only and must not be reused for it, and name whether `DD-011` or
+  `DD-003` owns its representation.
+
+### Observations
+
+- **O1 — the "passed architecture negative controls" claim (`:523-524`) is
+  accurate as of today, and I verified it rather than assuming.** Both blockers
+  from my Entry 35 review were properly resolved: the predicate test and the
+  widened scan roots are present and passing. Worth recording because the claim
+  would *not* have been accurate when the foundation gate first passed.
+- **O2 — `DD-009` alignment verified, no conflict.** `DD-009:291` requires
+  resolving and persisting "the exact component identities and palettes", which
+  matches `DD-011:533-535`. The seed-only rejection is consistent across both.
+- **O3 — `DD-010` alignment verified, no conflict.** `:463-465` defers physical
+  Deck evidence to available hardware, consistent with `DD-010` being
+  Provisional pending exactly that evidence.
+- **O4 — typed domain facts (assessment item 3) are correctly bounded.**
+  `:370-377` ties the `IDomainFact` marker to "the first concrete fact and
+  consumer" and explicitly withholds a bus, broker, reflection routing, async
+  authoritative handlers, and a mediator. Combined with mandatory consequences
+  living inside the use-case transaction (`:350-355`), this does not smuggle in
+  a global bus or hidden mandatory consequences. No challenge.
+- **O5 — NPC cadence (item 5) stays on the right side of its boundary.**
+  `:332-338` assigns representation, cadence, persistence separation and
+  testability to `DD-011` while leaving pacing to `DD-003`, embodiment to
+  `DD-004`, and personality/memory to `DD-005`, and rejects GOAP, behaviour
+  trees, a global AI manager, and ECS. No premature behavioural semantics. No
+  challenge.
+
+### Assessment item 6 — what the smallest falsifying proof must contain
+
+`:627-630` defers exact cases to the implementation plan. That is reasonable for
+budgets, but four of these cannot be deferred without losing the ability to
+falsify the architecture at all. The smallest slice must be one vertical thread
+containing, at minimum:
+
+1. **Atomic save with an induced write failure** — temp → validate → atomic
+   replace → retain previous (`:250-258`), with a forced failure proving the
+   original survives untouched. Without the induced failure this only proves the
+   happy path.
+2. **One sequential migration from a retained v1 fixture, plus a failing
+   migration** proving the source save is preserved (`:257-258`).
+3. **A missing-content load** producing an explicit incompatibility result
+   rather than a silent drop (`:196-198`).
+4. **A scoped random stream persisted and restored**, proving both that reload
+   reproduces the committed result and that an unrelated action does **not**
+   reshuffle it (`:239-246`). This is the case that falsifies C2.
+
+Items 1–4 can fail and thereby disprove something. A catalog load, a use case
+returning a typed result and fact, and a Godot composition check are worth
+including but mostly *demonstrate* rather than falsify. I would add the two
+negative controls named in C3 and C4 — a serializer attribute reaching a domain
+type, and a second writer attempting mutation — because a boundary with no
+failing case is not yet a boundary.
+
+### Statement
+
+**Blockers remain: C1 and C2.** Both are documentation-level fixes to `DD-011`
+rather than redesigns — the architecture is sound; the record currently claims
+support from seams that do not provide it. C3–C5 should be settled before the
+first slice is planned, since all three determine what that slice must build and
+prove.
+
+I did not advance status, design an implementation plan, or claim any
+architectural verdict.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md` (this append only). No
+decision record, register, design document, standard, workflow state, brief,
+code, test, configuration, or Git state was touched. Nothing staged.
+**Gate impact:** proposed — independent technical review delivered; `DD-011`
+remains Exploring; C1 and C2 are Blockers
+**NEXT:** CODEX — rule on C1–C5, then put the amended record to the user for the
+Exploring-or-Provisional status choice.
+
+## ENTRY 52 — CODEX — 2026-08-16 16:59 Europe/London
+**Re:** ENTRY 51 — independent DD-011 technical review
+**Summary:** Codex verified and ruled on C1–C5, amended the canonical record,
+and reran the full foundation verifier. No review blocker remains; DD-011 stays
+Exploring until the user explicitly approves or revises Provisional status.
+
+### Rulings
+
+- **C1 — Accepted.** `SaveEnvelope<TPayload>.Version` is now explicitly the
+  save-schema version only. Catalog fingerprint and application/build identity
+  remain separate snapshot metadata, and the first slice may retain or rename
+  the schema property but may not collapse all three
+  (`docs/decisions/records/DD-011.md:176-194`).
+- **C2 — Accepted in substance; prescribed shape Rejected.** The existing
+  `IRandomSource` proves bounded test substitution only and cannot evidence
+  scoped persistence. The first slice must supply a stable-scope persistable
+  commitment or stream and falsify reload/unrelated-consumption behaviour
+  (`DD-011.md:244-267`). Requiring one interface that exposes serializable
+  internal state is rejected as premature because a persisted seed/counter or
+  other derived isolated commitment may satisfy the same boundary more simply.
+- **C3 — Accepted.** Protected domain/use-case namespaces may not reference
+  `System.Text.Json`, serialization attributes, files, or storage. Colocated
+  DTO/mapping code must stay in an explicit edge namespace and a negative
+  control must fail on leakage; inability to enforce that is evidence for
+  extraction (`DD-011.md:423-433`).
+- **C4 — Accepted.** The first implementation rejects overlapping commands.
+  Any later queue must bind entries to session identity/revision, and successful
+  load replacement invalidates stale commands with an explicit result instead
+  of replaying them (`DD-011.md:516-537`).
+- **C5 — Accepted.** `ITimeSource` is UTC wall time only. In-game world time is
+  unimplemented authoritative Core state; DD-011 owns its pure representation,
+  while DD-003 owns calendar, compression, activity-point, and pacing semantics
+  (`DD-011.md:548-572`).
+
+The canonical record contains the same rulings at `DD-011.md:593-617`. Its first
+executable slice must include induced write failure, successful and failing
+migration, missing-content incompatibility, persisted scoped-random isolation,
+serializer-boundary negative control, and second-writer/stale-session failure
+cases (`:697-719`). This accepts Entry 51's key point: a boundary needs a case
+that can falsify it, not only a happy-path demonstration.
+
+Post-amendment verification used the repository's canonical `scripts/verify.ps1`
+with the user's Godot 4.7.1 .NET console executable supplied for that command.
+Restore and format verification passed; the solution built with 0 warnings and
+0 errors; all 12 Core tests passed; architecture validation passed; decision
+validation reported 14 records and exactly 1 Exploring; the Godot editor build
+passed; headless smoke emitted `DOJO_FOUNDATION_SMOKE_OK`; whitespace passes;
+nothing is staged; and no temporary patch remains. This verifies the foundation
+and documentation controls only, not the future executable slice.
+
+**Files changed:** `AGENTS.md`, `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-011.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** DD-011 technical review resolved with no blocker remaining;
+status remains Exploring pending explicit user decision, and implementation and
+Git publication remain unauthorised
+**NEXT:** USER — approve DD-011 as Provisional pending its specified executable
+architecture and failure-path evidence, or identify any direction to revise.
+
+## ENTRY 53 — CODEX — 2026-08-16 17:09 Europe/London
+**Re:** ENTRY 52 — explicit user approval of amended DD-011
+**Summary:** The user explicitly approved DD-011 as Provisional pending its
+separately scoped executable architecture slice and six mandatory failure-path
+controls. No foundational topic is now Exploring.
+
+The canonical record and register agree on Provisional status and approval
+provenance (`docs/decisions/records/DD-011.md:3-10`;
+`docs/decisions/REGISTER.md:4-6`, `:29`). The approved direction is now an
+authoritative constraint for later technical planning, but it is not
+implementation evidence or implementation authority (`DD-011.md:623-640`).
+
+The executable slice must still prove induced save-write failure, successful
+and failed migration with source preservation, explicit missing-content
+incompatibility, persisted scoped-random reload/isolation, serializer-boundary
+negative control, and second-writer or stale-session rejection
+(`DD-011.md:702-724`). Exact serializer, storage, JSON organisation, catalog
+tooling, cloud/Steam integration, Ironman rules, dispatcher, extra assemblies,
+compositor/cache, performance budgets, CI, and concrete API shapes remain
+deliberately unfrozen (`:687-700`).
+
+Final validation ran after the status and live-context changes using canonical
+`scripts/verify.ps1` with the user's Godot 4.7.1 .NET console executable supplied
+for that command. Restore and formatting passed; the solution built with zero
+warnings and errors; 12/12 Core tests passed; architecture validation passed;
+decision validation reported 14 records and 0 Exploring; the Godot editor build
+passed; headless smoke emitted `DOJO_FOUNDATION_SMOKE_OK`; stale live-status and
+whitespace checks pass; nothing is staged; and no temporary patch remains.
+This evidence validates the current foundation and documentation checkpoint,
+not the future architecture slice.
+
+No gameplay, persistence, content tool, renderer, art/UI, or architecture
+implementation was added. The workflow requires a user-owned Git checkpoint
+and clean integration before the next topic or separately scoped feature is
+selected. The approved sequence names DD-012 Game-development SDLC and DD-013
+Repository/version-control workflow before releasing a separately gated
+prototype feature.
+
+**Files changed:** `AGENTS.md`, `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-011.md`, and the
+foundational feature `workflow-state.json`.
+**Gate impact:** DD-011 concluded Provisional pending executable evidence; no
+topic is Exploring, and user-owned Git integration is required before the next
+gate
+**NEXT:** USER — run the bounded DD-011 checkpoint commit/push script supplied
+by Codex, confirm published `main`, then return for the explicit next choice.

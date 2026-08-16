@@ -5,9 +5,11 @@ CONTEXT CANARY: `DOJO-CODEX-BASELINE-v1`
 ## Project state
 
 This repository is a pre-production martial-arts RPG and dojo-management game.
-There is currently no Godot project, gameplay code, or accepted engineering
-toolchain. The desired Golden Sun GBA / Octopath Traveler aesthetic is firm;
-its original rendering and production method remain open.
+Its validated repository foundation contains a Godot 4.7.1 .NET presentation
+project, a pure `net10.0` Core, and headless Core tests, but no gameplay code.
+The desired Golden Sun GBA / Octopath Traveler aesthetic is firm; its original
+rendering, production method, gameplay architecture, content workflow, and
+persistence design remain open or Provisional as recorded in the register.
 
 Canonical status and task routing are not stored in this file. Start with:
 

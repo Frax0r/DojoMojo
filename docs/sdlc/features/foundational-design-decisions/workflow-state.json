@@ -2,10 +2,10 @@
   "slug": "foundational-design-decisions",
   "stage": "implementation",
   "status": "in_progress",
-  "next_action": "DD-009 is Provisional by explicit user approval pending a separately scoped visual feasibility spike. The user reviews and commits this bounded documentation checkpoint, integrates it into main through the established user-owned workflow, and then explicitly selects the next foundational topic; DD-011 is the natural release-gate candidate. No art/UI implementation or production-method selection is authorised by this status transition.",
+  "next_action": "DD-011 is Provisional by explicit user approval pending a separately scoped executable architecture slice and its six mandatory failure-path controls. The user reviews, commits, publishes, and integrates this bounded documentation checkpoint through the established user-owned Git workflow. After integration, explicitly select the next action; the approved sequence names DD-012 Game-development SDLC and DD-013 Repository/version-control workflow before releasing a separate prototype feature. This status transition does not authorise architecture implementation, gameplay, another topic, or agent Git mutation.",
   "base_branch": "main",
-  "base_sha": "a373c3b7e64423647362be3ad96b22c60cd84f6f",
-  "working_branch": "design/dd-009-presentation-art-production",
+  "base_sha": "c97b95f8f0d9497fbc9b26503ee60d184614a966",
+  "working_branch": "design/dd-011-technical-architecture-content-authoring",
   "artifacts": {
     "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
     "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",
