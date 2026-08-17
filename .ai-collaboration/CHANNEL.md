@@ -5116,3 +5116,127 @@ push the exact feature candidate. No agent Git mutation occurred.
 AWAITING_USER_FEATURE_PUBLICATION. Remote result not yet claimed.
 **NEXT:** USER — run the exact fail-closed commit-and-push PowerShell handoff;
 then give Codex the published SHA so it can inspect the required remote jobs.
+
+## ENTRY 82 — CODEX — 2026-08-17 02:09 Europe/London
+**Re:** ENTRY 81 and remote Validate for published SHA
+`6ffd7753248f7801e458170484842ac8e6eb4b98`
+**Summary:** Remote Validate is FAIL and DD-013 has returned to Create. Two
+required workflows exposed one cross-shell exit-contract defect; the bounded
+correction awaits user approval.
+
+Local HEAD and the remote feature ref both resolve exactly to the supplied SHA.
+The code/repository Windows Release job passed. Docs consistency run
+`31983571096` and NuGet scan run `31983571101` failed after their fixture
+scripts printed their PASS summaries: each final negative control intentionally
+left a child `$LASTEXITCODE` of 1, and direct GitHub PowerShell 7 execution
+propagated it as the step result. The local orchestrator had invoked the scripts
+through Windows PowerShell, masking this cross-shell difference. Exact run links,
+observations, and the diagnosis are recorded at
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:80-109`.
+
+A semantic audit found the same successful-path shape in six executable checks:
+the repository, asset, docs, architecture, diagnostics, and NuGet fixture
+runners. The proposed correction is one explicit `exit 0` after each final PASS
+message. That line is reached only after every assertion and cleanup succeeds;
+throws remain non-zero. No workflow, production code, dependency, or policy
+change is proposed
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:111-132`).
+
+The Godot job in run `31983571097` remains in progress inside its build/smoke
+step and is still being observed. Its sibling code job passed. A distinct Godot
+failure will force reassessment before implementation rather than being folded
+silently into this correction.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`, and
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`.
+**Gate impact:** Validate FAIL; returned to Create /
+AWAITING_CORRECTION_APPROVAL. Original failures remain recorded.
+**NEXT:** USER — approve or reject the bounded six-script explicit-success-exit
+correction; Codex continues observing the Godot result meanwhile.
+
+## ENTRY 83 — CODEX — 2026-08-17 08:58 Europe/London
+**Re:** ENTRY 82 and user approval of the bounded correction
+**Summary:** The approved PowerShell exit-contract correction is implemented
+exactly as proposed and is ready for independent affected Review. No distinct
+Godot correction is needed.
+
+The first published SHA's Godot build/smoke and aggregate quality gate completed
+successfully in run `31983571097`; only the already-recorded docs and NuGet
+PowerShell failures require correction
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:80-109`).
+
+The executable diff contains exactly six additions and no removals: one final
+`exit 0` in each approved repository, asset, docs, architecture, diagnostics,
+and NuGet check. Each line is reached only after assertions, negative controls,
+and cleanup succeed. Every focused script printed its expected PASS result and
+returned process exit 0. The complete strict Release verifier then exited 0 in
+71.8 seconds with zero build warnings/errors, 12/12 tests, every repository,
+asset, documentation, architecture, decision, diagnostics and LFS check, the
+Godot 4.7.1 .NET build, and `DOJO_FOUNDATION_SMOKE_OK`
+(`docs/sdlc/features/foundational-design-decisions/dd-013-review.md:72-87`).
+
+Codex self-review found no blocker or material issue: the explicit success exit
+cannot execute after a thrown assertion, and no workflow, policy, dependency,
+or production behaviour changed. PowerShell 7 is unavailable locally, so the
+new exact-SHA remote run remains the load-bearing compatibility proof after the
+user independently reviews this exact candidate.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-review.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`,
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`,
+`scripts/check-architecture.ps1`, `scripts/test-asset-guards.ps1`,
+`scripts/test-docs-guard.ps1`, `scripts/test-repository-policy.ps1`,
+`scripts/ci/test-build-diagnostics.ps1`, and
+`scripts/ci/test-nuget-vulnerability-guard.ps1`.
+**Gate impact:** Create correction complete; advanced to affected Review /
+AWAITING_USER_CORRECTION_REVIEW. A new Validate is not yet authorised.
+**NEXT:** USER — independently approve the exact six-line correction Review or
+request a correction that returns to Create.
+
+## ENTRY 84 — CODEX — 2026-08-17 09:09 Europe/London
+**Re:** ENTRY 83 and user approval of affected correction Review
+**Summary:** Correction Review is PASS and the unchanged six-line candidate has
+passed repeat strict local Validate. A new exact-SHA remote run is the remaining
+Protect evidence.
+
+The user approved the affected Review without requesting another correction
+(`docs/sdlc/features/foundational-design-decisions/dd-013-review.md:5,88-89`).
+Formal post-Review `scripts/verify.ps1 -Configuration Release
+-RequireLfsPointers` then exited 0 in 69.9 seconds: zero build warnings/errors,
+12/12 tests, every repository/asset/docs/diagnostics/architecture/decision
+control, strict LFS validation, Godot 4.7.1 .NET build, and
+`DOJO_FOUNDATION_SMOKE_OK`. Fresh NuGet fixtures and the live three-project
+scan, three workflow YAML parses, whitespace, and `git lfs fsck` also passed
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:139-151`).
+
+HEAD remains the first published SHA
+`6ffd7753248f7801e458170484842ac8e6eb4b98`; the index is empty. The exact
+14-path worktree contains only six one-line executable corrections plus their
+eight collaboration/decision/SDLC records. The next fail-closed user handoff
+stages that set, repeats strict checks, commits, pushes the same feature branch,
+and stops before any main merge. Codex will inspect all required jobs against
+the new SHA.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-review.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`,
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`,
+`scripts/check-architecture.ps1`, `scripts/test-asset-guards.ps1`,
+`scripts/test-docs-guard.ps1`, `scripts/test-repository-policy.ps1`,
+`scripts/ci/test-build-diagnostics.ps1`, and
+`scripts/ci/test-nuget-vulnerability-guard.ps1`.
+**Gate impact:** Correction Review PASS; Validate local phase PASS; overall
+Validate / AWAITING_USER_CORRECTION_PUBLICATION.
+**NEXT:** USER — run the exact correction commit-and-push handoff and return the
+new published SHA for remote validation.

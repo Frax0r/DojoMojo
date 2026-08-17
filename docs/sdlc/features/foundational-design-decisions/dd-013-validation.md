@@ -3,7 +3,7 @@
 - **Date opened:** 2026-08-17
 - **Route:** Protect / Broad
 - **Reviewed candidate:** User-approved DD-013 Review candidate
-- **Gate status:** IN PROGRESS — local staged evidence PASS; remote CI pending
+- **Gate status:** IN PROGRESS — correction local PASS; new remote SHA pending
 - **Validator/gate owner:** Codex
 - **Independent evidence:** User staging, strict local run, and remote CI on the
   exact published feature SHA
@@ -77,6 +77,78 @@ This evidence was independently initiated by the user and then reproduced and
 inspected by Codex. No implementation correction or rerun-after-failure was
 needed.
 
+## Remote exact-SHA evidence — FAIL
+
+- **Published candidate:** feature branch
+  `design/dd-013-repository-workflow`, SHA
+  `6ffd7753248f7801e458170484842ac8e6eb4b98`; local HEAD and the remote ref
+  matched exactly.
+- **Code and repository job:** PASS for the exact SHA, including the Release
+  verification and evidence upload.
+- **Docs consistency:** FAIL in run
+  [31983571096](https://github.com/Frax0r/DojoMojo/actions/runs/31983571096).
+  `test-docs-guard.ps1` printed its one-positive/two-negative PASS message, then
+  the PowerShell 7 step exited 1.
+- **NuGet dependency vulnerability scan:** FAIL in run
+  [31983571101](https://github.com/Frax0r/DojoMojo/actions/runs/31983571101).
+  `test-nuget-vulnerability-guard.ps1` printed its one-positive/two-negative
+  PASS message, then the PowerShell 7 step exited 1 before restore or live scan.
+- **Godot and aggregate quality gate:** PASS in run
+  [31983571097](https://github.com/Frax0r/DojoMojo/actions/runs/31983571097).
+  The Godot build/smoke step completed in 10 minutes 18 seconds, uploaded its
+  diagnostics, and the aggregate quality gate passed for the exact SHA.
+
+The two completed failures share one reproduced code-level cause: each fixture
+runner deliberately observes a failing child process for its final negative
+control, verifies that failure, prints PASS, but never clears or explicitly
+supersedes the child's `$LASTEXITCODE`. A workflow invoking the script directly
+under PowerShell 7 propagates that stale 1. Local orchestration invoked these
+scripts through Windows PowerShell, whose observed wrapper behaviour returned
+0 after the successful script body, so the cross-shell mismatch was not exposed
+before publication. PowerShell 7 is not installed locally; remote rerun is the
+load-bearing compatibility proof.
+
+## Approved bounded correction
+
+The user approved the correction on 2026-08-17. Create added an explicit
+`exit 0` after the final PASS output in
+the six executable checks whose successful path can end after an intentionally
+non-zero native/child result:
+
+- `scripts/test-repository-policy.ps1`;
+- `scripts/test-asset-guards.ps1`;
+- `scripts/test-docs-guard.ps1`;
+- `scripts/check-architecture.ps1`;
+- `scripts/ci/test-build-diagnostics.ps1`; and
+- `scripts/ci/test-nuget-vulnerability-guard.ps1`.
+
+The exit is reachable only after every positive/negative assertion and cleanup
+completes; any thrown failure still terminates non-zero. No workflow, production
+code, dependency, or policy changed. All six corrected scripts produced their
+expected positive/negative PASS summary and explicit process exit 0 under the
+available local Windows PowerShell runtime. PowerShell 7 remains unavailable
+locally, so a new exact-SHA remote run is still the load-bearing compatibility
+proof after affected Review.
+
+The post-correction full strict Release verifier exited 0 in 71.8 seconds with
+12/12 tests, zero build warnings/errors, all guards and documentation checks,
+LFS integrity, the Godot build, and the smoke marker passing. This is creator
+self-check evidence for Review; it does not replace the required new remote
+PowerShell 7 result.
+
+## Repeat post-Review local evidence — PASS
+
+After the user approved affected Review, the unchanged six-line executable
+candidate passed the formal strict Release verifier again: exit 0 in 69.9
+seconds, zero build warnings/errors, 12/12 tests, every repository/asset/docs/
+diagnostics/architecture/decision control, strict indexed LFS validation, Godot
+4.7.1 .NET build, and `DOJO_FOUNDATION_SMOKE_OK`. Fresh supplementary NuGet
+fixtures passed, the live three-project scan found no vulnerabilities, all
+three workflow YAML files parsed, `git diff --check` passed, and `git lfs fsck`
+reported OK. HEAD remained the first published SHA, the index was empty, and
+the 14 changed paths were only the reviewed correction and its gate/evidence
+records.
+
 ## Evidence already available as inputs
 
 The pre-Review full Release run, 12/12 tests, Godot smoke, positive/negative
@@ -86,9 +158,9 @@ not substitutes for the staged and remote Protect evidence above.
 
 ## Outcome
 
-The local staged phase is PASS. Overall Validate remains IN PROGRESS rather
-than PASS because the required GitHub Actions evidence does not exist until the
-user commits and pushes the feature branch. The next result is remote CI for
-that exact published SHA. Evaluate is expected to be NOT APPLICABLE because
-this repository infrastructure has no meaningful player-facing consequence,
-but that disposition is recorded only after Validate completes.
+The first exact-SHA Validate remains a recorded FAIL because two required remote
+workflows failed; its Godot/code/aggregate passes also remain recorded. The
+approved correction has now passed affected Review and repeat local Validate.
+Overall correction Validate remains IN PROGRESS until the user publishes a new
+exact feature SHA and its required remote workflows pass. Evaluate and Integrate
+do not advance early.

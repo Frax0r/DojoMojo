@@ -2,7 +2,7 @@
 
 - **Date:** 2026-08-17
 - **Route:** Protect / Broad
-- **Gate outcome:** PASS — approved by the user on 2026-08-17
+- **Gate outcome:** PASS — correction approved by the user on 2026-08-17
 - **Implementer/self-reviewer:** Codex
 - **Independent Protect reviewer:** User
 - **Claude review:** Optional and not requested
@@ -68,3 +68,24 @@ speculative application-version or CD framework was added.
 The user approved the independent Protect review on 2026-08-17. The reviewed
 candidate therefore advances unchanged to Validate and the precise user-owned
 staging/LFS verification handoff. No implementation correction was requested.
+
+## Correction review candidate
+
+Remote Validate later exposed one cross-shell exit-contract defect. The user
+approved the bounded correction, which adds only a final explicit `exit 0` to
+six executable checks after their positive/negative assertions, cleanup, and
+PASS output succeed. No workflow, policy, dependency, or production code
+changed. Each corrected script passes locally and reports process exit 0.
+The complete strict Release verifier also exited 0 in 71.8 seconds: zero build
+warnings/errors, 12/12 tests, every fixture/architecture/docs/decision/LFS
+check, Godot 4.7.1 .NET build, and `DOJO_FOUNDATION_SMOKE_OK` passed. The
+executable diff is exactly six added `exit 0` lines and no removals.
+
+Codex self-review confirms that the success exit is unreachable after a thrown
+assertion and therefore does not convert a real fixture/check failure into
+success. The remaining compatibility question is PowerShell 7 behaviour, which
+requires a new remote run after the user independently reviews this exact
+six-line candidate.
+
+The user approved this affected Review on 2026-08-17 without requesting another
+correction. The unchanged six-line executable candidate advances to Validate.

@@ -186,3 +186,4 @@ foreach ($relativePath in $visiblePaths) {
 }
 
 Write-Output 'Architecture validation passed.'
+exit 0

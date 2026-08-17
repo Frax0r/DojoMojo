@@ -77,3 +77,4 @@ finally {
 }
 
 Write-Output 'Documentation guard tests passed: 1 positive and 2 negative controls.'
+exit 0

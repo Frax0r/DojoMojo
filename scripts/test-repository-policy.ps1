@@ -93,3 +93,4 @@ finally {
 }
 
 Write-Output 'Repository policy guard tests passed: 1 positive and 2 negative controls.'
+exit 0

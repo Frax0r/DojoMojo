@@ -43,3 +43,4 @@ finally {
 }
 
 Write-Output 'Build diagnostics tests passed: 1 positive and 1 negative control.'
+exit 0

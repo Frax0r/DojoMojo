@@ -1,6 +1,6 @@
 # DD-013 Repository Workflow Implementation Plan
 
-- **Status:** Implemented — local Validate PASS; remote CI pending
+- **Status:** Correction local Validate PASS — new remote SHA pending
 - **Decision:** [DD-013](../../../decisions/records/DD-013.md)
 - **Lane / Scale:** Protect / Broad
 - **Current gate:** Validate
@@ -289,6 +289,10 @@ headless smoke marker. Strict indexed-pointer validation intentionally fails on
 the legacy reference PNG until the user performs the planned prospective staging
 conversion; CI and the final staging check both require strict mode.
 
-The active gate is **Validate**, followed by Integrate and Learn. No
+Remote Validate failed on the first published feature SHA because successful
+negative-control runners leaked an expected child exit code under PowerShell 7.
+The user-approved six-line correction passed affected Review. The active gate
+is now repeat **Validate**, requiring strict local evidence and a new published
+exact-SHA PowerShell 7 result. No
 commit, push, merge, tag, release, setting change, or Steam action is authorised
 to an agent.

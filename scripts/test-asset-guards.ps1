@@ -115,3 +115,4 @@ finally {
 }
 
 Write-Output 'Asset guard tests passed: 1 positive and 5 negative controls.'
+exit 0

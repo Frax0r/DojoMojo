@@ -39,8 +39,12 @@ are Provisional pending their specified playable, visual, platform, or
 executable-architecture evidence. By explicit user direction, `DD-013` is the
 sole Exploring topic. Its bounded repository-infrastructure candidate is
 implemented and independently approved by the user at Review. Its staged
-LFS-pointer and strict local Release evidence passed; Validate now awaits
-user-owned feature-branch publication and exact-SHA remote CI evidence. Agent
+LFS-pointer and strict local Release evidence passed, but exact-SHA remote
+Validate failed in the docs and NuGet workflows because successful negative
+controls leaked an expected child exit code under PowerShell 7. The bounded
+user-approved six-line correction passed independent user Review and repeat
+strict local Validate. The original Godot/code/aggregate jobs passed; docs/
+NuGet require a new exact-SHA PowerShell 7 result after user publication. Agent
 Git publication remains unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
@@ -91,11 +95,9 @@ controls. This transition does not authorise implementation or Git publication.
 
 ## Pending actions
 
-1. User stages the administrative validation records, reruns strict Release
-   verification, commits the exact DD-013 candidate, and pushes its feature
-   branch using the precise fail-closed handoff.
-2. Codex verifies required GitHub Actions against that exact published SHA and
-   records the final Validate result without claiming unobserved evidence.
+1. User runs the exact fail-closed correction staging/commit/push handoff.
+2. Codex inspects every required remote job on the new exact SHA and records
+   PASS, FAIL, or BLOCKED without erasing the first attempt.
 3. Exercise representative Small Deliver, Bounded Explore, and Protect work
    before DD-012 can advance to Accepted; revisit probes if real routing fails
    or agent configuration changes materially.

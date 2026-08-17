@@ -223,8 +223,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Validate
 - **Workflow status:** `in_progress`
-- **Next action:** Local staged Protect validation passed. User publishes the
-  exact feature-branch candidate; Codex then verifies exact-SHA remote CI.
+- **Next action:** Repeat local validation passed; user publishes the exact
+  correction/evidence set for fresh PowerShell 7 remote evidence.
 
 Artifacts:
 
@@ -252,8 +252,8 @@ The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 - **Workflow status:** `in_progress`
 - **Active topic:** `DD-013` - Repository and Version-Control Workflow (`Exploring`)
 - **Branch:** `design/dd-013-repository-workflow` from `92e5e067`
-- **Next action:** User commits and pushes the exact locally validated DD-013
-  feature candidate; Codex then verifies remote CI against that SHA.
+- **Next action:** User publishes the locally validated correction; Codex checks
+  all remote jobs on the new SHA while retaining the first SHA's results.
 
 ## Validated foundation and Provisional technical direction
 
