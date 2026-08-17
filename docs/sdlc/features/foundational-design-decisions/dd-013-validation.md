@@ -3,7 +3,7 @@
 - **Date opened:** 2026-08-17
 - **Route:** Protect / Broad
 - **Reviewed candidate:** User-approved DD-013 Review candidate
-- **Gate status:** IN PROGRESS — correction local PASS; new remote SHA pending
+- **Gate status:** PASS — local and exact-SHA remote evidence complete
 - **Validator/gate owner:** Codex
 - **Independent evidence:** User staging, strict local run, and remote CI on the
   exact published feature SHA
@@ -160,7 +160,24 @@ not substitutes for the staged and remote Protect evidence above.
 
 The first exact-SHA Validate remains a recorded FAIL because two required remote
 workflows failed; its Godot/code/aggregate passes also remain recorded. The
-approved correction has now passed affected Review and repeat local Validate.
-Overall correction Validate remains IN PROGRESS until the user publishes a new
-exact feature SHA and its required remote workflows pass. Evaluate and Integrate
-do not advance early.
+approved correction then passed affected Review and repeat local Validate.
+
+## Correction remote exact-SHA evidence — PASS
+
+The user published correction SHA
+`cfa4fe8a58b6372f35f53baf47e9dc6fd1a6e4f0`. Local HEAD and the remote feature
+ref matched exactly, and the worktree was clean. All required workflows passed:
+
+- [Docs consistency run 32009513578](https://github.com/Frax0r/DojoMojo/actions/runs/32009513578),
+  including the formerly failing direct PowerShell 7 fixture runner;
+- [NuGet dependency run 32009513539](https://github.com/Frax0r/DojoMojo/actions/runs/32009513539),
+  including its formerly failing parser fixtures and live scan; and
+- [Release/Godot quality run 32009513528](https://github.com/Frax0r/DojoMojo/actions/runs/32009513528),
+  including Release code/repository verification, Godot build/headless smoke,
+  evidence uploads, and the aggregate quality gate.
+
+The Godot job completed successfully in 11 minutes 15 seconds, inside its
+20-minute cap. The correction therefore falsifies the recorded cross-shell
+failure without weakening any negative control. Overall Validate is **PASS**.
+The first failed SHA remains preserved above rather than being erased by the
+successful rerun.

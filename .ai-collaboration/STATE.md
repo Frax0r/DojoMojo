@@ -15,7 +15,7 @@
 
 - Branch: `design/dd-013-repository-workflow`
 - Feature: `foundational-design-decisions`
-- Stage: `Validate`
+- Stage: `Integrate`
 - Status: `in_progress`
 - The branch starts cleanly from published `main` commit `92e5e067`, the
   integrated Provisional DD-012 checkpoint. Publication remains user-owned.
@@ -42,10 +42,11 @@ implemented and independently approved by the user at Review. Its staged
 LFS-pointer and strict local Release evidence passed, but exact-SHA remote
 Validate failed in the docs and NuGet workflows because successful negative
 controls leaked an expected child exit code under PowerShell 7. The bounded
-user-approved six-line correction passed independent user Review and repeat
-strict local Validate. The original Godot/code/aggregate jobs passed; docs/
-NuGet require a new exact-SHA PowerShell 7 result after user publication. Agent
-Git publication remains unauthorised.
+user-approved six-line correction passed independent user Review, repeat strict
+local Validate, and every required remote job on exact SHA `cfa4fe8`. Evaluate
+is NOT APPLICABLE because this infrastructure has no player-facing consequence.
+Integrate is READY for the user-owned main handoff. Agent Git publication
+remains unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -95,9 +96,10 @@ controls. This transition does not authorise implementation or Git publication.
 
 ## Pending actions
 
-1. User runs the exact fail-closed correction staging/commit/push handoff.
-2. Codex inspects every required remote job on the new exact SHA and records
-   PASS, FAIL, or BLOCKED without erasing the first attempt.
+1. User runs the exact fail-closed final-evidence and fast-forward-main handoff,
+   including remote workflow checks before and after canonical integration.
+2. Codex verifies actual `main`, remote SHA, clean state, and post-integration
+   jobs before recording INTEGRATED and Learn.
 3. Exercise representative Small Deliver, Bounded Explore, and Protect work
    before DD-012 can advance to Accepted; revisit probes if real routing fails
    or agent configuration changes materially.

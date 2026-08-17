@@ -1,9 +1,9 @@
 # DD-013 Repository Workflow Implementation Plan
 
-- **Status:** Correction local Validate PASS — new remote SHA pending
+- **Status:** Validate PASS; Evaluate N/A; Integrate READY
 - **Decision:** [DD-013](../../../decisions/records/DD-013.md)
 - **Lane / Scale:** Protect / Broad
-- **Current gate:** Validate
+- **Current gate:** Integrate
 - **Create authority:** Granted by the user on 2026-08-17 for this recorded scope
 - **Git publication:** User only
 - **Independent Protect challenge:** User final repository review; Claude optional
@@ -291,8 +291,9 @@ conversion; CI and the final staging check both require strict mode.
 
 Remote Validate failed on the first published feature SHA because successful
 negative-control runners leaked an expected child exit code under PowerShell 7.
-The user-approved six-line correction passed affected Review. The active gate
-is now repeat **Validate**, requiring strict local evidence and a new published
-exact-SHA PowerShell 7 result. No
+The user-approved six-line correction passed affected Review, repeat local
+Validate, and all required remote jobs on exact SHA `cfa4fe8`. Evaluate is NOT
+APPLICABLE because the candidate has no player-facing consequence. The active
+gate is **Integrate**, READY for the user-owned main handoff. No
 commit, push, merge, tag, release, setting change, or Steam action is authorised
 to an agent.

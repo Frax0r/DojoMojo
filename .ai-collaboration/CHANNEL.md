@@ -5240,3 +5240,46 @@ the new SHA.
 Validate / AWAITING_USER_CORRECTION_PUBLICATION.
 **NEXT:** USER — run the exact correction commit-and-push handoff and return the
 new published SHA for remote validation.
+
+## ENTRY 85 — CODEX — 2026-08-17 09:30 Europe/London
+**Re:** ENTRY 84 and correction SHA
+`cfa4fe8a58b6372f35f53baf47e9dc6fd1a6e4f0`
+**Summary:** DD-013 Validate is PASS on the exact correction SHA, Evaluate is
+NOT APPLICABLE, and the complete Protect package is READY for user-owned
+integration into `main`.
+
+Local HEAD, the remote feature ref, and the supplied correction SHA matched
+exactly; the worktree was clean. Every required remote workflow passed:
+Docs consistency `32009513578`, NuGet dependency scan `32009513539`, and
+Release/Godot quality run `32009513528`. The latter passed its code verification,
+Godot build/headless smoke, evidence uploads, and aggregate quality gate. The
+formerly failing PowerShell 7 steps are green. The first failed SHA and its
+diagnosis remain preserved beside the successful rerun
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:80-182`).
+
+Evaluate is explicitly NOT APPLICABLE because this repository infrastructure
+has no player-facing experience to judge
+(`docs/sdlc/features/foundational-design-decisions/dd-013-evaluation.md:1-17`).
+The Protect integration manifest records the package, recorded main base,
+fast-forward-only order, rollback posture, residual limitations, and stop
+conditions
+(`docs/sdlc/features/foundational-design-decisions/dd-013-integration.md:1-55`).
+
+The next user-owned handoff first commits and remotely validates these final
+evidence records, then confirms `main` still equals `92e5e067`, fast-forwards
+without a merge commit, pushes canonical `main`, and waits for all workflows on
+that exact integrated SHA. Any drift or failure stops without force, rebase, or
+history repair. Codex performs the final canonical verification afterward.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-evaluation.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-integration.md`, and
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`.
+**Gate impact:** Validate PASS; Evaluate NOT APPLICABLE; Integrate READY /
+READY_FOR_USER_MAIN_INTEGRATION. INTEGRATED is not yet claimed.
+**NEXT:** USER — run the exact fail-closed final-evidence and fast-forward-main
+handoff, then return the canonical SHA and summary for Codex verification.

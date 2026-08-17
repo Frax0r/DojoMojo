@@ -221,10 +221,10 @@ The compiled Markdown specification is
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Validate
+- **Workflow stage:** Integrate
 - **Workflow status:** `in_progress`
-- **Next action:** Repeat local validation passed; user publishes the exact
-  correction/evidence set for fresh PowerShell 7 remote evidence.
+- **Next action:** Validate passed and Evaluate is not applicable; user performs
+  the fail-closed final-evidence and fast-forward-main integration handoff.
 
 Artifacts:
 
@@ -248,12 +248,12 @@ The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Validate, one-topic design cycle
+- **Workflow stage:** Integrate, one-topic design cycle
 - **Workflow status:** `in_progress`
 - **Active topic:** `DD-013` - Repository and Version-Control Workflow (`Exploring`)
 - **Branch:** `design/dd-013-repository-workflow` from `92e5e067`
-- **Next action:** User publishes the locally validated correction; Codex checks
-  all remote jobs on the new SHA while retaining the first SHA's results.
+- **Next action:** User integrates the READY package into `main`; Codex verifies
+  the exact canonical SHA and post-integration workflows.
 
 ## Validated foundation and Provisional technical direction
 
