@@ -1,6 +1,6 @@
 # Game-Development SDLC
 
-- **Status:** User-endorsed operational standard while `DD-012` remains Exploring
+- **Status:** Provisional operational standard; representative real-work evidence pending
 - **Authority:** `docs/decisions/records/DD-012.md`
 - **Scope:** Game design, code, art, content, tools, tests, experiments, and release preparation
 

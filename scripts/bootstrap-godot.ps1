@@ -57,6 +57,7 @@ if (Test-Path -LiteralPath $localPathFile -PathType Leaf) {
 }
 
 Add-GodotCandidate -Path $installRoot
+Add-GodotCandidate -Path (Join-Path $installRoot 'Godot_v4.7.1-stable_mono_win64')
 
 $resolvedGodot = Resolve-VerifiedGodot
 if ($null -ne $resolvedGodot) {
@@ -86,6 +87,7 @@ if ($actualSha256 -ne $expectedArchiveSha256) {
 
 Expand-Archive -LiteralPath $archivePath -DestinationPath $installRoot -Force
 Add-GodotCandidate -Path $installRoot
+Add-GodotCandidate -Path (Join-Path $installRoot 'Godot_v4.7.1-stable_mono_win64')
 
 $resolvedGodot = Resolve-VerifiedGodot
 if ($null -eq $resolvedGodot) {

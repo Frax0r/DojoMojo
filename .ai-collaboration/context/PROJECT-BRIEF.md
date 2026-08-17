@@ -4,12 +4,12 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `design/dd-011-technical-architecture-content-authoring`
+- **Current branch:** `design/dd-013-repository-workflow`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
-  integrated into `main`; `DD-001`, `DD-002`, `DD-009`, `DD-010`, and `DD-011`
-  are Provisional pending their specified evidence. `DD-012` is the sole
-  Exploring topic.
+  integrated into `main`; `DD-001`, `DD-002`, `DD-009`, `DD-010`, `DD-011`, and
+  `DD-012` are Provisional pending their specified evidence. `DD-013` is the
+  sole Exploring topic.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -174,6 +174,25 @@ succession.
   inference, and requires PROMOTE, ITERATE, NARROW, DISCARD, or REVISIT. Durable
   consequences route to their owning decision, standard, test, or separate
   intake; learning cannot promote an experiment or expand scope by itself.
+- DD-013 uses stable `main` plus short-lived purpose branches. It rejects a
+  permanent `develop` branch and unauthorised routine direct-to-main work;
+  explicit bounded user permission may authorise a direct-main change. Integrated
+  branches are deleted after ancestry and publication are verified. Commits are
+  coherent reversible checkpoints using typed imperative messages, exact staged
+  scope, relevant validation, and a clean final branch. PRs are optional; the
+  user performs final repository review and all Git publication. CI mirrors one
+  local verifier through parallel responsibility jobs and one aggregate gate,
+  beginning on Windows; cheap docs and scheduled dependency checks are separate.
+  CD remains explicitly user-triggered and cannot publish to Steam implicitly.
+  Git LFS owns authored/runtime binary assets while mergeable text remains in
+  Git; editable masters and approved runtime exports are separately versioned,
+  generated imports/builds are excluded, and history is not rewritten merely to
+  convert the existing reference PNG. Application SemVer remains distinct from
+  save schema, content catalog, Git SHA, CI build, and Steam IDs; tagged releases
+  come from validated `main`, and CD/Steam publication is explicitly
+  user-triggered. Exact-SHA CI evidence, post-integration checks, no normal
+  history rewriting, and user-exclusive default Git authority complete the
+  candidate policy.
 - Canonical game documentation should be agent-neutral rather than owned by
   `.chatGPT/` or `.claude/`.
 
@@ -202,10 +221,10 @@ The compiled Markdown specification is
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Implementation
+- **Workflow stage:** Validate
 - **Workflow status:** `in_progress`
-- **Next action:** User-owned commit, push, and merge of the DD-012 documentation
-  checkpoint; clean probes were explicitly waived with the limitation recorded.
+- **Next action:** Local staged Protect validation passed. User publishes the
+  exact feature-branch candidate; Codex then verifies exact-SHA remote CI.
 
 Artifacts:
 
@@ -216,26 +235,25 @@ Artifacts:
 - `docs/sdlc/features/foundational-design-decisions/workflow-state.json`
 - `docs/sdlc/features/foundational-design-decisions/checkpoint-validation.md`
 
-The feature contains fourteen one-at-a-time decision topics. Tournament bout
-experience is currently proposed first because it constrains techniques, AI,
-input, animation, UI, pacing, and prototype scope.
+The feature contains fourteen one-at-a-time decision topics. DD-013 is active;
+earlier Provisional topics retain their individual evidence gates.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 `docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`,
-`DD-009`, `DD-010`, and `DD-011` are Provisional pending evidence; `DD-012` is
-Exploring and the other eight are Open.
+`DD-009`, `DD-010`, `DD-011`, and `DD-012` are Provisional pending evidence;
+`DD-013` is Exploring and the other seven are Open.
 
 ## Active SDLC gate
 
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Implementation, one-topic design cycle
+- **Workflow stage:** Validate, one-topic design cycle
 - **Workflow status:** `in_progress`
-- **Active topic:** `DD-012` - Game-Development SDLC (`Exploring`)
-- **Branch:** `design/dd-012-game-development-sdlc` from `cb57811`
-- **Next action:** Integrate the READY DD-012 checkpoint, then record Learn;
-  representative real-work validation remains pending.
+- **Active topic:** `DD-013` - Repository and Version-Control Workflow (`Exploring`)
+- **Branch:** `design/dd-013-repository-workflow` from `92e5e067`
+- **Next action:** User commits and pushes the exact locally validated DD-013
+  feature candidate; Codex then verifies remote CI against that SHA.
 
 ## Validated foundation and Provisional technical direction
 
@@ -291,5 +309,7 @@ that checkpoint at `c97b95f`; the user then explicitly activated DD-011 on a
 bounded branch from that commit and approved it Provisional pending executable
 architecture evidence on 2026-08-16. The DD-011 checkpoint is published on
 `main` at `cb57811`; the user then explicitly activated DD-012 from that clean
-base. Visual, architecture, and gameplay implementation remain behind their
-later feature gates.
+base. DD-012 was integrated at `92e5e067` and promoted to Provisional with
+representative-use evidence pending. The user then activated DD-013 on a clean
+short-lived branch from that checkpoint. Visual, architecture, and gameplay
+implementation remain behind their later feature gates.

@@ -4947,3 +4947,172 @@ temporary patches are removed; and nothing is staged.
 APPLICABLE; Integrate READY; DD-012 remains Exploring
 **NEXT:** USER — create, push, and merge the DD-012 documentation checkpoint;
 then return the resulting commit so Codex can verify canonical state and Learn.
+
+## ENTRY 78 — CODEX — 2026-08-17 00:48 Europe/London
+**Re:** Entry 77, integrated DD-012 checkpoint, and DD-013 repository workflow
+**Summary:** Canonical state is current again: DD-012 is Provisional after
+integration and Learn; DD-013 refinement is complete and its Protect + Broad
+route is user-approved.
+
+The user published DD-012 to `main` and `origin/main` at
+`92e5e0679951355e9717693c122cb7f11c00da65`. Its canonical record now carries
+Provisional status and a PROMOTE Learn disposition, with representative real-work
+evidence still pending (`docs/decisions/records/DD-012.md:3`, `:115-129`).
+
+DD-013 records the user-endorsed candidate repository standard: stable `main`
+with short-lived purpose branches; coherent typed commits; optional PRs; user
+final review and Git publication; explicit bounded direct-main exceptions;
+Pulsar-derived Windows-first CI/CD; prospective Git LFS without history rewrite;
+distinct application/save/content/source/CI/Steam identities; and exact-SHA
+integration safeguards (`docs/decisions/records/DD-013.md:22-182`).
+
+After refinement the user approved Codex's explicit **Protect + Broad** route.
+The assessment records the triggers, strongest counterargument, independent
+challenge, required negative controls, rollback expectations, and reassessment
+conditions (`docs/decisions/records/DD-013.md:184-228`). Workflow routing is now
+Plan, with user approval required again before Create
+(`docs/sdlc/features/foundational-design-decisions/workflow-state.json:9-11`).
+
+Known prerequisites remain explicit: correct the solution's Game Release-to-Debug
+mapping before claiming Release CI; begin with the current Windows-specific Godot
+bootstrap; treat Linux/Steam-Deck CI as separately validated work; and convert
+the existing reference PNG to LFS prospectively without rewriting history.
+
+No gameplay, architecture, CI, LFS, release, or asset implementation is
+authorised by this entry. Claude review remains optional. Earlier channel text is
+historical and unchanged; this entry supersedes Entry 77 only as the current
+handoff.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-012.md`,
+`docs/decisions/records/DD-013.md`,
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`, and
+`docs/standards/sdlc/README.md`.
+**Gate impact:** DD-012 Provisional / PROMOTE; DD-013 Protect + Broad route
+approved; Plan in progress; Create not authorised
+**NEXT:** CODEX — produce the executable DD-013 Protect + Broad plan for user
+approval; Claude review is optional.
+
+## ENTRY 79 — CODEX — 2026-08-17 01:38 Europe/London
+**Re:** ENTRY 78, approved DD-013 plan, implementation, and Review handoff
+**Summary:** The approved Protect + Broad Create work is implemented and the
+full local verification path is green. Codex self-review resolved one blocking
+LFS-integrity gap and two material workflow/documentation findings. The user is
+now the independent Protect reviewer; Claude review remains optional and was
+not requested.
+
+**Implementation evidence:** The candidate inventory and review evidence are
+recorded in
+`docs/sdlc/features/foundational-design-decisions/dd-013-review.md`. Release
+build, 12/12 Core tests with deterministic TRX and Cobertura output, repository
+policy controls, asset controls, documentation controls, architecture checks,
+the Godot build, and the Godot smoke marker all pass through
+`scripts/verify.ps1 -Configuration Release`. The three workflow files also
+parse as YAML, and the live NuGet vulnerability scan reports no findings.
+
+**Review dispositions:** Official GitHub actions are pinned to immutable
+release SHAs. CI now requires indexed LFS pointer validation rather than merely
+checking attributes and `git lfs fsck`; a new negative control proves an
+ordinary indexed blob at an LFS path is rejected. DD-013's stale monolithic-CI
+and Debug-mapping prose was corrected to match the implemented candidate.
+
+**Known limitations:** Remote GitHub Actions have not run because no Git
+publication is authorised. The existing unstaged DD-009 PNG intentionally
+fails strict indexed-pointer validation until the user performs the later
+staging/renormalisation handoff; the non-strict working-tree asset guard and
+LFS integrity check pass. No staging, commit, push, repository-settings,
+secret, release, or deployment action was performed.
+
+**Files changed:** The bounded candidate is enumerated in the review artifact;
+it comprises the workflow YAML, verification and negative-control scripts,
+solution/test fidelity corrections, LFS and ignore policy, asset guidance, and
+the DD-012/DD-013 workflow and decision records. No gameplay implementation was
+added.
+**Gate impact:** DD-013 remains Exploring; advanced from Create to Review /
+AWAITING_USER_REVIEW. Validate is not yet authorised.
+**NEXT:** USER — independently review the DD-013 candidate and Review artifact;
+approve Review to advance to Validate and the user-owned staged LFS pointer
+check, or request corrections that return the work to Create.
+
+## ENTRY 80 — CODEX — 2026-08-17 01:43 Europe/London
+**Re:** ENTRY 79 and the user's independent Review approval
+**Summary:** The user approved the DD-013 Protect review without requesting a
+candidate correction. Review is PASS and DD-013 has advanced exactly one gate
+to Validate.
+
+The canonical workflow now records `Validate` /
+`AWAITING_USER_STAGED_EVIDENCE`
+(`docs/sdlc/features/foundational-design-decisions/workflow-state.json:9-11`).
+The Review outcome is recorded as user-approved
+(`docs/sdlc/features/foundational-design-decisions/dd-013-review.md:5`), and
+the new validation record defines the staged-pointer, strict Release, and later
+exact-SHA remote evidence sequence
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:37`).
+
+The immediate handoff is deliberately stage-only and fail-closed. The user
+will confirm the expected dirty scope, install the repository-local LFS filter,
+stage the reviewed candidate and prospective DD-009 PNG conversion, and run
+`scripts/verify.ps1 -Configuration Release -RequireLfsPointers`. No commit or
+push belongs in this first Validate step. Codex will record the real result
+before preparing the separately bounded feature-branch publication needed for
+remote CI.
+
+Documentation consistency and decision validation pass after the transition:
+14 records, one Exploring topic, and two workflow-state files. No candidate
+implementation, Git index, ref, remote, repository setting, secret, release,
+or deployment was changed.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-review.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`, and
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`.
+**Gate impact:** Review PASS; advanced to Validate /
+AWAITING_USER_STAGED_EVIDENCE. Validate has no outcome yet.
+**NEXT:** USER — run the exact staging and strict-verification PowerShell
+handoff supplied by Codex, then return its complete final summary.
+
+## ENTRY 81 — CODEX — 2026-08-17 01:51 Europe/London
+**Re:** ENTRY 80 and the user's staged Validate run
+**Summary:** The DD-013 local staged Protect phase is independently confirmed
+PASS. Overall Validate remains in progress because exact-SHA remote GitHub
+Actions evidence still requires user-owned feature-branch publication.
+
+Codex inspected the real index before reproducing the run: branch
+`design/dd-013-repository-workflow` remained at base
+`92e5e0679951355e9717693c122cb7f11c00da65`; exactly 35 reviewed paths were
+staged; no tracked unstaged path existed; and the DD-009 PNG was a 132-byte LFS
+pointer for SHA-256
+`2533f4a995c4ce4dfa914c507eabf518ccf80a7d9af25465d4ab1095cf76c835`
+with declared source size 2,807,623 bytes.
+
+The strict Release command exited 0 in 84.3 seconds. It produced a zero-warning,
+zero-error Release build, 12/12 passing tests with deterministic TRX/Cobertura,
+passing positive and negative repository/asset/docs/diagnostics controls,
+148-path strict asset inspection, architecture and decision passes, Godot
+4.7.1 .NET build, and `DOJO_FOUNDATION_SMOKE_OK`. Fresh supplementary evidence
+also passed: NuGet fixtures, a live three-project scan with no findings, parsing
+all three workflow YAML files, staged whitespace, and `git lfs fsck`. The full
+record is at
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:53-79`.
+
+The evidence and next state are now recorded as local PASS / remote pending
+(`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md:89-94`;
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json:9-11`).
+Those administrative records are the only post-run unstaged changes; the next
+handoff stages them, reruns strict verification, then lets the user commit and
+push the exact feature candidate. No agent Git mutation occurred.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`, and
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`.
+**Gate impact:** Validate local staged phase PASS; overall Validate /
+AWAITING_USER_FEATURE_PUBLICATION. Remote result not yet claimed.
+**NEXT:** USER — run the exact fail-closed commit-and-push PowerShell handoff;
+then give Codex the published SHA so it can inspect the required remote jobs.

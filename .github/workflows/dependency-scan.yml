@@ -1,0 +1,51 @@
+name: NuGet dependency vulnerability scan
+
+on:
+  push:
+    paths:
+      - '**/*.csproj'
+      - 'global.json'
+      - 'Directory.Build.props'
+      - 'Directory.Build.targets'
+      - 'NuGet.config'
+      - 'scripts/ci/check-nuget-vulnerabilities.ps1'
+      - 'scripts/ci/test-nuget-vulnerability-guard.ps1'
+      - '.github/workflows/dependency-scan.yml'
+  schedule:
+    - cron: '23 6 * * 1'
+
+concurrency:
+  group: dojo-dependency-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  nuget-vulnerabilities:
+    name: NuGet advisories
+    runs-on: windows-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Setup exact .NET SDK
+        uses: actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7 # v5.2.0
+        with:
+          global-json-file: global.json
+
+      - name: Test the fail-closed report parser
+        shell: pwsh
+        run: ./scripts/ci/test-nuget-vulnerability-guard.ps1
+
+      - name: Restore dependency graph
+        shell: pwsh
+        run: dotnet restore DojoMojo.sln --verbosity minimal
+
+      - name: Scan direct and transitive packages
+        shell: pwsh
+        run: ./scripts/ci/check-nuget-vulnerabilities.ps1

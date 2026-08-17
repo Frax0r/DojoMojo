@@ -1,0 +1,129 @@
+name: CI - Release and Godot quality gate
+
+on:
+  push:
+    paths-ignore:
+      - '**/*.md'
+      - '.ai-collaboration/**'
+      - '.claude/**'
+      - '.codex/**'
+      - 'docs/sdlc/**/*.json'
+
+concurrency:
+  group: dojo-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+  DOTNET_NOLOGO: '1'
+
+jobs:
+  code_repository:
+    name: Code and repository (Windows Release)
+    runs-on: windows-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout exact source and LFS assets
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          lfs: true
+          persist-credentials: false
+
+      - name: Setup exact .NET SDK
+        uses: actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7 # v5.2.0
+        with:
+          global-json-file: global.json
+
+      - name: Record exact-SHA diagnostics
+        shell: pwsh
+        run: >-
+          ./scripts/ci/write-build-diagnostics.ps1
+          -OutputPath artifacts/ci/code-diagnostics.txt
+
+      - name: Run Release code and repository verification
+        shell: pwsh
+        run: ./scripts/verify-code.ps1 -Configuration Release -RequireLfsPointers
+
+      - name: Upload test and code diagnostics
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: dojo-code-evidence-${{ github.sha }}
+          path: |
+            artifacts/test-results/**
+            artifacts/ci/code-diagnostics.txt
+          if-no-files-found: warn
+          retention-days: 14
+
+  godot_smoke:
+    name: Godot editor build and smoke (Windows)
+    runs-on: windows-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout exact source and LFS assets
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          lfs: true
+          persist-credentials: false
+
+      - name: Setup exact .NET SDK
+        uses: actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7 # v5.2.0
+        with:
+          global-json-file: global.json
+
+      - name: Install checksum-verified Godot
+        id: godot
+        shell: pwsh
+        run: |
+          $godotPath = (./scripts/bootstrap-godot.ps1 -Install | Select-Object -Last 1).ToString().Trim()
+          if ([string]::IsNullOrWhiteSpace($godotPath)) { throw 'Godot bootstrap returned no path.' }
+          "path=$godotPath" >> $env:GITHUB_OUTPUT
+
+      - name: Record exact-SHA and tool diagnostics
+        shell: pwsh
+        run: >-
+          ./scripts/ci/write-build-diagnostics.ps1
+          -OutputPath artifacts/ci/godot-diagnostics.txt
+          -GodotPath '${{ steps.godot.outputs.path }}'
+
+      - name: Run Godot build and headless smoke
+        shell: pwsh
+        env:
+          GODOT4: ${{ steps.godot.outputs.path }}
+        run: ./scripts/verify-godot.ps1
+
+      - name: Upload Godot diagnostics
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: dojo-godot-evidence-${{ github.sha }}
+          path: artifacts/ci/godot-diagnostics.txt
+          if-no-files-found: warn
+          retention-days: 14
+
+  quality-gate:
+    name: Quality gate
+    if: always()
+    needs:
+      - code_repository
+      - godot_smoke
+    runs-on: windows-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Require every upstream job for this SHA
+        shell: pwsh
+        run: |
+          $results = @(
+            '${{ needs.code_repository.result }}',
+            '${{ needs.godot_smoke.result }}'
+          )
+          if (@($results | Where-Object { $_ -cne 'success' }).Count -ne 0) {
+            throw "Required CI jobs did not all succeed for $env:GITHUB_SHA: $($results -join ', ')"
+          }
+          "Quality gate passed for commit $env:GITHUB_SHA." | Write-Output

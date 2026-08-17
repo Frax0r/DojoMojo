@@ -10,9 +10,16 @@
 **/bin/
 **/obj/
 **/TestResults/
+artifacts/
+builds/
+dist/
+exports/
+**/exports/
+*.pck
 *.trx
 *.coverage
 *.coveragexml
+*.cobertura.xml
 
 # IDE and editor state
 .vs/

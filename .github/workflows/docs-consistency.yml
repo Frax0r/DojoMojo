@@ -1,0 +1,41 @@
+name: Docs consistency
+
+on:
+  push:
+    paths:
+      - '**/*.md'
+      - '.ai-collaboration/**'
+      - '.claude/**'
+      - '.codex/**'
+      - 'docs/sdlc/**/*.json'
+      - 'docs/decisions/validate.ps1'
+      - 'scripts/check-docs.ps1'
+      - 'scripts/test-docs-guard.ps1'
+      - '.github/workflows/docs-consistency.yml'
+
+concurrency:
+  group: dojo-docs-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  docs-consistency:
+    name: Decision and workflow-state consistency
+    runs-on: windows-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Test the documentation guard
+        shell: pwsh
+        run: ./scripts/test-docs-guard.ps1
+
+      - name: Validate decisions and workflow state
+        shell: pwsh
+        run: ./scripts/check-docs.ps1

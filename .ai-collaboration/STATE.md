@@ -1,9 +1,10 @@
 # Collaboration State
 
-- **Updated:** 2026-08-17 00:00 Europe/London
+- **Updated:** 2026-08-17
 - **Collaboration:** Active
 - **Lead:** Codex
-- **Implementation write owner:** None; package is ready for user publication
+- **Implementation write owner:** Codex for the user-approved DD-013 repository
+  infrastructure scope; no gameplay, release, or asset-content creation is authorised
 - **Agent-specific configuration:** Codex and Claude both route the extracted
   shared SDLC standard through machine-readable current-gate state. The user
   waived remaining clean-session probes with their absence recorded explicitly.
@@ -12,12 +13,12 @@
 
 ## Current work
 
-- Branch: `design/dd-012-game-development-sdlc`
+- Branch: `design/dd-013-repository-workflow`
 - Feature: `foundational-design-decisions`
-- Stage: `Integrate` (READY for user-owned documentation checkpoint)
+- Stage: `Validate`
 - Status: `in_progress`
-- The branch starts cleanly from published `main` commit `cb57811`, the
-  integrated Provisional DD-011 checkpoint. Publication remains user-owned.
+- The branch starts cleanly from published `main` commit `92e5e067`, the
+  integrated Provisional DD-012 checkpoint. Publication remains user-owned.
 
 ## Settled collaboration direction
 
@@ -35,9 +36,12 @@
 The repository-foundation feature is **PASS**, committed as `7343f58`, and
 integrated into `main`. `DD-001`, `DD-002`, `DD-009`, `DD-010`, and `DD-011`
 are Provisional pending their specified playable, visual, platform, or
-executable-architecture evidence. By explicit user direction, `DD-012` is the
-sole Exploring topic. Implementation and agent Git publication remain
-unauthorised.
+executable-architecture evidence. By explicit user direction, `DD-013` is the
+sole Exploring topic. Its bounded repository-infrastructure candidate is
+implemented and independently approved by the user at Review. Its staged
+LFS-pointer and strict local Release evidence passed; Validate now awaits
+user-owned feature-branch publication and exact-SHA remote CI evidence. Agent
+Git publication remains unauthorised.
 
 Claude context bootstrap is **complete with qualified probe provenance**. A
 clean post-migration run remains useful future assurance but is not
@@ -52,8 +56,8 @@ The foundational-design feature's neutral migration and decision system still
 pass their checks. `docs/standards/ENGINEERING-PRINCIPLES.md` records the
 user-accepted KISS/YAGNI/SSOT/DRY/SOLID/Clean-Architecture standard. The
 broader feature remains `implementation / in_progress`; `DD-001`, `DD-002`,
-`DD-009`, `DD-010`, and `DD-011` are Provisional pending evidence, `DD-012` is
-Exploring, and the other eight topics remain Open.
+`DD-009`, `DD-010`, `DD-011`, and `DD-012` are Provisional pending evidence,
+`DD-013` is Exploring, and the other seven topics remain Open.
 
 The repository-foundation requirement is Approved. Assessment classified it
 Complex at 12/18. Synthesis and plan recommend Godot 4.7.1 stable .NET x86_64,
@@ -65,8 +69,16 @@ accepted C1: `SaveEnvelope<TPayload>` remains with a current boundary
 justification; `IDomainEvent` is deferred until a real interaction exists.
 
 Repository configuration and the approved foundation skeleton are authorised.
-DD-010, DD-009, and DD-011 documentation checkpoints are integrated. DD-012
-game-development lifecycle exploration is authorised.
+DD-009 through DD-012 documentation checkpoints are integrated. DD-013
+repository and version-control workflow exploration is authorised. Its
+short-lived purpose-branch and commit/checkpoint disciplines are user-endorsed.
+PRs are optional; the user owns final review and every Git publication action.
+Direct-main work requires explicit bounded user permission. The Windows-first
+Pulsar-derived CI, binary/LFS controls, Release-fidelity checks, dependency
+scanning, and version diagnostics are now authorised for Create under the
+approved Protect + Broad plan. CD, Steam, repository settings, secrets, and Git
+publication remain excluded. Release and version identity keeps application,
+save, content, source, CI, and Steam identifiers distinct.
 Substantive architecture implementation, art/UI implementation, gameplay,
 another topic activation, and agent Git publication remain unauthorised until
 their own gates and explicit user direction.
@@ -79,13 +91,16 @@ controls. This transition does not authorise implementation or Git publication.
 
 ## Pending actions
 
-1. User reviews, commits, pushes, and merges the DD-012 documentation checkpoint.
-2. Codex verifies the actual canonical state and records the Learn disposition.
+1. User stages the administrative validation records, reruns strict Release
+   verification, commits the exact DD-013 candidate, and pushes its feature
+   branch using the precise fail-closed handoff.
+2. Codex verifies required GitHub Actions against that exact published SHA and
+   records the final Validate result without claiming unobserved evidence.
 3. Exercise representative Small Deliver, Bounded Explore, and Protect work
-   before any DD-012 status transition; revisit context probes if real routing
-   fails or agent configuration changes.
-4. Preserve user-owned Git publication and DD-013 ownership of detailed branch,
-   commit, CI, release, and asset-versioning policy.
+   before DD-012 can advance to Accepted; revisit probes if real routing fails
+   or agent configuration changes materially.
+4. Preserve user-owned Git publication; DD-013 confirms rather than broadens
+   agent authority.
 5. Do not implement gameplay or the executable architecture slice until its own
    requirement, assessment, plan, and explicit approval gates are complete.
 
