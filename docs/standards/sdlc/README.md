@@ -22,7 +22,7 @@ gate files own their detailed entry, evidence, outcome, and exit contracts.
 
 Always determine current feature state and Lane/Scale before loading a gate
 contract. Technical correctness and player-experience judgement remain separate.
-The user retains product override and Git publication. DD-013 will own detailed
+The user retains product override and Git publication. DD-013 owns detailed
 Git, CI, LFS, release, and asset-version mechanics.
 
 The active feature's `workflow-state.json` records at least its locked identity,

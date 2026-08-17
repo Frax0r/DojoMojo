@@ -8,10 +8,10 @@
   "scale": "Broad",
   "current_gate": "Learn",
   "gate_status": "COMPLETE_PROMOTE",
-  "next_action": "DD-013 is INTEGRATED at c441cae6c6dff241ccc4493f8d9b049472760432 and Provisional with a PROMOTE disposition. Publish this documentation-only closure on main, require its docs workflow, then verify ancestry and remove the integrated DD-013 purpose branch. The next coding work begins as a separately assessed feature intake; no agent Git mutation is authorised.",
+  "next_action": "This workflow is complete and no feature is active. Start the next coding objective through a separately identified feature Intake with a new locked slug and workflow state. DD-013 remains Provisional pending representative use and deferred platform/release evidence; no agent Git mutation is authorised.",
   "base_branch": "main",
   "base_sha": "92e5e0679951355e9717693c122cb7f11c00da65",
-  "working_branch": "design/dd-013-repository-workflow",
+  "working_branch": null,
   "artifacts": {
     "requirement": "docs/sdlc/features/foundational-design-decisions/requirement.md",
     "assessment": "docs/sdlc/features/foundational-design-decisions/assessment.md",

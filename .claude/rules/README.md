@@ -72,8 +72,8 @@ yet"* and name the owner. **Never invent the rule.**
 | `godot/scenes-nodes-resources.md`, `godot/input-and-deck.md` | met | `DD-011`, `DD-010` |
 | `persistence/save-compatibility.md` | met | `DD-011` |
 | `content/authoring.md` | not met | `DD-011` |
-| `art/asset-pipeline.md` | not met | `DD-009` |
-| `shared/git-and-assets.md` | not met | **`DD-013`** owns Git, CI, LFS, release, and asset-version mechanics — do not pre-empt it |
+| `art/asset-pipeline.md` | met | `DD-009` |
+| `shared/git-and-assets.md` | met | **`DD-013`** owns Git, CI, LFS, release, and asset-version mechanics — do not pre-empt it |
 
 **`validation/criteria.md` is withdrawn, not dormant.** Gate entry, evidence,
 outcome, and exit contracts are owned canonically by

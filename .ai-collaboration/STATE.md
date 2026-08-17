@@ -3,8 +3,7 @@
 - **Updated:** 2026-08-17
 - **Collaboration:** Active
 - **Lead:** Codex
-- **Implementation write owner:** None; DD-013 implementation is integrated and
-  only its documentation-only closure awaits user publication
+- **Implementation write owner:** None; no feature is active
 - **Agent-specific configuration:** Codex and Claude both route the extracted
   shared SDLC standard through machine-readable current-gate state. The user
   waived remaining clean-session probes with their absence recorded explicitly.
@@ -14,11 +13,12 @@
 ## Current work
 
 - Branch: `main`
-- Feature: `foundational-design-decisions`
-- Stage: `Learn`
-- Status: `complete`
-- DD-013 implementation is canonical on local and remote `main` at
-  `c441cae6`. Publication and integrated-branch cleanup remain user-owned.
+- Active feature: None
+- Most recent completed feature: `foundational-design-decisions` / `DD-013`
+- Next gate: Intake for a new, separately identified feature
+- Status: `ready_for_intake`
+- DD-013's implementation and documentation closure are canonical on `main`;
+  its purpose branch has been ancestry-verified and removed.
 
 ## Settled collaboration direction
 
@@ -31,7 +31,7 @@
   remain permanently under either agent's configuration directory.
 - Only one agent edits any overlapping implementation surface at a time.
 
-## Current gate
+## Standing state
 
 The repository-foundation feature is **PASS**, committed as `7343f58`, and
 integrated into `main`. `DD-001`, `DD-002`, and `DD-009` through `DD-013`
@@ -75,8 +75,8 @@ short-lived purpose-branch and commit/checkpoint disciplines are user-endorsed.
 PRs are optional; the user owns final review and every Git publication action.
 Direct-main work requires explicit bounded user permission. The Windows-first
 Pulsar-derived CI, binary/LFS controls, Release-fidelity checks, dependency
-scanning, and version diagnostics are now authorised for Create under the
-approved Protect + Broad plan. CD, Steam, repository settings, secrets, and Git
+scanning, and version diagnostics are implemented under the completed
+Protect + Broad cycle. CD, Steam, repository settings, secrets, and Git
 publication remain excluded. Release and version identity keeps application,
 save, content, source, CI, and Steam identifiers distinct.
 Substantive architecture implementation, art/UI implementation, gameplay,
@@ -91,16 +91,14 @@ controls. This transition does not authorise implementation or Git publication.
 
 ## Pending actions
 
-1. User publishes the documentation-only DD-013 Learn closure on `main`,
-   requires its docs workflow, then verifies ancestry and removes the integrated
-   local and remote purpose branch.
-2. Start the next coding objective as a separately assessed feature intake.
-3. Exercise representative Small Deliver, Bounded Explore, and Protect work
+1. Start the next coding objective as a separately assessed feature intake with
+   a new locked slug and workflow state.
+2. Exercise representative Small Deliver, Bounded Explore, and Protect work
    before DD-012 can advance to Accepted; revisit probes if real routing fails
    or agent configuration changes materially.
-4. Preserve user-owned Git publication; DD-013 confirms rather than broadens
+3. Preserve user-owned Git publication; DD-013 confirms rather than broadens
    agent authority.
-5. Do not implement gameplay or the executable architecture slice until its own
+4. Do not implement gameplay or the executable architecture slice until its own
    requirement, assessment, plan, and explicit approval gates are complete.
 
 The validated foundation is evidence, not a frozen final architecture. DD-011

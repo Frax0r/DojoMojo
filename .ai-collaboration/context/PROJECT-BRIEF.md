@@ -5,7 +5,8 @@
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
 - **Current branch:** `main`
-- **Stage:** Pre-production design and development-process setup.
+- **Stage:** Pre-production; development-process setup is complete and the next
+  coding feature awaits Intake.
 - **Implementation state:** Repository foundation is validated, committed, and
   integrated into `main`; `DD-001`, `DD-002`, and `DD-009` through
   `DD-013` are Provisional pending their specified evidence. No foundational
@@ -223,8 +224,8 @@ The compiled Markdown specification is
 - **Complexity:** Complex, 15/18
 - **Workflow stage:** Learn
 - **Workflow status:** `complete`
-- **Next action:** Publish the DD-013 documentation-only closure and remove its
-  integrated purpose branch, then start the next coding feature at Intake.
+- **Next action:** Start the next coding objective as a separately assessed
+  feature at Intake.
 
 Artifacts:
 
@@ -243,17 +244,16 @@ The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 `DD-009` through `DD-013` are Provisional pending evidence, and the other
 seven are Open.
 
-## Active SDLC gate
+## Completed SDLC cycle and next intake
 
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Learn, complete one-topic design cycle
-- **Workflow status:** `complete`
+- **Workflow stage:** Learn, completed one-topic design cycle
+- **Workflow status:** `complete`; no feature is active
 - **Active topic:** None
-- **Branch:** `main` at integrated implementation SHA `c441cae6`
-- **Next action:** Publish this documentation-only closure, remove the integrated
-  DD-013 purpose branch, and route the next coding feature through Intake.
+- **Branch:** `main`; the integrated DD-013 purpose branch has been removed
+- **Next action:** Route the next coding objective through a new feature Intake.
 
 ## Validated foundation and Provisional technical direction
 
@@ -276,9 +276,10 @@ the wider gameplay and content architecture pending executable evidence.
 
 The validated baseline does not choose the final gameplay project layering,
 content format, serialization or storage, save migrations, event model,
-composition/caching approach, rendering pipeline, CI provider, asset pipeline,
-or Git LFS policy. DD-011 must derive current architecture from the prototype
-and presentation requirements rather than treating design sketches as frozen.
+composition/caching approach, rendering pipeline, or art-production pipeline.
+DD-011 must derive gameplay architecture from the prototype and presentation
+requirements rather than treating design sketches as frozen. DD-013 separately
+owns the implemented Provisional GitHub CI and Git LFS policy.
 
 ## Root uncertainties
 
@@ -289,15 +290,15 @@ and presentation requirements rather than treating design sketches as frozen.
 4. How physical exploration and founder time coexist with management.
 5. A sustainable original rendering and asset pipeline for the firm aesthetic.
 6. A minimal scalable gameplay, content-authoring, and persistence architecture.
-7. Game-specific SDLC, playtest gates, validation, and Git authority.
+7. Representative real-work evidence for the Provisional SDLC and repository
+   workflow before either can become Accepted.
 
 ## Collaboration status
 
 The shared channel was established on 2026-08-15. Claude's context bootstrap is
 complete with explicitly qualified probe provenance. Root `AGENTS.md` and a
 separate Codex on-demand router are established; neither agent imports the
-other's instruction file. Shared standards remain targeted for neutral
-`docs/**` locations.
+other's instruction file. Shared standards live in neutral `docs/**` locations.
 
 The repository foundation passed and is integrated on `main`. The user made
 `DD-001` Provisional pending its playable test on 2026-08-15, made `DD-002`

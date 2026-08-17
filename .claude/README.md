@@ -67,9 +67,9 @@ canonical source.
 ## Context-loading matrix
 
 Baseline (`CLAUDE.md` + `rules/README.md`) is always present and is not
-repeated below. Nine of twelve domains are wholly or partly dormant — that is
-the honest state of a repository with no code, and the reason this tree is
-small.
+repeated below. Six technology/content domains still lack accepted routed
+rules. Active design and shared-gate routes cover the others without inflating
+this tree.
 
 | # | Domain | Route | Loads in addition to baseline | Status |
 | ---: | --- | --- | --- | --- |
