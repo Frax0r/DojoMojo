@@ -4,12 +4,12 @@
 
 - **Working titles:** Dojo Legacy / Dojo Mojo; no final title decision.
 - **Repository:** `C:\code\DojoMojo`
-- **Current branch:** `design/dd-013-repository-workflow`
+- **Current branch:** `main`
 - **Stage:** Pre-production design and development-process setup.
 - **Implementation state:** Repository foundation is validated, committed, and
-  integrated into `main`; `DD-001`, `DD-002`, `DD-009`, `DD-010`, `DD-011`, and
-  `DD-012` are Provisional pending their specified evidence. `DD-013` is the
-  sole Exploring topic.
+  integrated into `main`; `DD-001`, `DD-002`, and `DD-009` through
+  `DD-013` are Provisional pending their specified evidence. No foundational
+  topic is currently Exploring.
 - **Commercial direction:** Premium standalone game; no gacha, energy timers,
   or monetised waiting.
 
@@ -221,10 +221,10 @@ The compiled Markdown specification is
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Integrate
-- **Workflow status:** `in_progress`
-- **Next action:** Validate passed and Evaluate is not applicable; user performs
-  the fail-closed final-evidence and fast-forward-main integration handoff.
+- **Workflow stage:** Learn
+- **Workflow status:** `complete`
+- **Next action:** Publish the DD-013 documentation-only closure and remove its
+  integrated purpose branch, then start the next coding feature at Intake.
 
 Artifacts:
 
@@ -235,25 +235,25 @@ Artifacts:
 - `docs/sdlc/features/foundational-design-decisions/workflow-state.json`
 - `docs/sdlc/features/foundational-design-decisions/checkpoint-validation.md`
 
-The feature contains fourteen one-at-a-time decision topics. DD-013 is active;
-earlier Provisional topics retain their individual evidence gates.
+The feature contains fourteen one-at-a-time decision topics. DD-013's cycle is
+complete; every Provisional topic retains its individual evidence gate.
 
 The neutral migration now preserves the 22-file design pack at `docs/design/**`.
 `docs/decisions/REGISTER.md` links fourteen records: `DD-001`, `DD-002`,
-`DD-009`, `DD-010`, `DD-011`, and `DD-012` are Provisional pending evidence;
-`DD-013` is Exploring and the other seven are Open.
+`DD-009` through `DD-013` are Provisional pending evidence, and the other
+seven are Open.
 
 ## Active SDLC gate
 
 - **Slug:** `foundational-design-decisions`
 - **Requirement:** Approved
 - **Complexity:** Complex, 15/18
-- **Workflow stage:** Integrate, one-topic design cycle
-- **Workflow status:** `in_progress`
-- **Active topic:** `DD-013` - Repository and Version-Control Workflow (`Exploring`)
-- **Branch:** `design/dd-013-repository-workflow` from `92e5e067`
-- **Next action:** User integrates the READY package into `main`; Codex verifies
-  the exact canonical SHA and post-integration workflows.
+- **Workflow stage:** Learn, complete one-topic design cycle
+- **Workflow status:** `complete`
+- **Active topic:** None
+- **Branch:** `main` at integrated implementation SHA `c441cae6`
+- **Next action:** Publish this documentation-only closure, remove the integrated
+  DD-013 purpose branch, and route the next coding feature through Intake.
 
 ## Validated foundation and Provisional technical direction
 
@@ -311,5 +311,7 @@ architecture evidence on 2026-08-16. The DD-011 checkpoint is published on
 `main` at `cb57811`; the user then explicitly activated DD-012 from that clean
 base. DD-012 was integrated at `92e5e067` and promoted to Provisional with
 representative-use evidence pending. The user then activated DD-013 on a clean
-short-lived branch from that checkpoint. Visual, architecture, and gameplay
-implementation remain behind their later feature gates.
+short-lived branch from that checkpoint. DD-013 passed its full Protect cycle,
+was integrated on `main` at `c441cae6`, and is Provisional with representative
+use and deferred platform/release evidence pending. Visual, architecture, and
+gameplay implementation remain behind their later feature gates.

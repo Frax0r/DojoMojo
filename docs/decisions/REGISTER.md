@@ -1,9 +1,9 @@
 # Foundational Decision Register
 
 The record linked from each row carries discussion detail. One foundational
-topic may be active at a time. `DD-013` is currently Exploring. `DD-001`,
-`DD-002`, `DD-009`, `DD-010`, `DD-011`, and `DD-012` are Provisional pending
-their specified evidence gates.
+topic may be active at a time; none is currently Exploring. `DD-001`, `DD-002`,
+and `DD-009` through `DD-013` are Provisional pending their specified evidence
+gates.
 
 ## Status domains
 
@@ -28,5 +28,5 @@ standards.
 | DD-010 | Platform and input boundary | Provisional | desktop, Steam Deck, controls | Input contracts specified; desktop, Proton, usability, and physical Deck evidence pending | [DD-010](records/DD-010.md) |
 | DD-011 | Technical architecture and content authoring | Provisional | Godot, C#, data, saves, tests | Direction specified; executable architecture and six failure-path controls pending | [DD-011](records/DD-011.md) |
 | DD-012 | Game-development SDLC | Provisional | requirements, review, validation | Operational standard integrated; representative Small Deliver, Bounded Explore, and Protect use pending | [DD-012](records/DD-012.md) |
-| DD-013 | Repository and version-control workflow | Exploring | Git, CI, assets, collaboration | Validate passed; Integrate READY for user-owned main handoff | [DD-013](records/DD-013.md) |
+| DD-013 | Repository and version-control workflow | Provisional | Git, CI, assets, collaboration | Integrated on `main` at `c441cae6`; Learn PROMOTE, representative use and deferred platform/release evidence pending | [DD-013](records/DD-013.md) |
 | DD-014 | Product title | Open | identity, tone, store presence | Not gathered | [DD-014](records/DD-014.md) |

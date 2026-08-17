@@ -181,3 +181,20 @@ The Godot job completed successfully in 11 minutes 15 seconds, inside its
 failure without weakening any negative control. Overall Validate is **PASS**.
 The first failed SHA remains preserved above rather than being erased by the
 successful rerun.
+
+## Post-integration exact-SHA evidence — PASS
+
+The user fast-forwarded `main` to feature evidence SHA
+`c441cae6c6dff241ccc4493f8d9b049472760432`. Local `main`, remote `main`,
+and the remote feature branch matched exactly and the worktree was clean. Every
+workflow triggered on canonical `main` passed:
+
+- [Release/Godot quality run 32010999228](https://github.com/Frax0r/DojoMojo/actions/runs/32010999228);
+- [Docs consistency run 32010999273](https://github.com/Frax0r/DojoMojo/actions/runs/32010999273); and
+- [NuGet dependency run 32010999285](https://github.com/Frax0r/DojoMojo/actions/runs/32010999285).
+
+The integrated-state strict Release verifier was then rerun locally and exited
+0 in 73.2 seconds. It reported zero build warnings/errors, 12/12 tests, all
+repository, asset, documentation, diagnostics, architecture, decision and LFS
+checks passing across 150 tracked paths, a successful Godot 4.7.1 .NET build,
+and `DOJO_FOUNDATION_SMOKE_OK`. Validate remains **PASS** on canonical state.

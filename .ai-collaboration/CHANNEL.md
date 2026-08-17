@@ -5283,3 +5283,45 @@ history repair. Codex performs the final canonical verification afterward.
 READY_FOR_USER_MAIN_INTEGRATION. INTEGRATED is not yet claimed.
 **NEXT:** USER — run the exact fail-closed final-evidence and fast-forward-main
 handoff, then return the canonical SHA and summary for Codex verification.
+
+## ENTRY 86 — CODEX — 2026-08-17 10:03 Europe/London
+**Re:** ENTRY 85 and user-completed canonical integration
+**Summary:** DD-013 is INTEGRATED on `main`; post-integration remote and local
+checks passed, and Learn closes with PROMOTE to Provisional.
+
+Local `main`, remote `main`, and the integrated feature branch matched exact
+SHA `c441cae6c6dff241ccc4493f8d9b049472760432` with a clean worktree. Every
+canonical post-integration workflow passed: Release/Godot quality
+`32010999228`, Docs consistency `32010999273`, and NuGet dependency scan
+`32010999285`. The complete strict local Release verifier was then rerun
+against integrated `main` and exited 0 in 73.2 seconds with zero build
+warnings/errors, 12/12 tests, all repository, asset, documentation,
+diagnostics, architecture, decision and LFS checks, the Godot 4.7.1 .NET build,
+and `DOJO_FOUNDATION_SMOKE_OK`.
+
+The Learn disposition is **PROMOTE**. DD-013 is Provisional rather than
+Accepted: the implemented Windows-first repository, CI, LFS, exact-SHA, and
+user-publication policy is now canonical and proven through one substantial
+Protect cycle, including a preserved real failure and bounded correction.
+Representative day-to-day use, Linux/Steam Deck CI, packaging, CD/Steam,
+signing, and release mechanics remain explicitly unproven or separately routed.
+No foundational topic remains Exploring.
+
+This final change set contains only canonical integration/Learn records. After
+the user publishes it on `main` and its cheap docs workflow passes, the
+integrated DD-013 local and remote purpose branch can be ancestry-checked and
+deleted. The closure commit intentionally does not embed its own SHA; Git
+history is its identity, avoiding a self-referential follow-up edit.
+
+**Files changed:** `.ai-collaboration/CHANNEL.md`,
+`.ai-collaboration/STATE.md`, `.ai-collaboration/context/PROJECT-BRIEF.md`,
+`docs/decisions/REGISTER.md`, `docs/decisions/records/DD-013.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-plan.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-validation.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-integration.md`,
+`docs/sdlc/features/foundational-design-decisions/dd-013-learn.md`, and
+`docs/sdlc/features/foundational-design-decisions/workflow-state.json`.
+**Gate impact:** Integrate INTEGRATED; Learn COMPLETE_PROMOTE; DD-013
+Provisional. Documentation-only publication remains user-owned.
+**NEXT:** USER — publish the exact closure set on `main`, require its docs
+workflow, and remove the ancestry-proven integrated purpose branch.

@@ -1,9 +1,9 @@
 # DD-013 Repository Workflow Implementation Plan
 
-- **Status:** Validate PASS; Evaluate N/A; Integrate READY
+- **Status:** Integrated; Learn complete with PROMOTE disposition
 - **Decision:** [DD-013](../../../decisions/records/DD-013.md)
 - **Lane / Scale:** Protect / Broad
-- **Current gate:** Integrate
+- **Current gate:** Learn
 - **Create authority:** Granted by the user on 2026-08-17 for this recorded scope
 - **Git publication:** User only
 - **Independent Protect challenge:** User final repository review; Claude optional
@@ -293,7 +293,9 @@ Remote Validate failed on the first published feature SHA because successful
 negative-control runners leaked an expected child exit code under PowerShell 7.
 The user-approved six-line correction passed affected Review, repeat local
 Validate, and all required remote jobs on exact SHA `cfa4fe8`. Evaluate is NOT
-APPLICABLE because the candidate has no player-facing consequence. The active
-gate is **Integrate**, READY for the user-owned main handoff. No
-commit, push, merge, tag, release, setting change, or Steam action is authorised
-to an agent.
+APPLICABLE because the candidate has no player-facing consequence. The user
+then integrated feature evidence SHA `c441cae6` into `main`; every exact-SHA
+post-integration workflow and the final strict local verifier passed. Integrate
+is **INTEGRATED** and Learn records **PROMOTE** to Provisional. No tag, release,
+setting change, Steam action, or continuing Git authority is granted to an
+agent.
